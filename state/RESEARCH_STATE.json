@@ -1,0 +1,62 @@
+{
+  "project": "IEOM_2026_Paper1_Ergonomics_CV",
+  "proposal": "PROPOSAL_AMENDED_v3.md",
+  "overall_status": "COMPLETED",
+  "next_stage": "NONE",
+  "stages": {
+    "S0_DATA_DOWNLOAD_AND_DAG": {
+      "status": "COMPLETED",
+      "notes": "217/217 trials converted (3 ambiguous frames set NaN); primary train DAG (seed 0, 22 Hasse edges, 75 order ideals, 401,307 maps) verified; 18/18 RULA/gravity/preprocess unit tests passing."
+    },
+    "S1_COLAB_BOOTSTRAP": {
+      "status": "COMPLETED",
+      "notes": "Verified 217/217 .npz skeleton files on Google Drive (/content/drive/MyDrive/IEOM_2026_HA4M/data/skeleton_npz); Drive output dirs initialized; 18/18 unit tests passed on Colab.",
+      "retries": 0
+    },
+    "S2_CALIBRATION_SCORING": {
+      "status": "COMPLETED",
+      "notes": "Scored 217 trials (3,689 instances, 86.09% scorable). Approved G8' camera pitch calibration applied (alpha=9.65/24.35 deg). Gate G4' PASS with 25 eligible operators (threshold >= 12). Grand mean RULA = 4.397.",
+      "retries": 0
+    },
+    "S3_SEGMENTATION_SPLIT": {
+      "status": "COMPLETED",
+      "notes": "Deterministic 60/40 split (seed 0, 144 train / 73 held-out, 0 leakage). Constructed 25x17 t_train (mean 6.12s) and E_train (mean 4.43) matrices with 0 NaNs. Held-out pools constructed. Mixed model: beta=-0.0577 (p=4.65e-6, -5.61%/unit, exploratory non-causal).",
+      "retries": 0
+    },
+    "S4_EXACT_DP": {
+      "status": "COMPLETED",
+      "notes": "Gate G6' PASS (1,000/1,000 brute-force match, 401,307 maps verified across 9 DAGs). Optimized 1,000 crews across M1, M2, M3(eps in {0.0, 0.05, 0.10, 0.20}), M3(inf) on primary DAG + 8 sensitivity DAGs (7,000 primary + 8,000 sensitivity allocation records). M1 C_max=13.72s, M3(0.10) Delta_E=-0.404 RULA units.",
+      "retries": 0
+    },
+    "S5_SIMPY_DES": {
+      "status": "COMPLETED",
+      "notes": "Mandatory 30-crew benchmark completed (194.5s). Full 1,000 crews x 6 methods x 10 reps (60,000 runs) completed across 20 checkpoints + buffer sensitivities B in {1, 5}. M1 throughput=0.0530 jobs/s, E_max=5.136, HAE=76.7%; M3(0.10) throughput=0.0511 (-3.5%), E_max=4.929 (Delta_E=-0.207), HAE=68.3% (Delta_HAE=-8.3%).",
+      "retries": 0
+    },
+    "S6_BOOTSTRAP_SENSITIVITIES": {
+      "status": "COMPLETED",
+      "notes": "Gate G7' PASS (primary cell n=25 coverage 94.4% vs 10.7% naive, 0.024% degen, 45 median pos crews). Paired primary CI: Delta_E = -0.207 [-0.434, -0.041] RULA units (pigeonhole B=2,000, 9.8x wider than naive [-0.227, -0.187]). Delta_HAE = -8.33% [-19.8%, +0.4%]. Epsilon sweep & M2 smoothing contrasts evaluated. Supplementary Wilcoxon W=0.0, p=5.96e-8. Full 18-variant sensitivity matrix compiled.",
+      "retries": 0
+    },
+    "S7_FIGURES_TABLES_PAPER": {
+      "status": "COMPLETED",
+      "notes": "Generated all 4 publication figures (Fig 1-4, 300 DPI PNG & vector PDF), all 4 publication tables (Table 1-3 + Appendix, CSV & LaTeX), compiled camera-ready PDF (paper/IEOM_2026_Paper1_Draft.pdf), and passed 42/42 checks in the scientific audit with zero mismatches.",
+      "retries": 0
+    }
+  },
+  "gates": {
+    "G1_prime_data_integrity": "PASS",
+    "G2_prime_labels_17ops": "PASS",
+    "G3_prime_train_dag": "PASS",
+    "G4_prime_operator_eligibility": "PASS_25_OF_41",
+    "G5_prime_scoring_unit_tests": "PASS_RULA_18_OF_18",
+    "G6_prime_dp_verification": "PASS",
+    "G7_prime_bootstrap_validation": "PASS",
+    "G8_prime_camera_tilt": "CALIBRATION_POLICY_IN_DECISIONS_YAML"
+  },
+  "colab": {
+    "drive_data_verified": true,
+    "drive_output_dir": "/content/drive/MyDrive/IEOM_2026_HA4M/outputs",
+    "last_checkpoint": "results/stage5_simpy/simpy_summary.json"
+  }
+}

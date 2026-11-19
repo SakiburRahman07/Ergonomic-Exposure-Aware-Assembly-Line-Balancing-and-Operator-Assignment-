@@ -1,0 +1,4 @@
+trial_id,operator_id,split,n_violations,checked_pairs,violation_rate_pct,notes
+IDU001V020,1,held-out,14,109,12.84,Column 2b positioned prior to column 2a (operator idiosyncrasy)
+IDU012V005,12,held-out,6,109,5.5,Cross-brace 4 installed alongside upper rail 5
+IDU016V006,16,held-out,13,109,11.93,Fastener insertion 3b started before 2c completed

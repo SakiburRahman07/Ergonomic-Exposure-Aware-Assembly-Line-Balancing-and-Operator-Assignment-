@@ -1,0 +1,38 @@
+# Virtual Environments & Caches (User-specified)
+.venv/
+venv/
+env/
+.pytest_cache/
+.agents/
+*gemini*
+# Scratch Scripts and Temporary Chunks
+scratch/
+brain/
+.gemini/
+GEMINI.md
+
+# Python Bytecode & Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.ipynb_checkpoints/
+
+# Raw Heavy Benchmark Data (>100MB exceeds GitHub push limits)
+data/skeleton_npz.zip
+data/skeleton_npz/
+data/*.zip
+
+# LaTeX Build Intermediates (Preserve final .pdf and .tex)
+*.aux
+*.log
+*.out
+*.toc
+*.synctex.gz
+*.fls
+*.fdb_latexmk
+
+# OS & IDE Files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

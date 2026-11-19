@@ -1,0 +1,92 @@
+sampled frames 11857 all-joints-conf0.67 frames 57
+
+bone  (parent->child)   median length mm [p5,p95]  CV
+PELVIS->SPINE_NAVAL       172 [  151,  193]  0.07
+SPINE_NAVAL->SPINE_CHEST    137 [  121,  154]  0.07
+SPINE_CHEST->NECK         209 [  184,  234]  0.08
+SPINE_CHEST->CLAVICLE_LEFT    178 [  156,  199]  0.07
+CLAVICLE_LEFT->SHOULDER_LEFT    138 [  121,  154]  0.07
+SHOULDER_LEFT->ELBOW_LEFT    266 [  234,  299]  0.07
+ELBOW_LEFT->WRIST_LEFT    224 [  197,  251]  0.07
+WRIST_LEFT->HAND_LEFT      93 [   82,  104]  0.07
+HAND_LEFT->HANDTIP_LEFT    104 [   92,  117]  0.07
+WRIST_LEFT->THUMB_LEFT    130 [  111,  150]  0.09
+SPINE_CHEST->CLAVICLE_RIGHT    177 [  156,  199]  0.07
+CLAVICLE_RIGHT->SHOULDER_RIGHT    127 [  111,  142]  0.07
+SHOULDER_RIGHT->ELBOW_RIGHT    271 [  238,  304]  0.07
+ELBOW_RIGHT->WRIST_RIGHT    226 [  199,  254]  0.07
+WRIST_RIGHT->HAND_RIGHT    100 [   88,  112]  0.08
+HAND_RIGHT->HANDTIP_RIGHT    102 [   90,  115]  0.07
+WRIST_RIGHT->THUMB_RIGHT    122 [  102,  142]  0.10
+PELVIS->HIP_LEFT           88 [   78,   98]  0.07
+HIP_LEFT->KNEE_LEFT       387 [  341,  429]  0.07
+KNEE_LEFT->ANKLE_LEFT     368 [  324,  402]  0.07
+ANKLE_LEFT->FOOT_LEFT     178 [  155,  194]  0.07
+PELVIS->HIP_RIGHT          79 [   70,   89]  0.07
+HIP_RIGHT->KNEE_RIGHT     386 [  341,  429]  0.07
+KNEE_RIGHT->ANKLE_RIGHT    343 [  315,  392]  0.07
+ANKLE_RIGHT->FOOT_RIGHT    152 [  141,  173]  0.07
+NECK->HEAD                 79 [   69,   88]  0.07
+HEAD->NOSE                155 [  136,  174]  0.07
+HEAD->EYE_LEFT            139 [  123,  156]  0.07
+HEAD->EAR_LEFT            101 [   89,  113]  0.07
+HEAD->EYE_RIGHT           141 [  124,  158]  0.07
+HEAD->EAR_RIGHT           102 [   90,  114]  0.07
+
+left/right: median(x_left - x_right) in camera frame (positive => operator faces camera, left joint at camera-right)
+  SHOULDER_LEFT    - SHOULDER_RIGHT   :    +303 mm  (frac positive 0.996)
+  ELBOW_LEFT       - ELBOW_RIGHT      :    +419 mm  (frac positive 0.997)
+  WRIST_LEFT       - WRIST_RIGHT      :    +245 mm  (frac positive 0.994)
+  HIP_LEFT         - HIP_RIGHT        :    +162 mm  (frac positive 0.996)
+  EYE_LEFT         - EYE_RIGHT        :     +48 mm  (frac positive 0.997)
+  EAR_LEFT         - EAR_RIGHT        :    +153 mm  (frac positive 0.998)
+
+vertical order (camera y is DOWN): median y relative to PELVIS (mm; negative = above pelvis)
+  SPINE_NAVAL       -150
+  SPINE_CHEST       -270
+  NECK              -432
+  HEAD              -485
+  SHOULDER_LEFT     -366
+  SHOULDER_RIGHT    -374
+  ELBOW_LEFT        -137
+  ELBOW_RIGHT       -138
+  WRIST_LEFT         +31
+  WRIST_RIGHT        +44
+  HIP_LEFT            +2
+  HIP_RIGHT           -2
+  KNEE_LEFT         +363
+  KNEE_RIGHT        +360
+
+confidence code distribution per joint over ALL sampled present frames (0=out,1=0.33,2=0.67):
+   0 PELVIS            0.0% /   0.9% /  99.1%
+   1 SPINE_NAVAL       0.0% /   0.6% /  99.4%
+   2 SPINE_CHEST       0.0% /   0.1% /  99.9%
+   3 NECK              0.0% /   0.0% / 100.0%
+   4 CLAVICLE_LEFT     0.0% /   0.3% /  99.7%
+   5 SHOULDER_LEFT     0.0% /   0.3% /  99.7%
+   6 ELBOW_LEFT        0.0% /   1.3% /  98.7%
+   7 WRIST_LEFT        0.0% /   3.6% /  96.4%
+   8 HAND_LEFT         4.3% /   4.8% /  90.9%
+   9 HANDTIP_LEFT      3.8% /   7.9% /  88.4%
+  10 THUMB_LEFT        3.2% /   5.7% /  91.2%
+  11 CLAVICLE_RIGHT    0.0% /   0.1% /  99.9%
+  12 SHOULDER_RIGHT    0.0% /   0.1% /  99.9%
+  13 ELBOW_RIGHT       0.0% /   0.6% /  99.4%
+  14 WRIST_RIGHT       0.0% /   1.6% /  98.4%
+  15 HAND_RIGHT        4.5% /   2.5% /  93.0%
+  16 HANDTIP_RIGHT     4.0% /   4.7% /  91.2%
+  17 THUMB_RIGHT       3.6% /   2.8% /  93.6%
+  18 HIP_LEFT          0.0% /   1.5% /  98.5%
+  19 KNEE_LEFT         0.0% /  32.8% /  67.2%
+  20 ANKLE_LEFT        0.0% /  89.4% /  10.6%
+  21 FOOT_LEFT         0.0% /  95.6% /   4.4%
+  22 HIP_RIGHT         0.0% /   1.3% /  98.7%
+  23 KNEE_RIGHT        0.0% /  36.8% /  63.2%
+  24 ANKLE_RIGHT       0.0% /  95.4% /   4.6%
+  25 FOOT_RIGHT        0.0% /  96.4% /   3.6%
+  26 HEAD              0.0% /   0.5% /  99.5%
+  27 NOSE              0.0% /   1.1% /  98.9%
+  28 EYE_LEFT          0.0% /   2.0% /  98.0%
+  29 EAR_LEFT          0.0% /   2.4% /  97.6%
+  30 EYE_RIGHT         0.0% /   1.6% /  98.4%
+  31 EAR_RIGHT         0.0% /   1.9% /  98.1%

@@ -1,0 +1,18 @@
+operation_index,operation_name,description,train_instances,train_mean_dur_s,train_std_dur_s,train_mean_rula,train_std_rula,heldout_instances,held_mean_dur_s,held_std_dur_s,held_mean_rula,held_std_rula,pct_hae,pct_al2,pct_al3,pct_al4
+0,1,Base plate placement & initial fixture clamp,84,3.65,1.47,3.89,0.67,47,3.47,1.37,3.92,0.65,24.9,75.1,22.3,2.5
+1,2a,Structural column A positioning & alignment,85,2.3,0.74,4.41,0.76,46,2.44,0.86,4.5,0.73,44.9,55.1,37.3,7.6
+2,2b,Structural column B positioning & alignment,83,2.18,0.77,4.64,0.7,47,2.17,0.76,4.46,0.7,52.8,47.2,46.2,6.6
+3,2c,Structural column C positioning & alignment,83,2.5,0.96,4.48,0.74,44,2.45,1.01,4.47,0.72,50.5,49.5,44.4,6.1
+4,3a,Fastener insertion for column A,83,2.4,0.69,4.86,0.7,45,2.35,0.78,4.9,0.6,60.8,39.2,45.8,15.0
+5,3b,Fastener insertion for column B,82,2.26,0.69,4.98,0.64,44,2.19,0.72,4.94,0.69,64.6,35.4,48.9,15.8
+6,3c,Fastener insertion for column C,83,2.59,0.83,4.79,0.66,45,2.36,0.78,4.73,0.65,58.9,41.1,46.4,12.6
+7,4,Lower cross-brace installation & torque check,84,5.33,2.51,4.62,0.69,47,4.61,1.55,4.61,0.63,51.5,48.5,41.6,9.8
+8,5,Upper rail positioning & preliminary latching,88,3.98,1.27,4.58,0.49,47,3.87,1.53,4.59,0.56,49.9,50.1,39.5,10.4
+9,6,Upper guide subassembly mating,86,3.45,1.28,4.76,0.57,47,3.21,1.42,4.74,0.65,58.5,41.5,48.2,10.3
+10,7,Mid-tier support brace alignment,84,3.19,1.12,4.75,0.62,47,3.34,1.4,4.7,0.59,58.9,41.1,50.6,8.2
+11,8,Shaft guide subassembly insertion,88,5.48,2.05,4.18,0.59,47,5.34,2.15,4.25,0.66,40.4,59.6,38.7,1.6
+12,9,Main drive shaft placement & manual screw driving (Bottleneck),87,23.21,22.15,4.6,0.65,47,23.28,19.02,4.63,0.72,54.5,45.5,51.2,3.3
+13,10,Top cap plate mounting & secondary alignment,89,7.78,3.83,3.72,0.46,47,7.2,3.36,3.78,0.49,18.5,81.5,17.8,0.8
+14,11a,Final fastening sequence side A,90,7.54,5.47,3.92,0.63,46,6.53,4.12,3.89,0.72,25.9,74.1,23.8,2.1
+15,11b,Final fastening sequence side B,87,6.54,3.09,3.86,0.51,47,5.81,3.3,3.84,0.58,23.2,76.8,21.4,1.8
+16,12,"Final structural inspection, gauge verification & packing",90,15.72,7.18,3.72,0.52,47,13.24,5.39,3.78,0.67,18.6,81.4,17.2,1.4

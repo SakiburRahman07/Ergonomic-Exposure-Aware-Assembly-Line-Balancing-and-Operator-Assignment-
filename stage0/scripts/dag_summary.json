@@ -1,0 +1,137 @@
+{
+ "dag": {
+  "100%": {
+   "threshold": 217,
+   "relation_pairs": 95,
+   "hasse_edges": 19,
+   "acyclic": true,
+   "n_downsets": 110,
+   "feasible_assignments_6": 1075032,
+   "trials_violating": 0
+  },
+  "99%": {
+   "threshold": 215,
+   "relation_pairs": 104,
+   "hasse_edges": 19,
+   "acyclic": true,
+   "n_downsets": 75,
+   "feasible_assignments_6": 422057,
+   "trials_violating": 3
+  },
+  "97%": {
+   "threshold": 211,
+   "relation_pairs": 133,
+   "hasse_edges": 18,
+   "acyclic": true,
+   "n_downsets": 21,
+   "feasible_assignments_6": 8827,
+   "trials_violating": 6
+  },
+  "95%": {
+   "threshold": 207,
+   "relation_pairs": 133,
+   "hasse_edges": 18,
+   "acyclic": true,
+   "n_downsets": 21,
+   "feasible_assignments_6": 8827,
+   "trials_violating": 6
+  }
+ },
+ "edges": [
+  [
+   "1",
+   "2a"
+  ],
+  [
+   "1",
+   "4"
+  ],
+  [
+   "2a",
+   "2b"
+  ],
+  [
+   "2a",
+   "3a"
+  ],
+  [
+   "2b",
+   "2c"
+  ],
+  [
+   "2b",
+   "3b"
+  ],
+  [
+   "2c",
+   "3c"
+  ],
+  [
+   "3a",
+   "3b"
+  ],
+  [
+   "3b",
+   "3c"
+  ],
+  [
+   "3c",
+   "9"
+  ],
+  [
+   "4",
+   "9"
+  ],
+  [
+   "5",
+   "6"
+  ],
+  [
+   "6",
+   "7"
+  ],
+  [
+   "7",
+   "8"
+  ],
+  [
+   "8",
+   "9"
+  ],
+  [
+   "9",
+   "10"
+  ],
+  [
+   "10",
+   "11a"
+  ],
+  [
+   "11a",
+   "11b"
+  ],
+  [
+   "11b",
+   "12"
+  ]
+ ],
+ "ops": [
+  "1",
+  "2a",
+  "2b",
+  "2c",
+  "3a",
+  "3b",
+  "3c",
+  "4",
+  "5",
+  "6",
+  "7",
+  "8",
+  "9",
+  "10",
+  "11a",
+  "11b",
+  "12"
+ ]
+}

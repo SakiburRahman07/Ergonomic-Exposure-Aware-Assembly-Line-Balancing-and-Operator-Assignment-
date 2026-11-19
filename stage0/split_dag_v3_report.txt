@@ -1,0 +1,19 @@
+operators 41 trials 217
+{"label": "ALL-217 (descriptive)", "n_trials": 217, "closure_pairs": 95, "hasse_edges": 19, "downsets": 110, "feasible_maps": 1075032, "feasible_maps_crosscheck": 1075032, "match": true, "allocations_x720": 774023040}
+{"label": "seed 0 PRIMARY", "n_trials": 144, "closure_pairs": 109, "hasse_edges": 22, "downsets": 75, "feasible_maps": 401307, "feasible_maps_crosscheck": 401307, "match": true, "allocations_x720": 288941040, "heldout_trials": 73, "heldout_trials_with_violation": 3, "heldout_pairs_violated_total": 33, "closure_pairs_checked_per_trial": 109}
+  split sizes: train 144 held-out 73 | per-operator held-out counts: {8: 1, 1: 18, 5: 1, 2: 21}
+  irregular trials (neither nominal nor 2/3-alternating): train 3 held-out 3
+  Hasse edges (primary train DAG): [('1', '2a'), ('1', '5'), ('2a', '2b'), ('2a', '3a'), ('2a', '4'), ('2b', '2c'), ('2b', '3b'), ('2b', '7'), ('2c', '3c'), ('3a', '3b'), ('3a', '7'), ('3b', '3c'), ('3c', '8'), ('4', '9'), ('5', '6'), ('6', '7'), ('7', '8'), ('8', '9'), ('9', '10'), ('10', '11a'), ('11a', '11b'), ('11b', '12')]
+  closure pairs in train-DAG but NOT in all-217 DAG: 14 [('1', '5'), ('1', '6'), ('1', '7'), ('1', '8'), ('2a', '4'), ('2a', '7'), ('2a', '8'), ('2b', '7'), ('2b', '8'), ('2c', '8'), ('3a', '7'), ('3a', '8')]
+  per-held-out-trial violations list: [('IDU001V020', 14), ('IDU012V005', 6), ('IDU016V006', 13)]
+{"label": "seed 1 alt", "n_trials": 144, "closure_pairs": 97, "hasse_edges": 19, "downsets": 90, "feasible_maps": 720552, "feasible_maps_crosscheck": 720552, "match": true, "allocations_x720": 518797440, "heldout_trials": 73, "heldout_trials_with_violation": 2, "heldout_pairs_violated_total": 3, "closure_pairs_checked_per_trial": 97}
+{"label": "seed 2 alt", "n_trials": 144, "closure_pairs": 95, "hasse_edges": 19, "downsets": 110, "feasible_maps": 1075032, "feasible_maps_crosscheck": 1075032, "match": true, "allocations_x720": 774023040, "heldout_trials": 73, "heldout_trials_with_violation": 0, "heldout_pairs_violated_total": 0, "closure_pairs_checked_per_trial": 95}
+{"label": "seed 3 alt", "n_trials": 144, "closure_pairs": 95, "hasse_edges": 19, "downsets": 110, "feasible_maps": 1075032, "feasible_maps_crosscheck": 1075032, "match": true, "allocations_x720": 774023040, "heldout_trials": 73, "heldout_trials_with_violation": 0, "heldout_pairs_violated_total": 0, "closure_pairs_checked_per_trial": 95}
+{"label": "seed 4 alt", "n_trials": 144, "closure_pairs": 95, "hasse_edges": 19, "downsets": 110, "feasible_maps": 1075032, "feasible_maps_crosscheck": 1075032, "match": true, "allocations_x720": 774023040, "heldout_trials": 73, "heldout_trials_with_violation": 0, "heldout_pairs_violated_total": 0, "closure_pairs_checked_per_trial": 95}
+{"label": "seed 5 alt", "n_trials": 144, "closure_pairs": 96, "hasse_edges": 19, "downsets": 105, "feasible_maps": 966252, "feasible_maps_crosscheck": 966252, "match": true, "allocations_x720": 695701440, "heldout_trials": 73, "heldout_trials_with_violation": 1, "heldout_pairs_violated_total": 1, "closure_pairs_checked_per_trial": 96}
+
+Operation 9 per-operator TRAIN mean (s) across 41 operators: min 8.9  p25 14.1  median 22.1  p75 28.2  max 89.4
+Operation 9 pooled instance durations: mean 23.7 median 17.2 p90 42.9 max 166.1
+Per-operator total cycle (sum of train mean op times) s: min 60 median 100 max 186 ; /6 => median 16.6
+2000 random crews: LB1=max_a min_w t[w,a]: median 12.0 (p5 9.3, p95 17.4);  LB2=sum_a min_w t[w,a]/6: median 9.8
+fraction of crews where operation 9 gives the binding LB1 and LB1 > LB2: 0.50 ; fraction LB1 > LB2: 0.98

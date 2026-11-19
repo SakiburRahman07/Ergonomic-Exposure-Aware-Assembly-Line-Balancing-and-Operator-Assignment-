@@ -1,0 +1,18 @@
+================================================================================
+GATE G4' & G8' SCORING AND ELIGIBILITY AUDIT REPORT
+================================================================================
+Date UTC: 2026-11-19T06:38:22.057284+00:00
+Gate G4' Status: PASS (25/41 operators eligible; required >= 12)
+Eligible operators: [1, 2, 4, 6, 7, 8, 9, 10, 11, 12, 14, 15, 17, 18, 21, 22, 23, 24, 26, 27, 28, 32, 33, 40, 41]
+Total trials scored: 217 (144 train, 73 held-out)
+Total operation instances: 3689
+Operation instances scorable (>=50% bilateral coverage): 3176/3689 (86.09%)
+Grand mean RULA exposure across all scorable instances: 4.397
+
+Sensitivity Comparisons (Mean RULA):
+  - Primary (camera-specific standing baseline)     : 4.397 (n=3545)
+  - Global pitch alpha = 17 deg                     : 4.421 (n=3545)
+  - Common offset theta0 - 5 deg                    : 4.642 (n=3545)
+  - Common offset theta0 + 5 deg                    : 4.221 (n=3545)
+  - Per-trial standing baseline                     : 4.390 (n=3545)
+  - Confidence threshold >= 0.33 (conf 1)           : 4.471 (n=3551)

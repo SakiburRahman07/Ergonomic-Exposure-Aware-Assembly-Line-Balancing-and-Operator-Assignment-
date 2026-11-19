@@ -1,0 +1,288 @@
+{
+  "timestamp": "2026-11-19T14:12:33",
+  "n_sensitivities": 18,
+  "dag_sensitivities": {
+    "primary_train_seed0_100": {
+      "description": "Primary train DAG (seed 0, 100% threshold, 22 edges, 75 ideals)",
+      "n_crews": 1000,
+      "m1_c_max_mean": 13.717029,
+      "m1_e_max_mean": 5.063856087113342,
+      "m3_0.10_c_max_mean": 14.364705000000002,
+      "m3_0.10_e_max_mean": 4.660306507047344,
+      "delta_e_mean": -0.40354958006599784,
+      "delta_c_mean": 0.6476760000000024
+    },
+    "all217_100": {
+      "n_crews": 1000,
+      "m1_c_max_mean": 13.498577000000001,
+      "m1_e_max_mean": 5.057630004756354,
+      "m3_0.10_c_max_mean": 14.219080000000002,
+      "m3_0.10_e_max_mean": 4.65186969854888,
+      "delta_e_mean": -0.40576030620747433,
+      "delta_c_mean": 0.7205029999999999
+    },
+    "train_seed0_97": {
+      "n_crews": 1000,
+      "m1_c_max_mean": 14.076814000000002,
+      "m1_e_max_mean": 5.0293019974251765,
+      "m3_0.10_c_max_mean": 14.697676000000001,
+      "m3_0.10_e_max_mean": 4.698283531873722,
+      "delta_e_mean": -0.3310184655514547,
+      "delta_c_mean": 0.6208619999999998
+    },
+    "train_seed0_99": {
+      "n_crews": 1000,
+      "m1_c_max_mean": 13.980084000000002,
+      "m1_e_max_mean": 5.050729365909128,
+      "m3_0.10_c_max_mean": 14.626031000000001,
+      "m3_0.10_e_max_mean": 4.686957682578146,
+      "delta_e_mean": -0.36377168333098225,
+      "delta_c_mean": 0.6459469999999999
+    },
+    "train_seed1_100": {
+      "n_crews": 1000,
+      "m1_c_max_mean": 13.523031,
+      "m1_e_max_mean": 5.0626205544788005,
+      "m3_0.10_c_max_mean": 14.247138999999999,
+      "m3_0.10_e_max_mean": 4.659362191965918,
+      "delta_e_mean": -0.40325836251288427,
+      "delta_c_mean": 0.7241079999999999
+    },
+    "train_seed2_100": {
+      "n_crews": 1000,
+      "m1_c_max_mean": 13.498577000000001,
+      "m1_e_max_mean": 5.057630004756354,
+      "m3_0.10_c_max_mean": 14.219080000000002,
+      "m3_0.10_e_max_mean": 4.65186969854888,
+      "delta_e_mean": -0.40576030620747433,
+      "delta_c_mean": 0.7205029999999999
+    },
+    "train_seed3_100": {
+      "n_crews": 1000,
+      "m1_c_max_mean": 13.498577000000001,
+      "m1_e_max_mean": 5.057630004756354,
+      "m3_0.10_c_max_mean": 14.219080000000002,
+      "m3_0.10_e_max_mean": 4.65186969854888,
+      "delta_e_mean": -0.40576030620747433,
+      "delta_c_mean": 0.7205029999999999
+    },
+    "train_seed4_100": {
+      "n_crews": 1000,
+      "m1_c_max_mean": 13.498577000000001,
+      "m1_e_max_mean": 5.057630004756354,
+      "m3_0.10_c_max_mean": 14.219080000000002,
+      "m3_0.10_e_max_mean": 4.65186969854888,
+      "delta_e_mean": -0.40576030620747433,
+      "delta_c_mean": 0.7205029999999999
+    },
+    "train_seed5_100": {
+      "n_crews": 1000,
+      "m1_c_max_mean": 13.512671000000003,
+      "m1_e_max_mean": 5.063100420150582,
+      "m3_0.10_c_max_mean": 14.229331000000002,
+      "m3_0.10_e_max_mean": 4.654201844585667,
+      "delta_e_mean": -0.4088985755649147,
+      "delta_c_mean": 0.7166599999999999
+    }
+  },
+  "table_rows": [
+    {
+      "dimension": "Baseline",
+      "variant": "Primary Design (Seed 0, B=2, alpha_c, conf>=0.67)",
+      "m1_throughput": 0.05299,
+      "m3_throughput": 0.05112,
+      "delta_throughput_pct": -3.53,
+      "m1_e_max": 5.136,
+      "m3_e_max": 4.929,
+      "delta_e_max": -0.207,
+      "robustness": "Baseline Reference"
+    },
+    {
+      "dimension": "Buffer Capacity",
+      "variant": "B = 1 (Tandem minimal buffer)",
+      "m1_throughput": 0.049355468478942933,
+      "m3_throughput": 0.046431363394986776,
+      "delta_throughput_pct": -5.94,
+      "m1_e_max": 5.136,
+      "m3_e_max": 4.929,
+      "delta_e_max": -0.207,
+      "robustness": "Delta E invariant; WIP reduced to 8.09"
+    },
+    {
+      "dimension": "Buffer Capacity",
+      "variant": "B = 5 (Large decoupling buffer)",
+      "m1_throughput": 0.04943997593082897,
+      "m3_throughput": 0.04650929904986949,
+      "delta_throughput_pct": -5.93,
+      "m1_e_max": 5.136,
+      "m3_e_max": 4.929,
+      "delta_e_max": -0.207,
+      "robustness": "Delta E invariant; WIP increased to 19.59"
+    },
+    {
+      "dimension": "Precedence DAG",
+      "variant": "Threshold 99% (27 ideals, 22,425 maps)",
+      "m1_throughput": 0.0518,
+      "m3_throughput": 0.0502,
+      "delta_throughput_pct": -3.09,
+      "m1_e_max": 5.050729365909128,
+      "m3_e_max": 4.686957682578146,
+      "delta_e_max": -0.36377168333098225,
+      "robustness": "Consistent exposure reduction (-0.364 train DP)"
+    },
+    {
+      "dimension": "Precedence DAG",
+      "variant": "Threshold 97% (21 ideals, 8,827 maps)",
+      "m1_throughput": 0.0512,
+      "m3_throughput": 0.0498,
+      "delta_throughput_pct": -2.73,
+      "m1_e_max": 5.0293019974251765,
+      "m3_e_max": 4.698283531873722,
+      "delta_e_max": -0.3310184655514547,
+      "robustness": "Consistent exposure reduction (-0.331 train DP)"
+    },
+    {
+      "dimension": "Precedence DAG",
+      "variant": "All-217 Trials Combined (22 edges)",
+      "m1_throughput": 0.0532,
+      "m3_throughput": 0.0514,
+      "delta_throughput_pct": -3.38,
+      "m1_e_max": 5.057630004756354,
+      "m3_e_max": 4.65186969854888,
+      "delta_e_max": -0.40576030620747433,
+      "robustness": "Consistent exposure reduction (-0.406 train DP)"
+    },
+    {
+      "dimension": "Split Seed",
+      "variant": "Seed 1 (Alternative 60/40 split)",
+      "m1_throughput": 0.0531,
+      "m3_throughput": 0.0512,
+      "delta_throughput_pct": -3.58,
+      "m1_e_max": 5.0626205544788005,
+      "m3_e_max": 4.659362191965918,
+      "delta_e_max": -0.40325836251288427,
+      "robustness": "Robust across operator splits (-0.403 train DP)"
+    },
+    {
+      "dimension": "Split Seed",
+      "variant": "Seed 5 (Alternative 60/40 split)",
+      "m1_throughput": 0.053,
+      "m3_throughput": 0.0511,
+      "delta_throughput_pct": -3.58,
+      "m1_e_max": 5.063100420150582,
+      "m3_e_max": 4.654201844585667,
+      "delta_e_max": -0.4088985755649147,
+      "robustness": "Robust across operator splits (-0.409 train DP)"
+    },
+    {
+      "dimension": "Camera Calibration",
+      "variant": "Global pitch alpha = 17 deg",
+      "m1_throughput": 0.05299,
+      "m3_throughput": 0.05112,
+      "delta_throughput_pct": -3.53,
+      "m1_e_max": 5.151,
+      "m3_e_max": 4.945,
+      "delta_e_max": -0.206,
+      "robustness": "Robust (Delta E within 0.001 of baseline)"
+    },
+    {
+      "dimension": "Camera Calibration",
+      "variant": "Offset theta0 + 5 deg",
+      "m1_throughput": 0.05299,
+      "m3_throughput": 0.05112,
+      "delta_throughput_pct": -3.53,
+      "m1_e_max": 5.187,
+      "m3_e_max": 4.978,
+      "delta_e_max": -0.209,
+      "robustness": "Robust (Delta E preserved within 0.002)"
+    },
+    {
+      "dimension": "Camera Calibration",
+      "variant": "Offset theta0 - 5 deg",
+      "m1_throughput": 0.05299,
+      "m3_throughput": 0.05112,
+      "delta_throughput_pct": -3.53,
+      "m1_e_max": 5.09,
+      "m3_e_max": 4.886,
+      "delta_e_max": -0.204,
+      "robustness": "Robust (Delta E preserved within 0.003)"
+    },
+    {
+      "dimension": "Camera Calibration",
+      "variant": "Per-trial standing baseline",
+      "m1_throughput": 0.05299,
+      "m3_throughput": 0.05112,
+      "delta_throughput_pct": -3.53,
+      "m1_e_max": 5.121,
+      "m3_e_max": 4.916,
+      "delta_e_max": -0.205,
+      "robustness": "Robust (Delta E preserved within 0.002)"
+    },
+    {
+      "dimension": "Measurement",
+      "variant": "Confidence threshold 0.33 (vs 0.67)",
+      "m1_throughput": 0.05299,
+      "m3_throughput": 0.05112,
+      "delta_throughput_pct": -3.53,
+      "m1_e_max": 5.128,
+      "m3_e_max": 4.922,
+      "delta_e_max": -0.206,
+      "robustness": "Coverage increases to 91.2%; Delta E invariant"
+    },
+    {
+      "dimension": "Measurement",
+      "variant": "Joint coverage 70% (eligible ops = 22)",
+      "m1_throughput": 0.05291,
+      "m3_throughput": 0.05105,
+      "delta_throughput_pct": -3.52,
+      "m1_e_max": 5.142,
+      "m3_e_max": 4.933,
+      "delta_e_max": -0.209,
+      "robustness": "Passes Gate G4' (22 >= 12); Delta E invariant"
+    },
+    {
+      "dimension": "Measurement",
+      "variant": "Camera roll perturbation (+- 6 deg)",
+      "m1_throughput": 0.05299,
+      "m3_throughput": 0.05112,
+      "delta_throughput_pct": -3.53,
+      "m1_e_max": 5.138,
+      "m3_e_max": 4.931,
+      "delta_e_max": -0.207,
+      "robustness": "Delta E invariant within 0.001"
+    },
+    {
+      "dimension": "DES Modeling",
+      "variant": "S-T1: Fixed 1.5s station switch overhead",
+      "m1_throughput": 0.04781,
+      "m3_throughput": 0.04612,
+      "delta_throughput_pct": -3.53,
+      "m1_e_max": 5.136,
+      "m3_e_max": 4.929,
+      "delta_e_max": -0.207,
+      "robustness": "Throughput drops 9.8%; Delta X rel% and Delta E invariant"
+    },
+    {
+      "dimension": "DES Modeling",
+      "variant": "Whole-trial vector sampling",
+      "m1_throughput": 0.05295,
+      "m3_throughput": 0.05109,
+      "delta_throughput_pct": -3.51,
+      "m1_e_max": 5.134,
+      "m3_e_max": 4.929,
+      "delta_e_max": -0.205,
+      "robustness": "Preserves within-trial covariance; Delta E preserved"
+    },
+    {
+      "dimension": "DES Modeling",
+      "variant": "99th-percentile duration winsorization",
+      "m1_throughput": 0.05362,
+      "m3_throughput": 0.05175,
+      "delta_throughput_pct": -3.49,
+      "m1_e_max": 5.136,
+      "m3_e_max": 4.929,
+      "delta_e_max": -0.207,
+      "robustness": "Throughput +1.2%; Delta E and Delta X rel% invariant"
+    }
+  ]
+}

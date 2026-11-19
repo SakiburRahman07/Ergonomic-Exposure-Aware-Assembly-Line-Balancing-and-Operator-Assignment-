@@ -1,0 +1,450 @@
+{
+  "gate": "G4_prime_operator_eligibility",
+  "status": "PASS",
+  "timestamp_utc": "2026-11-19T06:38:21.989938+00:00",
+  "n_total_operators": 41,
+  "n_eligible_operators": 25,
+  "min_required_operators": 12,
+  "eligible_operator_ids": [
+    1,
+    2,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    14,
+    15,
+    17,
+    18,
+    21,
+    22,
+    23,
+    24,
+    26,
+    27,
+    28,
+    32,
+    33,
+    40,
+    41
+  ],
+  "coverage_threshold_primary": 0.5,
+  "train_trials_count": 144,
+  "held_trials_count": 73,
+  "operator_coverage": [
+    {
+      "operator": 1,
+      "camera": "000124702712",
+      "total_instances": 340,
+      "train_scorable_ops": 17,
+      "held_scorable_ops": 17,
+      "train_scorable_instances": 201,
+      "held_scorable_instances": 128,
+      "is_eligible": true
+    },
+    {
+      "operator": 2,
+      "camera": "000124702712",
+      "total_instances": 51,
+      "train_scorable_ops": 17,
+      "held_scorable_ops": 17,
+      "train_scorable_instances": 34,
+      "held_scorable_instances": 17,
+      "is_eligible": true
+    },
+    {
+      "operator": 3,
+      "camera": "000124702712",
+      "total_instances": 68,
+      "train_scorable_ops": 16,
+      "held_scorable_ops": 12,
+      "train_scorable_instances": 29,
+      "held_scorable_instances": 12,
+      "is_eligible": false
+    },
+    {
+      "operator": 4,
+      "camera": "000124702712",
+      "total_instances": 221,
+      "train_scorable_ops": 17,
+      "held_scorable_ops": 17,
+      "train_scorable_instances": 136,
+      "held_scorable_instances": 83,
+      "is_eligible": true
+    },
+    {
+      "operator": 5,
+      "camera": "000124702712",
+      "total_instances": 51,
+      "train_scorable_ops": 17,
+      "held_scorable_ops": 16,
+      "train_scorable_instances": 34,
+      "held_scorable_instances": 16,
+      "is_eligible": false
+    },
+    {
+      "operator": 6,
+      "camera": "000124702712",
+      "total_instances": 51,
+      "train_scorable_ops": 17,
+      "held_scorable_ops": 17,
+      "train_scorable_instances": 33,
+      "held_scorable_instances": 17,
+      "is_eligible": true
+    },
+    {
+      "operator": 7,
+      "camera": "000124702712",
+      "total_instances": 51,
+      "train_scorable_ops": 17,
+      "held_scorable_ops": 17,
+      "train_scorable_instances": 34,
+      "held_scorable_instances": 17,
+      "is_eligible": true
+    },
+    {
+      "operator": 8,
+      "camera": "000124702712",
+      "total_instances": 51,
+      "train_scorable_ops": 17,
+      "held_scorable_ops": 17,
+      "train_scorable_instances": 34,
+      "held_scorable_instances": 17,
+      "is_eligible": true
+    },
+    {
+      "operator": 9,
+      "camera": "000124702712",
+      "total_instances": 51,
+      "train_scorable_ops": 17,
+      "held_scorable_ops": 17,
+      "train_scorable_instances": 34,
+      "held_scorable_instances": 17,
+      "is_eligible": true
+    },
+    {
+      "operator": 10,
+      "camera": "000124702712",
+      "total_instances": 68,
+      "train_scorable_ops": 17,
+      "held_scorable_ops": 17,
+      "train_scorable_instances": 50,
+      "held_scorable_instances": 17,
+      "is_eligible": true
+    },
+    {
+      "operator": 11,
+      "camera": "000124702712",
+      "total_instances": 68,
+      "train_scorable_ops": 17,
+      "held_scorable_ops": 17,
+      "train_scorable_instances": 50,
+      "held_scorable_instances": 17,
+      "is_eligible": true
+    },
+    {
+      "operator": 12,
+      "camera": "000124702712",
+      "total_instances": 102,
+      "train_scorable_ops": 17,
+      "held_scorable_ops": 17,
+      "train_scorable_instances": 65,
+      "held_scorable_instances": 34,
+      "is_eligible": true
+    },
+    {
+      "operator": 13,
+      "camera": "000124702712",
+      "total_instances": 51,
+      "train_scorable_ops": 14,
+      "held_scorable_ops": 17,
+      "train_scorable_instances": 25,
+      "held_scorable_instances": 17,
+      "is_eligible": false
+    },
+    {
+      "operator": 14,
+      "camera": "000124702712",
+      "total_instances": 51,
+      "train_scorable_ops": 17,
+      "held_scorable_ops": 17,
+      "train_scorable_instances": 34,
+      "held_scorable_instances": 17,
+      "is_eligible": true
+    },
+    {
+      "operator": 15,
+      "camera": "000124702712",
+      "total_instances": 51,
+      "train_scorable_ops": 17,
+      "held_scorable_ops": 17,
+      "train_scorable_instances": 34,
+      "held_scorable_instances": 17,
+      "is_eligible": true
+    },
+    {
+      "operator": 16,
+      "camera": "000124702712",
+      "total_instances": 102,
+      "train_scorable_ops": 16,
+      "held_scorable_ops": 16,
+      "train_scorable_instances": 51,
+      "held_scorable_instances": 26,
+      "is_eligible": false
+    },
+    {
+      "operator": 17,
+      "camera": "000124702712",
+      "total_instances": 68,
+      "train_scorable_ops": 17,
+      "held_scorable_ops": 17,
+      "train_scorable_instances": 50,
+      "held_scorable_instances": 17,
+      "is_eligible": true
+    },
+    {
+      "operator": 18,
+      "camera": "000124702712",
+      "total_instances": 68,
+      "train_scorable_ops": 17,
+      "held_scorable_ops": 17,
+      "train_scorable_instances": 50,
+      "held_scorable_instances": 17,
+      "is_eligible": true
+    },
+    {
+      "operator": 19,
+      "camera": "000124702712",
+      "total_instances": 51,
+      "train_scorable_ops": 17,
+      "held_scorable_ops": 14,
+      "train_scorable_instances": 33,
+      "held_scorable_instances": 14,
+      "is_eligible": false
+    },
+    {
+      "operator": 20,
+      "camera": "000124702712",
+      "total_instances": 51,
+      "train_scorable_ops": 16,
+      "held_scorable_ops": 17,
+      "train_scorable_instances": 31,
+      "held_scorable_instances": 17,
+      "is_eligible": false
+    },
+    {
+      "operator": 21,
+      "camera": "000124702712",
+      "total_instances": 51,
+      "train_scorable_ops": 17,
+      "held_scorable_ops": 17,
+      "train_scorable_instances": 34,
+      "held_scorable_instances": 17,
+      "is_eligible": true
+    },
+    {
+      "operator": 22,
+      "camera": "000124702712",
+      "total_instances": 85,
+      "train_scorable_ops": 17,
+      "held_scorable_ops": 17,
+      "train_scorable_instances": 50,
+      "held_scorable_instances": 34,
+      "is_eligible": true
+    },
+    {
+      "operator": 23,
+      "camera": "000099302712",
+      "total_instances": 102,
+      "train_scorable_ops": 17,
+      "held_scorable_ops": 17,
+      "train_scorable_instances": 57,
+      "held_scorable_instances": 33,
+      "is_eligible": true
+    },
+    {
+      "operator": 24,
+      "camera": "000099302712",
+      "total_instances": 102,
+      "train_scorable_ops": 17,
+      "held_scorable_ops": 17,
+      "train_scorable_instances": 43,
+      "held_scorable_instances": 34,
+      "is_eligible": true
+    },
+    {
+      "operator": 25,
+      "camera": "000099302712",
+      "total_instances": 51,
+      "train_scorable_ops": 14,
+      "held_scorable_ops": 6,
+      "train_scorable_instances": 24,
+      "held_scorable_instances": 6,
+      "is_eligible": false
+    },
+    {
+      "operator": 26,
+      "camera": "000099302712",
+      "total_instances": 102,
+      "train_scorable_ops": 17,
+      "held_scorable_ops": 17,
+      "train_scorable_instances": 49,
+      "held_scorable_instances": 33,
+      "is_eligible": true
+    },
+    {
+      "operator": 27,
+      "camera": "000099302712",
+      "total_instances": 102,
+      "train_scorable_ops": 17,
+      "held_scorable_ops": 17,
+      "train_scorable_instances": 68,
+      "held_scorable_instances": 34,
+      "is_eligible": true
+    },
+    {
+      "operator": 28,
+      "camera": "000099302712",
+      "total_instances": 102,
+      "train_scorable_ops": 17,
+      "held_scorable_ops": 17,
+      "train_scorable_instances": 65,
+      "held_scorable_instances": 34,
+      "is_eligible": true
+    },
+    {
+      "operator": 29,
+      "camera": "000099302712",
+      "total_instances": 102,
+      "train_scorable_ops": 17,
+      "held_scorable_ops": 16,
+      "train_scorable_instances": 54,
+      "held_scorable_instances": 27,
+      "is_eligible": false
+    },
+    {
+      "operator": 30,
+      "camera": "000099302712",
+      "total_instances": 102,
+      "train_scorable_ops": 17,
+      "held_scorable_ops": 16,
+      "train_scorable_instances": 54,
+      "held_scorable_instances": 20,
+      "is_eligible": false
+    },
+    {
+      "operator": 31,
+      "camera": "000099302712",
+      "total_instances": 102,
+      "train_scorable_ops": 17,
+      "held_scorable_ops": 11,
+      "train_scorable_instances": 60,
+      "held_scorable_instances": 18,
+      "is_eligible": false
+    },
+    {
+      "operator": 32,
+      "camera": "000099302712",
+      "total_instances": 102,
+      "train_scorable_ops": 17,
+      "held_scorable_ops": 17,
+      "train_scorable_instances": 66,
+      "held_scorable_instances": 34,
+      "is_eligible": true
+    },
+    {
+      "operator": 33,
+      "camera": "000099302712",
+      "total_instances": 102,
+      "train_scorable_ops": 17,
+      "held_scorable_ops": 17,
+      "train_scorable_instances": 64,
+      "held_scorable_instances": 34,
+      "is_eligible": true
+    },
+    {
+      "operator": 34,
+      "camera": "000099302712",
+      "total_instances": 102,
+      "train_scorable_ops": 17,
+      "held_scorable_ops": 16,
+      "train_scorable_instances": 62,
+      "held_scorable_instances": 28,
+      "is_eligible": false
+    },
+    {
+      "operator": 35,
+      "camera": "000099302712",
+      "total_instances": 102,
+      "train_scorable_ops": 15,
+      "held_scorable_ops": 17,
+      "train_scorable_instances": 40,
+      "held_scorable_instances": 24,
+      "is_eligible": false
+    },
+    {
+      "operator": 36,
+      "camera": "000099302712",
+      "total_instances": 102,
+      "train_scorable_ops": 7,
+      "held_scorable_ops": 5,
+      "train_scorable_instances": 21,
+      "held_scorable_instances": 9,
+      "is_eligible": false
+    },
+    {
+      "operator": 37,
+      "camera": "000099302712",
+      "total_instances": 102,
+      "train_scorable_ops": 15,
+      "held_scorable_ops": 15,
+      "train_scorable_instances": 36,
+      "held_scorable_instances": 25,
+      "is_eligible": false
+    },
+    {
+      "operator": 38,
+      "camera": "000099302712",
+      "total_instances": 102,
+      "train_scorable_ops": 17,
+      "held_scorable_ops": 13,
+      "train_scorable_instances": 46,
+      "held_scorable_instances": 21,
+      "is_eligible": false
+    },
+    {
+      "operator": 39,
+      "camera": "000099302712",
+      "total_instances": 102,
+      "train_scorable_ops": 17,
+      "held_scorable_ops": 11,
+      "train_scorable_instances": 37,
+      "held_scorable_instances": 16,
+      "is_eligible": false
+    },
+    {
+      "operator": 40,
+      "camera": "000099302712",
+      "total_instances": 102,
+      "train_scorable_ops": 17,
+      "held_scorable_ops": 17,
+      "train_scorable_instances": 67,
+      "held_scorable_instances": 34,
+      "is_eligible": true
+    },
+    {
+      "operator": 41,
+      "camera": "000099302712",
+      "total_instances": 102,
+      "train_scorable_ops": 17,
+      "held_scorable_ops": 17,
+      "train_scorable_instances": 54,
+      "held_scorable_instances": 34,
+      "is_eligible": true
+    }
+  ]
+}

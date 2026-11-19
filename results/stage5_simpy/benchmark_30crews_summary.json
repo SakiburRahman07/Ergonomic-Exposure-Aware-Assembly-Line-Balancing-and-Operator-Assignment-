@@ -1,0 +1,9 @@
+{
+  "n_crews": 30,
+  "replications_per_crew_method": 10,
+  "total_runs": 1800,
+  "wall_clock_seconds": 194.4586865901947,
+  "ms_per_run": 108.03260366121928,
+  "seconds_per_crew": 6.481956219673156,
+  "extrapolated_1000_crews_minutes": 108.03260366121928
+}

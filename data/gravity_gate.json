@@ -1,0 +1,83 @@
+{
+ "G1": true,
+ "G8": false,
+ "cameras": {
+  "000099302712": {
+   "n_trials": 111,
+   "a11": {
+    "n_with_leading": 87,
+    "lead_flex_median": -1.4998280599786766,
+    "lead_flex_p5_p95": [
+     -6.296686575776565,
+     3.4833903348719333
+    ],
+    "lead_lat_median": 1.2362875913718765,
+    "work_flex_median": 13.53006107848757,
+    "work_lat_median": 3.6242968600664742
+   },
+   "a17": {
+    "n_with_leading": 87,
+    "lead_flex_median": -7.499828059978695,
+    "lead_flex_p5_p95": [
+     -12.296686575776562,
+     -2.5166096651280783
+    ],
+    "lead_lat_median": 1.2468233981366188,
+    "work_flex_median": 7.530061078487574,
+    "work_lat_median": 3.5753294988764335
+   },
+   "a23": {
+    "n_with_leading": 87,
+    "lead_flex_median": -13.499828059978677,
+    "lead_flex_p5_p95": [
+     -18.296686575776555,
+     -8.516609665128078
+    ],
+    "lead_lat_median": 1.2715873207286588,
+    "work_flex_median": 1.5300610784875621,
+    "work_lat_median": 3.5648768744821107
+   }
+  },
+  "000124702712": {
+   "n_trials": 106,
+   "a11": {
+    "n_with_leading": 106,
+    "lead_flex_median": 13.181442432687588,
+    "lead_flex_p5_p95": [
+     7.420442608516634,
+     20.489238883867824
+    ],
+    "lead_lat_median": 0.9660454944217327,
+    "work_flex_median": 26.446834159732518,
+    "work_lat_median": 3.8287689972188517
+   },
+   "a17": {
+    "n_with_leading": 106,
+    "lead_flex_median": 7.181442432687593,
+    "lead_flex_p5_p95": [
+     1.4204426085166397,
+     14.489238883867817
+    ],
+    "lead_lat_median": 0.9449355474768435,
+    "work_flex_median": 20.44683415973253,
+    "work_lat_median": 3.6947735085561213
+   },
+   "a23": {
+    "n_with_leading": 106,
+    "lead_flex_median": 1.1814424326875885,
+    "lead_flex_p5_p95": [
+     -4.579557391483356,
+     8.489238883867817
+    ],
+    "lead_lat_median": 0.9369656223357379,
+    "work_flex_median": 14.446834159732534,
+    "work_lat_median": 3.5476027497137808
+   }
+  }
+ },
+ "camera_trunk_abs_ok": {
+  "000099302712": true,
+  "000124702712": true
+ },
+ "camera_diff": 14.681270492666288
+}

@@ -1,0 +1,15 @@
+{
+  "stage": "S3_SEGMENTATION_SPLIT",
+  "status": "COMPLETED",
+  "timestamp_utc": "2026-11-19T06:43:25.993997+00:00",
+  "n_eligible_operators": 25,
+  "n_operations": 17,
+  "t_train_overall_mean_s": 6.118,
+  "e_train_overall_mean_rula": 4.429,
+  "exploratory_mixed_model": {
+    "beta_rula": -0.0577,
+    "p_value": 4.655167e-06,
+    "pct_duration_change": -5.61
+  },
+  "zero_leakage_pass": true
+}

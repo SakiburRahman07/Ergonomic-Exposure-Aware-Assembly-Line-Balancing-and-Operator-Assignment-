@@ -1,0 +1,5 @@
+G1': 217 npz loaded; shapes/present-counts/manifest consistent for all: True; inconsistent trials: []
+   label rows 642268 = frames present 638378 + absent 3890  (of the absent, ambiguous = 3)
+G1' PASS
+
+G8' per camera (trial-level medians; a trial contributes if it has >= 5 valid leading frames)

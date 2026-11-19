@@ -1,0 +1,117 @@
+=== (1)/(4) STANDING (pre-operation) trunk flexion at nominal alpha = 17, per camera; trial = unit; baseline needs >= 15 valid frames ===
+camera 000099302712: trials 111, operators 19
+   valid standing frames per trial: median 18, IQR [9, 25], min 0, max 62 (30 fps; 15 frames = 0.5 s)
+   trials with >=  5 valid standing frames:  87 of 111
+   trials with >= 15 valid standing frames:  66 of 111
+   trials with >= 30 valid standing frames:  22 of 111
+   trials with NO leading segment in the labels: 23 ; with a leading segment but < 15 valid frames: 22
+   trial baselines b_t (usable trials): n= 66 median  -7.51 IQR [ -8.84,  -6.13] (width 2.71) SD 4.21 MAD*1.4826 2.05 min -13.3 max +17.3
+   per-trial within-segment SD of flexion: median 0.56 deg (frames inside a standing segment are stable)
+camera 000124702712: trials 106, operators 22
+   valid standing frames per trial: median 41, IQR [30, 50], min 16, max 153 (30 fps; 15 frames = 0.5 s)
+   trials with >=  5 valid standing frames: 106 of 106
+   trials with >= 15 valid standing frames: 106 of 106
+   trials with >= 30 valid standing frames:  83 of 106
+   trials with NO leading segment in the labels: 0 ; with a leading segment but < 15 valid frames: 0
+   trial baselines b_t (usable trials): n=106 median  +7.18 IQR [ +4.09,  +9.87] (width 5.78) SD 4.34 MAD*1.4826 4.13 min -2.1 max +22.7
+   per-trial within-segment SD of flexion: median 0.77 deg (frames inside a standing segment are stable)
+trials WITHOUT sufficient calibration data (45): IDU023V002(99302,0) IDU023V005(99302,0) IDU024V005(99302,0) IDU024V006(99302,8) IDU026V004(99302,0) IDU028V003(99302,0) IDU028V006(99302,0) IDU029V003(99302,0) IDU029V006(99302,2) IDU030V002(99302,10) IDU030V003(99302,11) IDU030V004(99302,0) IDU030V005(99302,0) IDU030V006(99302,0) IDU031V001(99302,0) IDU031V004(99302,0) IDU031V005(99302,0) IDU031V006(99302,0) IDU032V002(99302,0) IDU032V003(99302,0) IDU032V005(99302,0) IDU032V006(99302,0) IDU034V004(99302,0) IDU034V005(99302,9) IDU034V006(99302,0) IDU035V001(99302,14) IDU036V003(99302,0) IDU036V004(99302,12) IDU036V005(99302,0) IDU036V006(99302,0) IDU037V001(99302,13) IDU037V002(99302,12) IDU037V003(99302,13) IDU037V005(99302,9) IDU038V004(99302,13) IDU039V001(99302,11) IDU039V002(99302,6) IDU039V005(99302,6) IDU040V002(99302,12) IDU040V004(99302,9) IDU040V006(99302,12) IDU041V003(99302,12) IDU041V004(99302,14) IDU041V005(99302,12) IDU041V006(99302,10)
+operators with NO usable baseline trial at all: none
+
+=== (2) camera-specific estimate (robust: median of trial medians) ===
+camera 000099302712: m_c = -7.51 deg
+camera 000124702712: m_c = +7.18 deg
+anchor candidates theta0: pooled trial median +3.84 ; mean of the two camera medians -0.17 ; vertical 0.00. (a COMMON offset is not identifiable from the data)
+   primary (theta0 = mean of camera medians -0.17): flexion correction = -(-7.35) deg  =>  alpha_c = 17 + -7.35 = 9.65 deg   [anchor 0: alpha_c = 9.49]
+   primary (theta0 = mean of camera medians -0.17): flexion correction = -(+7.35) deg  =>  alpha_c = 17 + +7.35 = 24.35 deg   [anchor 0: alpha_c = 24.18]
+   (pooled-trial-median anchor would be +3.84; it is composition-dependent and is NOT used)
+   between-camera difference of medians at alpha=17: +14.69 deg (000124702712 minus 000099302712)
+
+=== (3) uncertainty: bootstrap over TRIALS within camera (B=10000) and, because trials of one operator are correlated, over OPERATORS (cluster) ===
+   trial-level                camera 000099302712: m_c -7.51  95% CI [-7.89, -7.04]  (SE 0.19)  =>  alpha_c CI [9.27, 10.12]
+   trial-level                camera 000124702712: m_c +7.18  95% CI [+6.03, +7.90]  (SE 0.48)  =>  alpha_c CI [23.19, 25.07]
+   trial-level                difference +14.69 deg  95% CI [+13.51, +15.53]
+   operator-level (cluster)   camera 000099302712: m_c -7.51  95% CI [-8.01, -6.77]  (SE 0.30)  =>  alpha_c CI [9.16, 10.39]
+   operator-level (cluster)   camera 000124702712: m_c +7.18  95% CI [+5.65, +8.04]  (SE 0.68)  =>  alpha_c CI [22.82, 25.21]
+   operator-level (cluster)   difference +14.69 deg  95% CI [+12.97, +15.87]
+   variance structure of trial baselines (usable trials): 
+      camera 000099302712: within-operator SD 3.21 deg, SD of operator means 3.23 deg (operators 19); baseline vs trial index (Spearman) -0.07
+      camera 000124702712: within-operator SD 2.44 deg, SD of operator means 3.55 deg (operators 22); baseline vs trial index (Spearman) 0.22
+   drift inside a standing segment (2nd half minus 1st half, 172 trials): median +0.13 deg, IQR [-0.42, +0.81]
+   standing baseline vs working-posture median across trials (usable trials; shows how much of between-trial working lean is shared with the standing baseline):
+      camera 000099302712: Pearson r = +0.45 across trials; within-operator (operator means removed) r = +0.65
+      camera 000124702712: Pearson r = +0.40 across trials; within-operator (operator means removed) r = +0.37
+   usable baseline trials per operator (min / median / max): camera 99302: 1 / 3 / 6 (operators with exactly 1: 1); camera 24702: 3 / 3 / 20 (operators with exactly 1: 0)
+
+=== independent gravity reference (NOT used to calibrate): standing leg axis hip->knee, alpha = 17, confidence >= 0.33 (knees are model-predicted when hidden by the table) ===
+   camera 000099302712: n= 66 median -13.25 IQR [-30.87,  -6.25] (width 24.62) SD 18.93 MAD*1.4826 13.02 min -63.7 max +6.2
+   camera 000124702712: n=106 median  -2.60 IQR [-13.07,  +2.35] (width 15.42) SD 14.38 MAD*1.4826 9.21 min -52.3 max +9.7
+   trial-level bootstrap 95% CI of the leg-axis difference: [+7.57, +16.92] (consistent with the trunk difference +14.69 if it contains it; excludes 0 if the lower bound > 0)
+   between-camera difference of leg-axis medians: +10.65 deg  (trunk-axis difference: +14.69 deg). Same sign and similar size => the offset is in the camera pitch, not only in how people stand;
+   this corroborates but does NOT prove a purely technical cause (camera is confounded with operator and laboratory).
+
+=== (5)/(6) trunk-flexion distributions under the three corrections ===
+   STANDING frames (used for calibration => the camera/trial rows are zero by construction; shown for completeness):
+      global   camera 99302 median -7.51 | camera 24702 median +7.18 ; difference +14.69
+      camera   camera 99302 median -0.17 | camera 24702 median -0.17 ; difference +0.00
+      trial    camera 99302 median -0.17 | camera 24702 median -0.17 ; difference +0.00
+   WORKING frames (OUT-OF-SAMPLE check: never used for calibration). Pooled frames per camera; per-trial medians; difference between cameras:
+      correction = global
+         camera 000099302712: pooled frames n=244664 median  +7.55 IQR [ +0.95, +15.26] p5   -5.8 p95  +28.1 | trial medians: n=111 median  +7.53 IQR [ +4.83, +11.00] (width 6.17) SD 5.81 MAD*1.4826 4.35 min -2.4 max +26.8
+         camera 000124702712: pooled frames n=372006 median +22.09 IQR [+14.10, +32.35] p5   +6.0 p95  +49.9 | trial medians: n=106 median +20.45 IQR [+16.70, +30.02] (width 13.32) SD 9.46 MAD*1.4826 6.87 min +10.4 max +51.9
+         => between-camera difference of per-trial working-flexion medians: +12.92 deg
+      correction = camera
+         camera 000099302712: pooled frames n=244664 median +14.89 IQR [ +8.29, +22.61] p5   +1.6 p95  +35.5 | trial medians: n=111 median +14.88 IQR [+12.18, +18.35] (width 6.17) SD 5.81 MAD*1.4826 4.35 min +4.9 max +34.2
+         camera 000124702712: pooled frames n=372006 median +14.75 IQR [ +6.76, +25.00] p5   -1.3 p95  +42.6 | trial medians: n=106 median +13.10 IQR [ +9.35, +22.67] (width 13.32) SD 9.46 MAD*1.4826 6.87 min +3.1 max +44.6
+         => between-camera difference of per-trial working-flexion medians: -1.78 deg
+      correction = trial
+         camera 000099302712: pooled frames n=244664 median +14.83 IQR [ +8.20, +22.28] p5   +1.5 p95  +35.1 | trial medians: n=111 median +14.99 IQR [+12.29, +18.29] (width 5.99) SD 5.65 MAD*1.4826 4.28 min +4.9 max +34.5
+         camera 000124702712: pooled frames n=372006 median +14.60 IQR [ +7.17, +24.40] p5   -1.3 p95  +40.8 | trial medians: n=106 median +13.58 IQR [+10.45, +20.54] (width 10.08) SD 8.67 MAD*1.4826 7.05 min +0.4 max +37.0
+         => between-camera difference of per-trial working-flexion medians: -1.41 deg
+   all 217 trials pooled, global: median +16.35 IQR [ +7.62, +26.39] p5   -2.6 p95  +45.7 ; share of working frames with flexion > 20 deg (RULA trunk 3): 40.2%, > 60: 0.79%
+   all 217 trials pooled, camera: median +14.81 IQR [ +7.46, +23.89] p5   -0.4 p95  +40.2 ; share of working frames with flexion > 20 deg (RULA trunk 3): 33.9%, > 60: 0.30%
+   all 217 trials pooled, trial : median +14.70 IQR [ +7.62, +23.45] p5   -0.4 p95  +38.6 ; share of working frames with flexion > 20 deg (RULA trunk 3): 33.3%, > 60: 0.32%
+
+=== (8) stability ===
+leave-one-TRIAL-out: difference of camera medians ranges +14.68 .. +14.70 (full-sample +14.69); max change of any camera median 0.01 deg
+leave-one-OPERATOR-out: difference ranges +14.29 .. +14.90; max change of any camera median 0.41 deg; most influential operators: [(1, -0.41), (22, 0.21), (3, 0.16)]
+alternative estimators / settings (difference of camera locations at alpha=17, m_24702 - m_99302):
+   median of trial baselines (primary)    +14.69   (camera locations -7.51, +7.18)
+   20% trimmed mean                       +14.59   (camera locations -7.49, +7.10)
+   mean                                   +14.59   (camera locations -7.05, +7.54)
+   median of operator means               +14.95   (camera locations -7.40, +7.54)
+   min valid standing frames  5: trials used 193 ; difference +14.68
+   min valid standing frames 15: trials used 172 ; difference +14.69
+   min valid standing frames 30: trials used 105 ; difference +14.51
+   first half of standing segment only: difference +14.53 ; second half only: +14.94
+
+=== (7) effect on RULA on a SMALL SAMPLE (diagnostic; one trial per operator, seed 0; the posture pipeline of Stage 2 is used only to count score changes) ===
+sample: 41 trials (19 on 99302, 22 on 24702); bilateral operation frames compared per variant (frames scorable under both)
+variant vs global alpha=17         camera      frames  grand score   action level    trunk comp.   mean |d| mean RULA
+global alpha=17 (reference)        99302        31538         0.0%           0.0%           0.0%      0.000      3.93
+global alpha=17 (reference)        24702        84003         0.0%           0.0%           0.0%      0.000      4.86
+global alpha=17 (reference)        all         115541         0.0%           0.0%           0.0%      0.000      4.61
+camera-specific                    99302        31538        15.5%           9.4%          16.8%      0.216      4.14
+camera-specific                    24702        84003        22.7%          14.0%          26.5%      0.305      4.56
+camera-specific                    all         115541        20.8%          12.7%          23.9%      0.280      4.45
+per-trial baseline                 99302        31538        15.6%           9.6%          16.8%      0.220      4.15
+per-trial baseline                 24702        84003        24.5%          14.9%          28.5%      0.328      4.54
+per-trial baseline                 all         115541        22.1%          13.4%          25.3%      0.298      4.43
+camera-specific, anchor +5 deg     99302        31538         4.3%           2.4%           4.7%      0.056      3.98
+camera-specific, anchor +5 deg     24702        84003        32.8%          20.5%          38.4%      0.438      4.43
+camera-specific, anchor +5 deg     all         115541        25.0%          15.5%          29.2%      0.334      4.30
+camera-specific, anchor -5 deg     99302        31538        30.8%          19.3%          33.9%      0.437      4.36
+camera-specific, anchor -5 deg     24702        84003         7.7%           4.6%           9.3%      0.101      4.76
+camera-specific, anchor -5 deg     all         115541        14.0%           8.6%          16.0%      0.193      4.65
+same variants compared with the CAMERA-SPECIFIC primary correction (what the unidentifiable common offset / the per-trial refinement change):
+variant vs camera-specific         camera      frames  grand score   action level
+per-trial baseline                 99302        31538         1.9%           1.2%
+per-trial baseline                 24702        84003         7.1%           4.0%
+per-trial baseline                 all         115541         5.7%           3.3%
+camera-specific, anchor +5 deg     99302        31538        11.3%           7.0%
+camera-specific, anchor +5 deg     24702        84003        10.2%           6.5%
+camera-specific, anchor +5 deg     all         115541        10.5%           6.6%
+camera-specific, anchor -5 deg     99302        31538        15.5%           9.9%
+camera-specific, anchor -5 deg     24702        84003        15.1%           9.3%
+camera-specific, anchor -5 deg     all         115541        15.2%           9.5%
+camera gap in mean RULA grand score (24702 minus 99302), bilateral frames of the sample: global alpha=17 +0.94 ; camera-specific +0.42 ; per-trial +0.40

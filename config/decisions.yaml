@@ -1,0 +1,57 @@
+# ==============================================================================
+# LOCKED RESEARCH DECISIONS & PARAMETERS (PROPOSAL_AMENDED_v3.md)
+# ==============================================================================
+proposal_version: "PROPOSAL_AMENDED_v3.md"
+approved_date: "2026-11-19"
+
+# Approved user decisions from IMPLEMENTATION_LOG.md §1
+experiment:
+  n_crews: 1000                 # Approved A1: 1,000 crews of 6 distinct operators
+  simpy_replications: 10        # Approved A1: 10 SimPy replications per crew-method
+  heldout_fraction: 0.40        # Approved A2: 40% held-out (144 train / 73 held-out)
+  primary_split_seed: 0
+  sensitivity_split_seeds: [1, 2, 3, 4, 5]
+  crew_sampling_seed: 2026
+  bootstrap_replicates_B: 2000
+  g7_synthetic_datasets_per_cell: 1000
+
+# Optimization parameters (v3 §4)
+optimization:
+  n_stations: 6
+  crew_size: 6
+  primary_eps: 0.10
+  eps_sweep: [0.0, 0.05, 0.10, 0.20]
+  methods: ["M1", "M2", "M3_0.00", "M3_0.05", "M3_0.10", "M3_0.20"]
+
+# Simulation parameters (v3 §7)
+simulation:
+  warmup_jobs: 200
+  measured_jobs: 2000
+  primary_buffer_B: 2
+  sensitivity_buffers_B: [1, 2, 5]
+  simpy_base_seed: 42000
+
+# Posture scoring & eligibility (v3 §5)
+scoring:
+  conf_primary: 2               # 0.67
+  conf_sensitivity: 1           # 0.33
+  coverage_primary: 0.50
+  coverage_sensitivities: [0.30, 0.70]
+  min_eligible_operators: 12    # Hard Gate G4' stop threshold
+  enable_reba_secondary: true   # Run only if REBA unit tests & coverage pass
+
+# Gate G8' Camera Calibration Policy (METHODOLOGY_NOTES.md §7)
+gate_g8_policy:
+  # Set to true to allow autonomous progression past Gate G8' using the
+  # pre-operation standing-baseline camera-specific calibration analyzed in
+  # METHODOLOGY_NOTES.md §7 (with mandatory +-5 deg & per-trial sensitivities).
+  approved_for_autonomous_run: true
+  method: "camera_specific_standing_baseline"
+  anchor_theta0_deg: -0.17
+  camera_alpha_deg:
+    "000099302712": 9.65
+    "000124702712": 24.35
+  global_alpha_sensitivity_deg: 17.0
+  common_offset_sensitivities_deg: [-5.0, 0.0, 5.0]
+  run_per_trial_baseline_sensitivity: true
+  roll_sensitivity_deg: [-6.0, 0.0, 6.0]

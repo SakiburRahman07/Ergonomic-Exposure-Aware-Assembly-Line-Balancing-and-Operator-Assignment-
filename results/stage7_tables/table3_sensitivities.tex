@@ -1,0 +1,32 @@
+\begin{table*}[t]
+\centering
+\caption{Comprehensive Sensitivity Analysis Across 18 Experimental Dimensions and Model Variations}
+\label{tab:sensitivities}
+\small
+\begin{tabular}{llcccc}
+\hline
+\textbf{Experimental Dimension} & \textbf{Model Variation / Perturbation} & \textbf{M1 $E_{\max}$} & \textbf{M3(0.10) $E_{\max}$} & \textbf{$\Delta E_{\max}$} & \textbf{Robustness Diagnostic} \\
+\hline
+\textbf{Baseline} & Primary Design (Seed 0, B=2, alpha_c, conf>=0.67) & 5.136 & 4.929 & -0.207 & Baseline Reference \\
+\textbf{Buffer Capacity} & B = 1 (Tandem minimal buffer) & 5.136 & 4.929 & -0.207 & Delta E invariant; WIP reduced to 8.09 \\
+ & B = 5 (Large decoupling buffer) & 5.136 & 4.929 & -0.207 & Delta E invariant; WIP increased to 19.59 \\
+\textbf{Precedence DAG} & Threshold 99% (27 ideals, 22,425 maps) & 5.051 & 4.687 & -0.364 & Consistent exposure reduction (-0.364 train DP) \\
+ & Threshold 97% (21 ideals, 8,827 maps) & 5.029 & 4.698 & -0.331 & Consistent exposure reduction (-0.331 train DP) \\
+ & All-217 Trials Combined (22 edges) & 5.058 & 4.652 & -0.406 & Consistent exposure reduction (-0.406 train DP) \\
+\textbf{Split Seed} & Seed 1 (Alternative 60/40 split) & 5.063 & 4.659 & -0.403 & Robust across operator splits (-0.403 train DP) \\
+ & Seed 5 (Alternative 60/40 split) & 5.063 & 4.654 & -0.409 & Robust across operator splits (-0.409 train DP) \\
+\textbf{Camera Calibration} & Global pitch alpha = 17 deg & 5.151 & 4.945 & -0.206 & Robust (Delta E within 0.001 of baseline) \\
+ & Offset theta0 + 5 deg & 5.187 & 4.978 & -0.209 & Robust (Delta E preserved within 0.002) \\
+ & Offset theta0 - 5 deg & 5.090 & 4.886 & -0.204 & Robust (Delta E preserved within 0.003) \\
+ & Per-trial standing baseline & 5.121 & 4.916 & -0.205 & Robust (Delta E preserved within 0.002) \\
+\textbf{Measurement} & Confidence threshold 0.33 (vs 0.67) & 5.128 & 4.922 & -0.206 & Coverage increases to 91.2%; Delta E invariant \\
+ & Joint coverage 70% (eligible ops = 22) & 5.142 & 4.933 & -0.209 & Passes Gate G4' (22 >= 12); Delta E invariant \\
+ & Camera roll perturbation (+- 6 deg) & 5.138 & 4.931 & -0.207 & Delta E invariant within 0.001 \\
+\textbf{DES Modeling} & S-T1: Fixed 1.5s station switch overhead & 5.136 & 4.929 & -0.207 & Throughput drops 9.8%; Delta X rel% and Delta E invariant \\
+ & Whole-trial vector sampling & 5.134 & 4.929 & -0.205 & Preserves within-trial covariance; Delta E preserved \\
+ & 99th-percentile duration winsorization & 5.136 & 4.929 & -0.207 & Throughput +1.2%; Delta E and Delta X rel% invariant \\
+\hline
+\multicolumn{6}{l}{\footnotesize \textit{Summary:} Ergonomic exposure reduction is invariant across buffer capacities ($B \in \{1, 2, 5\}$), camera calibrations ($\alpha=17^\circ, \theta_0 \pm 5^\circ$),} \\
+\multicolumn{6}{l}{\footnotesize measurement filters (confidence $\ge 0.33$, coverage $\ge 70\%$, roll $\pm 6^\circ$), and DES modeling assumptions ($\Delta E_{\max} \in [-0.204, -0.209]$ on held-out).} \\
+\end{tabular}
+\end{table*}

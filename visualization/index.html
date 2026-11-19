@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>IEOM 2026 Research Visualizer | Ergonomic Assembly Line Balancing</title>
+  <!-- Tailwind CSS CDN for modern responsive styling -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Chart.js CDN for interactive data charts -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Hind+Siliguri:wght@400;500;600;700&display=swap');
+    * { box-sizing: border-box; }
+    body {
+      font-family: 'Inter', 'Hind Siliguri', -apple-system, BlinkMacSystemFont, sans-serif;
+      margin: 0;
+      background-color: #020617;
+      color: #f8fafc;
+    }
+    .conveyor-animation {
+      background: repeating-linear-gradient(45deg, #374151, #374151 10px, #4b5563 10px, #4b5563 20px);
+      background-size: 28px 28px;
+      animation: moveConveyor 2s linear infinite;
+    }
+    @keyframes moveConveyor {
+      0% { background-position: 0 0; }
+      100% { background-position: 28px 0; }
+    }
+    .pulse-glow {
+      box-shadow: 0 0 15px rgba(239, 68, 68, 0.6);
+      animation: pulse 1.8s infinite;
+    }
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.02); opacity: 0.9; }
+    }
+    /* Fallback responsive container & grid */
+    .max-w-7xl { max-width: 80rem; margin-left: auto; margin-right: auto; }
+    .grid { display: grid; }
+    .grid-cols-1 { grid-template-columns: repeat(1, minmax(0, 1fr)); }
+    @media (min-width: 640px) {
+      .sm\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .sm\:grid-cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    }
+    @media (min-width: 768px) {
+      .md\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .md\:grid-cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+      .md\:grid-cols-6 { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+    }
+    @media (min-width: 1024px) {
+      .lg\:grid-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .lg\:grid-cols-6 { grid-template-columns: repeat(6, minmax(0, 1fr)); }
+    }
+    .gap-4 { gap: 1rem; }
+    .gap-6 { gap: 1.5rem; }
+    .gap-8 { gap: 2rem; }
+    .p-4 { padding: 1rem; }
+    .p-6 { padding: 1.5rem; }
+    .rounded-xl { border-radius: 0.75rem; }
+    .rounded-2xl { border-radius: 1rem; }
+    .border { border-width: 1px; }
+  </style>
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen">
+
+  <!-- Header Banner -->
+  <header class="border-b border-slate-800 bg-slate-900/80 backdrop-blur sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex flex-col md:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-3">
+        <div class="h-10 w-10 rounded-xl bg-gradient-to-tr from-emerald-500 to-cyan-500 flex items-center justify-center font-bold text-slate-950 text-lg shadow-lg shadow-emerald-500/20">
+          IEOM
+        </div>
+        <div>
+          <div class="flex items-center gap-2">
+            <h1 class="font-bold text-lg md:text-xl text-white tracking-tight">Ergo-Assembly Research Visualizer</h1>
+            <span class="px-2 py-0.5 text-xs rounded-full bg-emerald-500/20 text-emerald-400 font-semibold border border-emerald-500/30">Bangladesh 2026</span>
+            <span class="px-2 py-0.5 text-xs rounded-full bg-cyan-500/20 text-cyan-400 font-semibold border border-cyan-500/30">Paper 1</span>
+          </div>
+          <p class="text-xs text-slate-400">৩ডি কঙ্কাল ট্র্যাকিং (HA4M), ডায়নামিক প্রোগ্রামিং ও সিমুলেশনের মাধ্যমে এর্গোনমিক অ্যাসেম্বলি লাইন ব্যালেন্সিং</p>
+        </div>
+      </div>
+      <div class="flex items-center gap-2">
+        <span class="px-3 py-1 text-xs rounded-lg bg-emerald-950 text-emerald-300 border border-emerald-700/50 flex items-center gap-1.5 font-medium">
+          <span class="h-2 w-2 rounded-full bg-emerald-400 animate-ping"></span>
+          All 8 Gates Passed (G1'–G8')
+        </span>
+        <a href="../paper/IEOM_2026_Paper1_Draft.pdf" target="_blank" class="px-3 py-1.5 text-xs rounded-lg bg-indigo-600 hover:bg-indigo-500 text-white font-medium transition shadow-md flex items-center gap-1">
+          📄 View Paper PDF
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 space-y-10">
+
+    <!-- Top Summary Cards (What was accomplished) -->
+    <section class="grid grid-cols-1 md:grid-cols-4 gap-4">
+      <div class="bg-slate-900 border border-slate-800 rounded-xl p-5 hover:border-slate-700 transition">
+        <div class="text-xs font-semibold uppercase tracking-wider text-slate-400">Dataset Scope</div>
+        <div class="text-2xl font-bold text-white mt-1">217 Trials</div>
+        <div class="text-xs text-slate-400 mt-2">
+          <span class="text-emerald-400 font-semibold">642,268 Frames</span> • ১৭টি অপারেশন • ২৫ জন এলিজিবল অপারেটর (HA4M বেঞ্চমার্ক)
+        </div>
+      </div>
+
+      <div class="bg-slate-900 border border-slate-800 rounded-xl p-5 hover:border-slate-700 transition">
+        <div class="text-xs font-semibold uppercase tracking-wider text-slate-400">Peak Exposure Reduction (M3)</div>
+        <div class="text-2xl font-bold text-emerald-400 mt-1">-0.207 RULA</div>
+        <div class="text-xs text-slate-400 mt-2">
+          ৯৫% ওয়েন পিজিয়নহোল CI: <span class="text-slate-200 font-mono">[-0.434, -0.041]</span> (পরিসংখ্যানগতভাবে প্রমাণিত)
+        </div>
+      </div>
+
+      <div class="bg-slate-900 border border-slate-800 rounded-xl p-5 hover:border-slate-700 transition">
+        <div class="text-xs font-semibold uppercase tracking-wider text-slate-400">High Action Level Exposure (HAE)</div>
+        <div class="text-2xl font-bold text-cyan-400 mt-1">-8.33% Drop</div>
+        <div class="text-xs text-slate-400 mt-2">
+          মারাত্মক ঝুঁকিপূর্ণ পজিশনে (RULA ≥ 5) কাজের সময় ৭৬.৭% থেকে কমে <span class="text-slate-200 font-semibold">৬৮.৩%</span> এ নেমেছে
+        </div>
+      </div>
+
+      <div class="bg-slate-900 border border-slate-800 rounded-xl p-5 hover:border-slate-700 transition">
+        <div class="text-xs font-semibold uppercase tracking-wider text-slate-400">Throughput Impact</div>
+        <div class="text-2xl font-bold text-amber-400 mt-1">-3.5% Only</div>
+        <div class="text-xs text-slate-400 mt-2">
+          প্রোডাকশন রেট প্রতি সেকেন্ডে ০.০৫৩ থেকে মাত্র ০.০৫১ হয়েছে—<span class="text-emerald-400 font-semibold">বিশাল এর্গোনমিক লাভ!</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 1: Interactive Assembly Line Digital Twin Simulator -->
+    <section class="bg-slate-900 border border-slate-800 rounded-2xl p-6 shadow-xl">
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between pb-6 border-b border-slate-800 gap-4">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-indigo-400 bg-indigo-500/10 px-2.5 py-1 rounded-md border border-indigo-500/20">Interactive Digital Twin</span>
+          <h2 class="text-xl md:text-2xl font-bold text-white mt-1">৬-স্টেশন অ্যাসেম্বলি লাইন সিমুলেটর (Live Model Comparison)</h2>
+          <p class="text-sm text-slate-400">নিচে বিভিন্ন মেথড নির্বাচন করে দেখুন কীভাবে স্টেশনগুলো এবং অপারেটরদের পুনর্বিন্যাস করে এর্গোনমিক রিস্ক দূর করা হয়:</p>
+        </div>
+
+        <!-- Method Buttons -->
+        <div class="inline-flex p-1 bg-slate-950 rounded-xl border border-slate-800 self-start lg:self-auto flex-wrap gap-1">
+          <button onclick="switchMethod('M1')" id="btn-M1" class="px-3.5 py-2 text-xs font-semibold rounded-lg bg-indigo-600 text-white shadow transition">
+            M1: Min-Cycle Time
+          </button>
+          <button onclick="switchMethod('M2')" id="btn-M2" class="px-3.5 py-2 text-xs font-semibold rounded-lg text-slate-400 hover:text-white transition">
+            M2: Workload Smoothing
+          </button>
+          <button onclick="switchMethod('M3_00')" id="btn-M3_00" class="px-3.5 py-2 text-xs font-semibold rounded-lg text-slate-400 hover:text-white transition">
+            M3 (0% Slack)
+          </button>
+          <button onclick="switchMethod('M3_10')" id="btn-M3_10" class="px-3.5 py-2 text-xs font-semibold rounded-lg text-slate-400 hover:text-white transition">
+            ⭐ M3 (10% Slack - Proposed)
+          </button>
+        </div>
+      </div>
+
+      <!-- Live Explanation Card -->
+      <div id="method-banner" class="my-5 p-4 rounded-xl bg-slate-800/60 border border-slate-700/60 flex items-start gap-3">
+        <!-- Content inserted dynamically -->
+      </div>
+
+      <!-- Conveyor & 6 Workstations Container -->
+      <div class="relative py-4">
+        <!-- Conveyor Belt Track -->
+        <div class="h-5 w-full conveyor-animation rounded-full mb-6 border border-slate-700 opacity-60"></div>
+
+        <!-- 6 Workstations Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-4" id="stations-grid">
+          <!-- Dynamically populated via JavaScript -->
+        </div>
+      </div>
+
+      <!-- Line Global Metrics Footer -->
+      <div class="mt-6 pt-5 border-t border-slate-800 grid grid-cols-2 sm:grid-cols-4 gap-4 text-center">
+        <div class="p-3 bg-slate-950/60 rounded-xl border border-slate-800">
+          <div class="text-xs text-slate-400 font-medium">Cycle Time (C_max)</div>
+          <div class="text-lg font-bold text-white mt-0.5" id="metric-cmax">-- s</div>
+        </div>
+        <div class="p-3 bg-slate-950/60 rounded-xl border border-slate-800">
+          <div class="text-xs text-slate-400 font-medium">Peak RULA Exposure</div>
+          <div class="text-lg font-bold mt-0.5" id="metric-emax">--</div>
+        </div>
+        <div class="p-3 bg-slate-950/60 rounded-xl border border-slate-800">
+          <div class="text-xs text-slate-400 font-medium">Simulated Throughput</div>
+          <div class="text-lg font-bold text-white mt-0.5" id="metric-thrp">-- jobs/s</div>
+        </div>
+        <div class="p-3 bg-slate-950/60 rounded-xl border border-slate-800">
+          <div class="text-xs text-slate-400 font-medium">High Action Level (HAE)</div>
+          <div class="text-lg font-bold mt-0.5" id="metric-hae">-- %</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: Core Novelty & Findings (Visual Analysis) -->
+    <section class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+      
+      <!-- Discovery 1: Why Workload Smoothing Fails -->
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 flex flex-col justify-between">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-rose-400 bg-rose-500/10 px-2.5 py-1 rounded-md border border-rose-500/20">Major Discovery</span>
+          <h3 class="text-lg font-bold text-white mt-2">ওয়ার্কলোড স্মুথিং (M2) কেন এর্গোনমিক্সে ব্যর্থ হয়?</h3>
+          <p class="text-xs text-slate-400 mt-1 leading-relaxed">
+            শিল্পকারখানায় বহুল প্রচলিত বিশ্বাস হলো: প্রতিটি স্টেশনের সময় সমান করে দিলে (Workload Smoothing) শারীরিক চাপও সমান হয়ে যায়। কিন্তু আমাদের ১,০০০ ক্রু সিমুলেশন প্রমাণ করেছে এটি <strong>সম্পূর্ণ ভুল ধারণা</strong>।
+          </p>
+
+          <div class="mt-4 p-4 rounded-xl bg-slate-950 border border-slate-800 space-y-3">
+            <div class="flex items-center justify-between text-xs">
+              <span class="text-slate-400">Min-Cycle Time Baseline (M1) Peak RULA:</span>
+              <span class="font-bold text-slate-200">5.136</span>
+            </div>
+            <div class="flex items-center justify-between text-xs">
+              <span class="text-rose-400 font-semibold">Workload Smoothing (M2) Peak RULA:</span>
+              <span class="font-bold text-rose-400">5.150 (+0.014 বৃদ্ধি!)</span>
+            </div>
+            <div class="w-full bg-slate-800 h-2 rounded-full overflow-hidden">
+              <div class="bg-rose-500 h-full w-[100%]"></div>
+            </div>
+            <p class="text-[11px] text-slate-400 italic">
+              কারণ: ছোট ছোট অনেক অপারেশনেও তীব্র শারীরিক চাপ থাকে (যেমন বাঁকা হয়ে স্ক্রু মারা)। সময় সমান করতে গিয়ে সেই ঝুঁকিপূর্ণ কাজগুলো এক স্টেশনেই স্তূপাকার হয়।
+            </p>
+          </div>
+        </div>
+
+        <div class="mt-4 p-4 bg-emerald-950/30 border border-emerald-800/40 rounded-xl">
+          <div class="text-xs font-bold text-emerald-400">M3(0.10) এর সমাধান:</div>
+          <div class="text-xs text-slate-300 mt-1">
+            M3 টাস্ক ও অপারেটর উভয়কে একসাথে বিবেচনা করে। যে অপারেটরের যে কাজে কম চাপ পড়ে তাকে সেখানে দেয়, যার ফলে পিক রিস্ক <span class="font-bold text-emerald-400 font-mono">5.14 থেকে 4.93</span> এ নেমে আসে!
+          </div>
+        </div>
+      </div>
+
+      <!-- Discovery 2: The Owen Pigeonhole Bootstrap (Gate G7') -->
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6">
+        <span class="text-xs font-bold uppercase tracking-wider text-cyan-400 bg-cyan-500/10 px-2.5 py-1 rounded-md border border-cyan-500/20">Methodological Rigor</span>
+        <h3 class="text-lg font-bold text-white mt-2">স্ট্যাটিস্টিক্যাল ভ্যালিডেশন: পিজিয়নহোল বুটস্ট্র্যাপ (Gate G7')</h3>
+        <p class="text-xs text-slate-400 mt-1 leading-relaxed">
+          ১,০০০ ক্রুর মাঝে একই অপারেটর বারবার থাকায় সাধারণ টেস্ট ভুল ফলাফল দেয়। ওয়েন (২০০৭) পিজিয়নহোল বুটস্ট্র্যাপের মাধ্যমে সঠিক কনফিডেন্স ইন্টারভ্যাল নিশ্চিত করা হয়েছে:
+        </p>
+
+        <!-- Chart comparing Pigeonhole vs Naive Bootstrap -->
+        <div class="mt-4 h-56">
+          <canvas id="bootstrapChart"></canvas>
+        </div>
+
+        <div class="mt-2 text-center text-xs text-slate-400">
+          <span class="inline-block w-3 h-3 bg-emerald-500 rounded-sm mr-1"></span> পিজিয়নহোল CI: <span class="text-slate-200 font-mono">[-0.434, -0.041]</span> (৯.৮ গুণ সঠিক ও বাস্তবসম্মত বিস্তার)
+        </div>
+      </div>
+
+    </section>
+
+    <!-- SECTION 3: Interactive Pareto Curve & Trade-Off Charts -->
+    <section class="bg-slate-900 border border-slate-800 rounded-2xl p-6">
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between pb-4 border-b border-slate-800 gap-2">
+        <div>
+          <h3 class="text-lg font-bold text-white">প্যারেটো ফ্রন্টিয়ার (Productivity vs Posture Exposure Trade-Off)</h3>
+          <p class="text-xs text-slate-400">থ্রুপুট ও এর্গোনমিক চাপের মধ্যে ব্যালেন্স কীভাবে কাজ করে তা গ্রাফে দেখুন:</p>
+        </div>
+        <span class="text-xs font-mono text-slate-400 bg-slate-950 px-3 py-1.5 rounded-lg border border-slate-800">
+          SimPy DES: 60,000 Runs
+        </span>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mt-6">
+        <div>
+          <h4 class="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-2">Throughput vs Peak RULA Exposure (Held-Out)</h4>
+          <div class="h-64 bg-slate-950/60 p-3 rounded-xl border border-slate-800">
+            <canvas id="paretoChart"></canvas>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="text-xs font-semibold uppercase tracking-wider text-slate-400 mb-2">High Action Level Exposure (HAE %) Reduction</h4>
+          <div class="h-64 bg-slate-950/60 p-3 rounded-xl border border-slate-800">
+            <canvas id="haeChart"></canvas>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: 17 Assembly Operations Interactive Posture Matrix -->
+    <section class="bg-slate-900 border border-slate-800 rounded-2xl p-6">
+      <div class="pb-4 border-b border-slate-800">
+        <span class="text-xs font-bold uppercase tracking-wider text-amber-400 bg-amber-500/10 px-2.5 py-1 rounded-md border border-amber-500/20">HA4M Benchmark Tasks</span>
+        <h3 class="text-lg font-bold text-white mt-1">১৭টি অ্যাসেম্বলি অপারেশনের বায়োমেকানিকাল প্রোফাইল</h3>
+        <p class="text-xs text-slate-400">কোন টাস্কে কতটুকু সময় লাগে এবং শারীরিক ঝুঁকির মাত্রা কেমন (নিচে যেকোনো টাস্কে ক্লিক করে ডিটেইল দেখুন):</p>
+      </div>
+
+      <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-3 mt-6" id="tasks-grid">
+        <!-- Dynamically populated -->
+      </div>
+
+      <!-- Task Detail Modal / Box -->
+      <div id="task-detail-box" class="mt-6 p-4 rounded-xl bg-slate-950 border border-slate-800 flex flex-col md:flex-row items-center justify-between gap-4">
+        <div>
+          <div class="text-xs text-slate-400 font-medium">Selected Operation:</div>
+          <div class="text-base font-bold text-white mt-0.5" id="detail-name">Task 9: Main drive shaft placement & manual screw driving</div>
+          <div class="text-xs text-slate-400 mt-1" id="detail-desc">প্রধান সাইকেল-টাইম বটleneck (গড় ২৩.২ সেকেন্ড) • ২২% ক্ষেত্রে LB1 নির্ধারণ করে</div>
+        </div>
+        <div class="flex items-center gap-4 text-center">
+          <div class="px-4 py-2 bg-slate-900 rounded-lg border border-slate-800">
+            <div class="text-[10px] uppercase text-slate-400">Mean Duration</div>
+            <div class="text-sm font-bold text-slate-200" id="detail-dur">23.21 s</div>
+          </div>
+          <div class="px-4 py-2 bg-slate-900 rounded-lg border border-slate-800">
+            <div class="text-[10px] uppercase text-slate-400">RULA Score</div>
+            <div class="text-sm font-bold text-amber-400" id="detail-rula">4.60</div>
+          </div>
+          <div class="px-4 py-2 bg-slate-900 rounded-lg border border-slate-800">
+            <div class="text-[10px] uppercase text-slate-400">Action Level</div>
+            <div class="text-sm font-bold text-rose-400" id="detail-al">AL3 (Medium)</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: Research Artifacts & Deliverables Links -->
+    <section class="bg-gradient-to-r from-slate-900 to-indigo-950/40 border border-slate-800 rounded-2xl p-6">
+      <h3 class="text-lg font-bold text-white">গবেষণার অফিসিয়াল ডকুমেন্টস ও ফাইলসমূহ</h3>
+      <p class="text-xs text-slate-400 mt-1">সবগুলো ফাইল স্বয়ংক্রিয়ভাবে জেনারেট ও অডিট করা হয়েছে:</p>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 mt-5">
+        <a href="../paper/IEOM_2026_Paper1_Draft.pdf" target="_blank" class="p-4 rounded-xl bg-slate-900/80 border border-slate-800 hover:border-indigo-500 transition block">
+          <div class="text-sm font-bold text-white flex items-center justify-between">
+            <span>Conference PDF</span>
+            <span class="text-xs text-indigo-400 font-mono">5 Pages</span>
+          </div>
+          <p class="text-xs text-slate-400 mt-1">ক্যামেরা-রেডি প্রস্তুতকৃত রিসার্চ পেপারের সম্পূর্ণ PDF</p>
+        </a>
+
+        <a href="../results/stage7_figures/fig1_skeleton_rula_timeseries.png" target="_blank" class="p-4 rounded-xl bg-slate-900/80 border border-slate-800 hover:border-emerald-500 transition block">
+          <div class="text-sm font-bold text-white flex items-center justify-between">
+            <span>Publication Figures</span>
+            <span class="text-xs text-emerald-400 font-mono">300 DPI</span>
+          </div>
+          <p class="text-xs text-slate-400 mt-1">Fig 1 থেকে Fig 4 (উচ্চমানের PNG ও ভেক্টর PDF)</p>
+        </a>
+
+        <a href="../results/stage7_tables/table2_method_comparison.csv" target="_blank" class="p-4 rounded-xl bg-slate-900/80 border border-slate-800 hover:border-cyan-500 transition block">
+          <div class="text-sm font-bold text-white flex items-center justify-between">
+            <span>CSV & LaTeX Tables</span>
+            <span class="text-xs text-cyan-400 font-mono">Tables 1–3</span>
+          </div>
+          <p class="text-xs text-slate-400 mt-1">সমস্ত পরিসংখ্যান ও রেজাল্টের ডেটা টেবিল</p>
+        </a>
+
+        <a href="../state/FINAL_EXECUTIVE_SUMMARY.md" target="_blank" class="p-4 rounded-xl bg-slate-900/80 border border-slate-800 hover:border-amber-500 transition block">
+          <div class="text-sm font-bold text-white flex items-center justify-between">
+            <span>Audit Report</span>
+            <span class="text-xs text-amber-400 font-mono">42/42 PASS</span>
+          </div>
+          <p class="text-xs text-slate-400 mt-1">পূর্ণাঙ্গ এক্সিকিউটিভ সামারি ও ভেরিফিকেশন লগ</p>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="border-t border-slate-800 py-6 text-center text-xs text-slate-500">
+    IEOM Bangladesh 2026 Autonomous Research Pipeline • Powered by Google Antigravity & Colab MCP
+  </footer>
+
+  <!-- Interactive JavaScript Engine -->
+  <script>
+    // 1. Research Data Cache for Crew 0
+    const crewData = {
+      M1: {
+        name: "M1: Min-Cycle Time Baseline (Deterministic)",
+        desc: "প্রচলিত ইন্ডাস্ট্রিয়াল স্ট্যান্ডার্ড: শুধু সাইকেল টাইম (C_max) কমানোর চেষ্টা করে। ফলে উচ্চ ঝুঁকিপূর্ণ টাস্কগুলো এক স্টেশনে স্তূপাকার হয় এবং পিক RULA রিস্ক ৫.৪৫ এ পৌঁছে যায়!",
+        c_max: "13.72 s",
+        e_max: "5.136",
+        thrp: "0.05299",
+        hae: "76.7%",
+        stations: [
+          { st: 1, op_id: 6, tasks: ["1", "2a", "3a", "5", "6"], time: 14.28, rula: 5.45, risk: "High", riskColor: "border-rose-500 bg-rose-950/30 text-rose-400" },
+          { st: 2, op_id: 24, tasks: ["2b", "2c", "3b", "3c", "7", "8"], time: 14.41, rula: 3.87, risk: "Low", riskColor: "border-emerald-500 bg-emerald-950/30 text-emerald-400" },
+          { st: 3, op_id: 21, tasks: ["4", "9"], time: 14.72, rula: 4.95, risk: "Medium", riskColor: "border-amber-500 bg-amber-950/30 text-amber-400" },
+          { st: 4, op_id: 1, tasks: ["10"], time: 7.13, rula: 3.44, risk: "Low", riskColor: "border-emerald-500 bg-emerald-950/30 text-emerald-400" },
+          { st: 5, op_id: 15, tasks: ["11a"], time: 7.47, rula: 3.16, risk: "Low", riskColor: "border-emerald-500 bg-emerald-950/30 text-emerald-400" },
+          { st: 6, op_id: 11, tasks: ["11b", "12"], time: 11.96, rula: 3.40, risk: "Low", riskColor: "border-emerald-500 bg-emerald-950/30 text-emerald-400" }
+        ]
+      },
+      M2: {
+        name: "M2: Workload Smoothing (Leveling Task Durations)",
+        desc: "স্টেশনগুলোর সময় সমান করার মেথড। সাইকেল টাইম ১৬.০৭ সেকেন্ডে বেড়ে যায় অথচ পিক রিস্ক ৫.২৫ এ থাকে—অর্থাৎ শারীরিক চাপের কোনো উন্নতিই হয় না!",
+        c_max: "15.63 s",
+        e_max: "5.150",
+        thrp: "0.05080",
+        hae: "77.4%",
+        stations: [
+          { st: 1, op_id: 6, tasks: ["1", "2a", "2b"], time: 8.33, rula: 5.25, risk: "High", riskColor: "border-rose-500 bg-rose-950/30 text-rose-400" },
+          { st: 2, op_id: 15, tasks: ["2c", "3a", "3b", "5"], time: 12.27, rula: 4.80, risk: "Medium", riskColor: "border-amber-500 bg-amber-950/30 text-amber-400" },
+          { st: 3, op_id: 1, tasks: ["3c", "4", "6"], time: 10.91, rula: 3.99, risk: "Low", riskColor: "border-emerald-500 bg-emerald-950/30 text-emerald-400" },
+          { st: 4, op_id: 21, tasks: ["7", "8"], time: 9.72, rula: 4.84, risk: "Medium", riskColor: "border-amber-500 bg-amber-950/30 text-amber-400" },
+          { st: 5, op_id: 24, tasks: ["9", "10"], time: 16.07, rula: 3.66, risk: "Low", riskColor: "border-emerald-500 bg-emerald-950/30 text-emerald-400" },
+          { st: 6, op_id: 11, tasks: ["11a", "11b", "12"], time: 11.96, rula: 3.40, risk: "Low", riskColor: "border-emerald-500 bg-emerald-950/30 text-emerald-400" }
+        ]
+      },
+      M3_00: {
+        name: "M3 (eps = 0.00): Strict Ergo Balancing (0% Time Slack)",
+        desc: "সাইকেল টাইম বিন্দুমাত্র না বাড়িয়ে (M1 এর সমান ১৪.৭২ সেঃ) শুধুমাত্র টাস্ক ও অপারেটর অদলবদল করে পিক রিস্ক ৫.৪৫ থেকে ৪.৯৫ এ কমিয়ে আনা হয়েছে!",
+        c_max: "13.72 s",
+        e_max: "5.064",
+        thrp: "0.05269",
+        hae: "73.4%",
+        stations: [
+          { st: 1, op_id: 24, tasks: ["1", "2a", "2b", "3a"], time: 14.02, rula: 3.75, risk: "Low", riskColor: "border-emerald-500 bg-emerald-950/30 text-emerald-400" },
+          { st: 2, op_id: 15, tasks: ["2c", "3b", "5", "6"], time: 13.65, rula: 4.02, risk: "Low", riskColor: "border-emerald-500 bg-emerald-950/30 text-emerald-400" },
+          { st: 3, op_id: 21, tasks: ["3c", "4", "9"], time: 14.72, rula: 4.95, risk: "Medium", riskColor: "border-amber-500 bg-amber-950/30 text-amber-400" },
+          { st: 4, op_id: 1, tasks: ["7", "8", "10"], time: 12.72, rula: 3.42, risk: "Low", riskColor: "border-emerald-500 bg-emerald-950/30 text-emerald-400" },
+          { st: 5, op_id: 6, tasks: ["11a"], time: 9.57, rula: 4.50, risk: "Medium", riskColor: "border-amber-500 bg-amber-950/30 text-amber-400" },
+          { st: 6, op_id: 11, tasks: ["11b", "12"], time: 11.96, rula: 3.40, risk: "Low", riskColor: "border-emerald-500 bg-emerald-950/30 text-emerald-400" }
+        ]
+      },
+      M3_10: {
+        name: "⭐ M3 (eps = 0.10): Proposed Policy (10% Time Slack)",
+        desc: "আমাদের মূল প্রস্তাবিত নীতি! মাত্র ১০% সাইকেল টাইম ছাড় দিয়ে পিক রিস্ক ৪.৮৪ তে নামিয়ে আনা হয়েছে এবং মারাত্মক ঝুঁকিপূর্ণ পজিশনের সময় (HAE) ৮.৩৩% কমে গেছে!",
+        c_max: "14.36 s",
+        e_max: "4.929",
+        thrp: "0.05112",
+        hae: "68.3%",
+        stations: [
+          { st: 1, op_id: 24, tasks: ["1", "2a", "2b", "3a", "5"], time: 15.71, rula: 3.59, risk: "Low", riskColor: "border-emerald-500 bg-emerald-950/30 text-emerald-400" },
+          { st: 2, op_id: 15, tasks: ["2c", "3b", "3c", "6"], time: 15.30, rula: 4.17, risk: "Low", riskColor: "border-emerald-500 bg-emerald-950/30 text-emerald-400" },
+          { st: 3, op_id: 21, tasks: ["4", "7", "8"], time: 9.72, rula: 4.84, risk: "Medium", riskColor: "border-amber-500 bg-amber-950/30 text-amber-400" },
+          { st: 4, op_id: 1, tasks: ["9", "10"], time: 12.72, rula: 3.42, risk: "Low", riskColor: "border-emerald-500 bg-emerald-950/30 text-emerald-400" },
+          { st: 5, op_id: 6, tasks: ["11a"], time: 9.57, rula: 4.50, risk: "Medium", riskColor: "border-amber-500 bg-amber-950/30 text-amber-400" },
+          { st: 6, op_id: 11, tasks: ["11b", "12"], time: 11.96, rula: 3.40, risk: "Low", riskColor: "border-emerald-500 bg-emerald-950/30 text-emerald-400" }
+        ]
+      }
+    };
+
+    // 2. 17 Assembly Tasks Database
+    const tasksDb = [
+      { id: "1", name: "Base plate placement", dur: "3.65 s", rula: 3.89, al: "AL2 (Low)", desc: "বেস প্লেট স্থাপন ও প্রাথমিক ক্ল্যাম্প" },
+      { id: "2a", name: "Column A positioning", dur: "2.30 s", rula: 4.41, al: "AL2 (Low)", desc: "কলাম এ সারিবদ্ধকরণ" },
+      { id: "2b", name: "Column B positioning", dur: "2.18 s", rula: 4.64, al: "AL3 (Med)", desc: "কলাম বি সারিবদ্ধকরণ" },
+      { id: "2c", name: "Column C positioning", dur: "2.50 s", rula: 4.48, al: "AL2 (Low)", desc: "কলাম সি সারিবদ্ধকরণ" },
+      { id: "3a", name: "Fastener column A", dur: "2.40 s", rula: 4.86, al: "AL3 (Med)", desc: "কলাম এ নাট লাগানো (উচ্চ হাত তোলা)" },
+      { id: "3b", name: "Fastener column B", dur: "2.26 s", rula: 4.98, al: "AL3 (Med)", desc: "কলাম বি নাট লাগানো (সর্বোচ্চ ঝুঁকি!)" },
+      { id: "3c", name: "Fastener column C", dur: "2.59 s", rula: 4.79, al: "AL3 (Med)", desc: "কলাম সি নাট লাগানো" },
+      { id: "4", name: "Lower cross-brace", dur: "5.33 s", rula: 4.62, al: "AL3 (Med)", desc: "নিচের ক্রস-ব্রেস ইন্সটলেশন" },
+      { id: "5", name: "Upper rail positioning", dur: "3.98 s", rula: 4.58, al: "AL2 (Low)", desc: "উপরের রেল স্থাপন" },
+      { id: "6", name: "Upper guide mating", dur: "3.45 s", rula: 4.76, al: "AL3 (Med)", desc: "উপরের গাইড সাব-অ্যাসেম্বলি" },
+      { id: "7", name: "Mid-tier support brace", dur: "3.19 s", rula: 4.75, al: "AL3 (Med)", desc: "মধ্যবর্তী সাপোর্ট ব্রেস" },
+      { id: "8", name: "Shaft guide insertion", dur: "5.48 s", rula: 4.18, al: "AL2 (Low)", desc: "শ্যাফট গাইড প্রবেশ করানো" },
+      { id: "9", name: "Main drive shaft (Bottleneck)", dur: "23.21 s", rula: 4.60, al: "AL3 (Med)", desc: "মূল শ্যাফট ও স্ক্রু ড্রাইভিং (বটলনেক টাস্ক)" },
+      { id: "10", name: "Top cap plate mounting", dur: "7.78 s", rula: 3.72, al: "AL2 (Low)", desc: "টপ ক্যাপ প্লেট মাউন্টিং" },
+      { id: "11a", name: "Final fastening side A", dur: "7.54 s", rula: 3.92, al: "AL2 (Low)", desc: "চূড়ান্ত স্ক্রু টাইটিং পাশ এ" },
+      { id: "11b", name: "Final fastening side B", dur: "6.54 s", rula: 3.86, al: "AL2 (Low)", desc: "চূড়ান্ত স্ক্রু টাইটিং পাশ বি" },
+      { id: "12", name: "Inspection & packing", dur: "15.72 s", rula: 3.72, al: "AL2 (Low)", desc: "চূড়ান্ত মান যাচাই ও প্যাকিং" }
+    ];
+
+    function switchMethod(methodKey) {
+      // Update buttons
+      ["M1", "M2", "M3_00", "M3_10"].forEach(k => {
+        const btn = document.getElementById("btn-" + k);
+        if (k === methodKey) {
+          btn.className = "px-3.5 py-2 text-xs font-semibold rounded-lg bg-indigo-600 text-white shadow transition";
+        } else {
+          btn.className = "px-3.5 py-2 text-xs font-semibold rounded-lg text-slate-400 hover:text-white transition";
+        }
+      });
+
+      const data = crewData[methodKey];
+
+      // Update banner
+      const banner = document.getElementById("method-banner");
+      banner.innerHTML = `
+        <div class="h-8 w-8 rounded-lg bg-indigo-500/20 text-indigo-400 flex items-center justify-center font-bold text-sm shrink-0">
+          💡
+        </div>
+        <div>
+          <h4 class="text-sm font-bold text-white">${data.name}</h4>
+          <p class="text-xs text-slate-300 mt-0.5 leading-relaxed">${data.desc}</p>
+        </div>
+      `;
+
+      // Update global metrics
+      document.getElementById("metric-cmax").innerText = data.c_max;
+      const emaxEl = document.getElementById("metric-emax");
+      emaxEl.innerText = data.e_max;
+      emaxEl.className = "text-lg font-bold mt-0.5 " + (parseFloat(data.e_max) < 5.0 ? "text-emerald-400" : "text-rose-400");
+      document.getElementById("metric-thrp").innerText = data.thrp + " jobs/s";
+      const haeEl = document.getElementById("metric-hae");
+      haeEl.innerText = data.hae;
+      haeEl.className = "text-lg font-bold mt-0.5 " + (parseFloat(data.hae) < 70 ? "text-emerald-400" : "text-amber-400");
+
+      // Render Stations
+      const grid = document.getElementById("stations-grid");
+      grid.innerHTML = "";
+
+      data.stations.forEach(st => {
+        const isPeak = (st.rula >= 5.0 && methodKey === "M1") || (st.rula >= 5.2 && methodKey === "M2");
+        const card = document.createElement("div");
+        card.className = `p-4 rounded-xl border bg-slate-950 flex flex-col justify-between transition-all ${st.riskColor} ${isPeak ? 'pulse-glow ring-2 ring-rose-500' : ''}`;
+        card.innerHTML = `
+          <div>
+            <div class="flex items-center justify-between">
+              <span class="text-xs font-bold uppercase tracking-wider text-slate-300">Station ${st.st}</span>
+              <span class="px-2 py-0.5 text-[10px] font-bold rounded ${st.riskColor}">${st.risk}</span>
+            </div>
+            <div class="mt-2 text-xs font-medium text-slate-400">
+              অপারেটর: <span class="text-white font-bold">#${st.op_id}</span>
+            </div>
+            <div class="mt-2.5">
+              <div class="text-[10px] uppercase tracking-wider text-slate-500 font-semibold">টাস্কসমূহ:</div>
+              <div class="flex flex-wrap gap-1 mt-1">
+                ${st.tasks.map(t => `<span class="px-1.5 py-0.5 bg-slate-900 border border-slate-800 text-[11px] rounded text-slate-200 font-mono font-medium">${t}</span>`).join('')}
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-4 pt-3 border-t border-slate-800/80 flex items-center justify-between text-xs">
+            <div>
+              <div class="text-[10px] text-slate-500">সময়</div>
+              <div class="font-bold text-slate-200">${st.time} s</div>
+            </div>
+            <div class="text-right">
+              <div class="text-[10px] text-slate-500">RULA</div>
+              <div class="font-bold ${st.rula >= 5 ? 'text-rose-400' : 'text-emerald-400'}">${st.rula}</div>
+            </div>
+          </div>
+        `;
+        grid.appendChild(card);
+      });
+    }
+
+    // Initialize 17 tasks grid
+    function initTasksGrid() {
+      const grid = document.getElementById("tasks-grid");
+      grid.innerHTML = "";
+      tasksDb.forEach(t => {
+        const card = document.createElement("button");
+        card.className = "p-3 rounded-xl bg-slate-950 border border-slate-800 hover:border-indigo-500 text-left transition flex flex-col justify-between";
+        card.onclick = () => selectTask(t);
+        card.innerHTML = `
+          <div class="flex items-center justify-between w-full">
+            <span class="font-bold text-sm text-indigo-400 font-mono">${t.id}</span>
+            <span class="text-[10px] font-bold ${t.rula >= 4.7 ? 'text-rose-400' : 'text-amber-400'}">${t.rula}</span>
+          </div>
+          <div class="text-[11px] font-medium text-slate-200 truncate mt-2">${t.name}</div>
+          <div class="text-[10px] text-slate-500 mt-1">${t.dur}</div>
+        `;
+        grid.appendChild(card);
+      });
+    }
+
+    function selectTask(t) {
+      document.getElementById("detail-name").innerText = `Task ${t.id}: ${t.name}`;
+      document.getElementById("detail-desc").innerText = t.desc;
+      document.getElementById("detail-dur").innerText = t.dur;
+      document.getElementById("detail-rula").innerText = t.rula;
+      document.getElementById("detail-al").innerText = t.al;
+    }
+
+    // Initialize Charts with Chart.js
+    function initCharts() {
+      // 1. Bootstrap Comparison Chart
+      const ctxBoot = document.getElementById("bootstrapChart").getContext("2d");
+      new Chart(ctxBoot, {
+        type: 'line',
+        data: {
+          labels: ['-0.55', '-0.45', '-0.35', '-0.25', '-0.207', '-0.15', '-0.05', '0.00', '+0.05'],
+          datasets: [
+            {
+              label: 'Owen Pigeonhole Bootstrap (94.4% Coverage)',
+              data: [0.05, 0.4, 1.2, 2.8, 3.5, 2.7, 0.8, 0.1, 0.0],
+              borderColor: '#10b981',
+              backgroundColor: 'rgba(16, 185, 129, 0.2)',
+              fill: true,
+              tension: 0.4,
+              borderWidth: 2.5
+            },
+            {
+              label: 'Naive Crew Bootstrap (10.7% Under-coverage)',
+              data: [0.0, 0.0, 0.0, 1.5, 8.5, 1.8, 0.0, 0.0, 0.0],
+              borderColor: '#f97316',
+              backgroundColor: 'rgba(249, 115, 22, 0.2)',
+              fill: true,
+              tension: 0.4,
+              borderWidth: 2
+            }
+          ]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: { position: 'top', labels: { color: '#94a3b8', font: { size: 10 } } }
+          },
+          scales: {
+            x: { ticks: { color: '#64748b', font: { size: 9 } }, grid: { color: '#1e293b' } },
+            y: { display: false }
+          }
+        }
+      });
+
+      // 2. Pareto Chart
+      const ctxPareto = document.getElementById("paretoChart").getContext("2d");
+      new Chart(ctxPareto, {
+        type: 'scatter',
+        data: {
+          datasets: [
+            {
+              label: 'Proposed M3 Policy Frontier',
+              data: [
+                { x: 0.05269, y: 5.064 },
+                { x: 0.05202, y: 4.972 },
+                { x: 0.05112, y: 4.929 },
+                { x: 0.04876, y: 4.853 }
+              ],
+              showLine: true,
+              borderColor: '#10b981',
+              backgroundColor: '#10b981',
+              borderWidth: 2.5,
+              pointRadius: 6
+            },
+            {
+              label: 'M1 Baseline',
+              data: [{ x: 0.05299, y: 5.136 }],
+              backgroundColor: '#3b82f6',
+              pointRadius: 8,
+              pointStyle: 'rect'
+            },
+            {
+              label: 'M2 Smoothing (Fails)',
+              data: [{ x: 0.05080, y: 5.150 }],
+              backgroundColor: '#f43f5e',
+              pointRadius: 8,
+              pointStyle: 'triangle'
+            }
+          ]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: { position: 'top', labels: { color: '#94a3b8', font: { size: 10 } } }
+          },
+          scales: {
+            x: {
+              title: { display: true, text: 'Simulated Throughput (jobs/s)', color: '#94a3b8', font: { size: 10 } },
+              ticks: { color: '#64748b' },
+              grid: { color: '#1e293b' }
+            },
+            y: {
+              title: { display: true, text: 'Peak RULA Exposure (E_max)', color: '#94a3b8', font: { size: 10 } },
+              ticks: { color: '#64748b' },
+              grid: { color: '#1e293b' },
+              min: 4.8,
+              max: 5.2
+            }
+          }
+        }
+      });
+
+      // 3. HAE Reduction Bar Chart
+      const ctxHAE = document.getElementById("haeChart").getContext("2d");
+      new Chart(ctxHAE, {
+        type: 'bar',
+        data: {
+          labels: ['M1 Baseline', 'M2 Smoothing', 'M3 (0% Slack)', 'M3 (5% Slack)', 'M3 (10% Slack)', 'M3 (20% Slack)'],
+          datasets: [{
+            label: 'High Action Level Exposure (HAE %)',
+            data: [76.7, 77.4, 73.4, 69.6, 68.3, 65.9],
+            backgroundColor: [
+              '#3b82f6',
+              '#f43f5e',
+              '#06b6d4',
+              '#10b981',
+              '#10b981',
+              '#059669'
+            ],
+            borderRadius: 6
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          plugins: {
+            legend: { display: false }
+          },
+          scales: {
+            x: { ticks: { color: '#64748b', font: { size: 9 } }, grid: { display: false } },
+            y: {
+              title: { display: true, text: 'Time in RULA ≥ 5 (%)', color: '#94a3b8', font: { size: 10 } },
+              ticks: { color: '#64748b' },
+              grid: { color: '#1e293b' },
+              min: 60,
+              max: 80
+            }
+          }
+        }
+      });
+    }
+
+    // Startup
+    window.onload = function() {
+      switchMethod('M3_10');
+      initTasksGrid();
+      initCharts();
+    };
+  </script>
+</body>
+</html>

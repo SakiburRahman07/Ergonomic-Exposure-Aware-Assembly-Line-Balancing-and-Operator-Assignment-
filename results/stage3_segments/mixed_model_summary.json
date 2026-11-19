@@ -1,0 +1,22 @@
+{
+  "analysis_type": "exploratory_association_not_causal_not_fatigue",
+  "description": "Exploratory mixed-effects regression of log-duration on within-operation-centered RULA exposure with operator random effects.",
+  "sample_size_instances": 2243,
+  "n_operators": 25,
+  "model_formula": "log(duration_s) ~ rula_centered + C(operation_name) + (1 | operator)",
+  "rula_centered_effect": {
+    "beta": -0.0577,
+    "standard_error": 0.0126,
+    "z_value": -4.58,
+    "p_value": 4.655167e-06,
+    "ci_95_low": -0.0825,
+    "ci_95_high": -0.033,
+    "implied_pct_duration_change_per_unit_rula": -5.61
+  },
+  "variance_components": {
+    "operator_random_intercept_variance": 0.0796,
+    "residual_variance": 0.1026,
+    "intraclass_correlation_icc": 0.4368
+  },
+  "scientific_interpretation": "Within the same operation, each 1-unit higher RULA score is associated with a -5.61% change in operation duration (beta = -0.0577, 95% CI [-0.0825, -0.0330], p = 4.6552e-06). As stated in PROPOSAL_AMENDED_v3.md \u00a78, this is an exploratory observational association and MUST NOT be claimed as evidence of ergonomic fatigue or physical slowing."
+}

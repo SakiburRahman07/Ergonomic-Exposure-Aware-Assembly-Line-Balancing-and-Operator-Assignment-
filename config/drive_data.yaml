@@ -1,0 +1,30 @@
+# ==============================================================================
+# GOOGLE DRIVE DATA & COLAB CHECKPOINT CONFIGURATION (USER EDITS THIS FILE)
+# ==============================================================================
+# Instructions:
+# 1. Upload your HA4M skeleton 'data/' folder (containing the 217 .npz files and
+#    manifest.json) to your Google Drive, e.g., MyDrive/IEOM_2026_HA4M/data/
+# 2. Fill in EITHER 'drive_mount_path' (recommended, fastest in Colab!) OR paste
+#    your Google Drive share link in 'drive_folder_url' below.
+# 3. Save this file, open this folder in Google Antigravity, select Gemini 3.8 Flash,
+#    and type: /run-autonomous-research
+# ==============================================================================
+
+google_drive:
+  # Option A (Recommended): Exact path after Colab mounts Google Drive
+  drive_mount_path: "/content/drive/MyDrive/IEOM_2026_HA4M/data"
+
+  # Option B (Alternative): Paste your Google Drive folder share link here
+  # Example: "https://drive.google.com/drive/folders/1AbCdEfGhIjKlMnOpQrStUvWxYz"
+  drive_folder_url: "https://drive.google.com/drive/folders/1iPVNxybzZn9xoq_wxCaANkMpwqflpfYW?usp=sharing"
+
+  # Persistent output & checkpoint folder on Google Drive (auto-created by Colab)
+  drive_output_dir: "/content/drive/MyDrive/IEOM_2026_HA4M/outputs"
+
+  # Optional: Mirror of this project folder on Drive (auto-synced by bootstrap)
+  drive_project_dir: "/content/drive/MyDrive/IEOM_2026_HA4M/workspace"
+
+colab_runtime:
+  work_dir: "/content/ieom2026_work"
+  checkpoint_batch_size_crews: 50
+  max_retries_per_stage: 3

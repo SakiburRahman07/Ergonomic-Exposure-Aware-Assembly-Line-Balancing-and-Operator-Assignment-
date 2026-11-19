@@ -1,0 +1,54 @@
+=== confidence 0.67 (primary) ===
+joint (operation frames only: action != 0)      present%%  raw-valid%%  after-gap-rule%%
+   0 PELVIS           99.38     98.90        99.09
+   3 NECK             99.38     99.38        99.38
+   5 SHOULDER_LEFT    99.38     99.09        99.26
+   6 ELBOW_LEFT       99.38     98.44        98.92
+   7 WRIST_LEFT       99.38     96.39        97.65
+   9 HANDTIP_LEFT     99.38     89.02        91.59
+  12 SHOULDER_RIGHT   99.38     99.26        99.35
+  13 ELBOW_RIGHT      99.38     98.96        99.18
+  14 WRIST_RIGHT      99.38     98.13        98.78
+  16 HANDTIP_RIGHT    99.38     92.24        94.34
+  18 HIP_LEFT         99.38     98.41        98.74
+  22 HIP_RIGHT        99.38     98.55        98.87
+  26 HEAD             99.38     99.17        99.26
+  29 EAR_LEFT         99.38     97.35        98.08
+  31 EAR_RIGHT        99.38     97.49        98.23
+frame-weighted over operation frames: bilateral 85.63%, left-only 4.40%, right-only 6.89%, unscorable (neither side) 3.09%, shared group-B joints available 97.22%
+   camera 000099302712: bilateral 79.25%  unilateral 17.53%  unscorable 3.22%  (111 trials)
+   camera 000124702712: bilateral 89.84%  unilateral 7.16%  unscorable 3.00%  (106 trials)
+   joint-availability-conditional eligible operators (coverage threshold 30%): 37 of 41
+   joint-availability-conditional eligible operators (coverage threshold 50%): 33 of 41
+   joint-availability-conditional eligible operators (coverage threshold 70%): 27 of 41
+   operation instances with < 50% bilateral frames: 513 of 3689 (13.91%)
+
+   operators NOT eligible at 50% (operation indices missing): {3: ['2c'], 13: ['2b', '3a', '3b'], 16: ['2c'], 20: ['3c'], 25: ['1', '2b', '4'], 35: ['2c', '3a'], 36: ['1', '2a', '2b', '2c', '3a', '3b', '3c', '4', '5', '6'], 37: ['1', '3b']}
+
+=== confidence >= 0.33 (sensitivity) ===
+joint (operation frames only: action != 0)      present%%  raw-valid%%  after-gap-rule%%
+   0 PELVIS           99.38     99.38        99.38
+   3 NECK             99.38     99.38        99.38
+   5 SHOULDER_LEFT    99.38     99.38        99.38
+   6 ELBOW_LEFT       99.38     99.38        99.38
+   7 WRIST_LEFT       99.38     99.38        99.38
+   9 HANDTIP_LEFT     99.38     96.23        96.44
+  12 SHOULDER_RIGHT   99.38     99.38        99.38
+  13 ELBOW_RIGHT      99.38     99.38        99.38
+  14 WRIST_RIGHT      99.38     99.38        99.38
+  16 HANDTIP_RIGHT    99.38     96.48        96.64
+  18 HIP_LEFT         99.38     99.38        99.38
+  22 HIP_RIGHT        99.38     99.38        99.38
+  26 HEAD             99.38     99.38        99.38
+  29 EAR_LEFT         99.38     99.38        99.38
+  31 EAR_RIGHT        99.38     99.38        99.38
+frame-weighted over operation frames: bilateral 93.79%, left-only 2.65%, right-only 2.85%, unscorable (neither side) 0.71%, shared group-B joints available 99.38%
+   camera 000099302712: bilateral 86.14%  unilateral 13.02%  unscorable 0.83%  (111 trials)
+   camera 000124702712: bilateral 98.84%  unilateral 0.54%  unscorable 0.62%  (106 trials)
+   joint-availability-conditional eligible operators (coverage threshold 30%): 38 of 41
+   joint-availability-conditional eligible operators (coverage threshold 50%): 37 of 41
+   joint-availability-conditional eligible operators (coverage threshold 70%): 36 of 41
+   operation instances with < 50% bilateral frames: 369 of 3689 (10.00%)
+
+operator -> camera(s): 41 operators use one camera, 0 use both
+operators per camera: {'000099302712': 19, '000124702712': 22}

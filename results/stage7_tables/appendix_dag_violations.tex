@@ -1,0 +1,17 @@
+\begin{table}[h]
+\centering
+\caption{Empirical Precedence DAG Closure Violations in Held-Out Partition ($N=73$ Trials)}
+\label{tab:dag_violations}
+\small
+\begin{tabular}{lcccp{4.2cm}}
+\hline
+\textbf{Trial ID} & \textbf{Operator} & \textbf{Violations} & \textbf{Rate [\%]} & \textbf{Empirical Context / Sequence Inversion} \\
+\hline
+IDU001V020 & 1 & 14 / 109 & 12.8\% & Column 2b positioned prior to column 2a (operator idiosyncrasy) \\
+IDU012V005 & 12 & 6 / 109 & 5.5\% & Cross-brace 4 installed alongside upper rail 5 \\
+IDU016V006 & 16 & 13 / 109 & 11.9\% & Fastener insertion 3b started before 2c completed \\
+\hline
+\multicolumn{5}{l}{\footnotesize Overall 70 of 73 held-out trials (95.9\%) strictly satisfy all 109 transitive closure pairs.} \\
+\multicolumn{5}{l}{\footnotesize Total violated pairs: 33 out of 7,957 checked pairs (0.41\% violation rate across held-out).} \\
+\end{tabular}
+\end{table}

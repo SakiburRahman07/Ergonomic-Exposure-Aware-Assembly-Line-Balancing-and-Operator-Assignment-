@@ -1,0 +1,26 @@
+============================= test session starts =============================
+platform win32 -- Python 3.11.9, pytest-7.4.3, pluggy-1.6.0 -- C:\Users\User\AppData\Local\Programs\Python\Python311\python.exe
+rootdir: e:\ieom
+plugins: anyio-4.11.0, cov-4.1.0
+collecting ... collected 18 items
+
+tests/test_gravity.py::test1_orthonormal_proper PASSED                   [  5%]
+tests/test_gravity.py::test2_up_and_forward_vectors PASSED               [ 11%]
+tests/test_gravity.py::test3_upright PASSED                              [ 16%]
+tests/test_gravity.py::test4_flexed_mirrored_lateral PASSED              [ 22%]
+tests/test_gravity.py::test5_sign_discrimination PASSED                  [ 27%]
+tests/test_gravity.py::test6_rotation_invariance PASSED                  [ 33%]
+tests/test_gravity.py::test7_lean20 PASSED                               [ 38%]
+tests/test_preprocess.py::test_valid_mask_thresholds PASSED              [ 44%]
+tests/test_preprocess.py::test_gap_rule PASSED                           [ 50%]
+tests/test_preprocess.py::test_savgol_exact_on_quadratic_and_short_runs_untouched PASSED [ 55%]
+tests/test_rula.py::test_table_spot_values PASSED                        [ 61%]
+tests/test_rula.py::test_table_complete_and_monotone PASSED              [ 66%]
+tests/test_rula.py::test_components PASSED                               [ 72%]
+tests/test_rula.py::test_grand_hand_computed PASSED                      [ 77%]
+tests/test_rula.py::test_angles_recovered PASSED                         [ 83%]
+tests/test_rula.py::test_left_right_and_twist_lateral_abduction PASSED   [ 88%]
+tests/test_rula.py::test_pipeline_scores_match_hand_computation PASSED   [ 94%]
+tests/test_rula.py::test_sides_independent_and_missing_never_defaulted PASSED [100%]
+
+============================= 18 passed in 0.72s ==============================

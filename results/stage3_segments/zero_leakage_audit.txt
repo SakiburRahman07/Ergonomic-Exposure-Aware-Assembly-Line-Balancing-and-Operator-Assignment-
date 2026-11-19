@@ -1,0 +1,16 @@
+================================================================================
+GATE ZERO-LEAKAGE AUDIT REPORT (STAGE 3)
+================================================================================
+Date UTC: 2026-11-19T06:43:25.993997+00:00
+Primary Split Seed: 0 (40% held-out)
+Train Trials Count: 144
+Held-out Trials Count: 73
+Disjoint Check: True (Overlap: set())
+Eligible Operators: 25 ([1, 2, 4, 6, 7, 8, 9, 10, 11, 12, 14, 15, 17, 18, 21, 22, 23, 24, 26, 27, 28, 32, 33, 40, 41])
+t_train Matrix Shape: (25, 17), NaNs: 0
+E_train Matrix Shape: (25, 17), NaNs: 0
+Held-out Evaluation Pools: 25 operators x 17 operations, all pools non-empty.
+Sensitivity Splits (Seeds 1-5): All verified strictly disjoint.
+================================================================================
+VERIFICATION CONCLUSION: STRICT ZERO-LEAKAGE INVARIANT MAINTAINED.
+================================================================================

@@ -1,0 +1,30 @@
+\begin{table*}[t]
+\centering
+\caption{Per-Operation Duration, Posture Exposure, and Action Level Profiles Across Train ($N=144$) and Held-Out ($N=73$) Partitions}
+\label{tab:per_operation_stats}
+\small
+\begin{tabular}{lllcccccc}
+\hline
+\textbf{Op} & \textbf{ID} & \textbf{Task Description} & \textbf{Train Dur [s]} & \textbf{Held Dur [s]} & \textbf{Train RULA} & \textbf{Held RULA} & \textbf{HAE [\%]} & \textbf{AL (2/3/4) [\%]} \\
+\hline
+0 & 1 & Base plate placement & initial fixture clamp & 3.65 $\pm$ 1.47 & 3.47 $\pm$ 1.37 & 3.89 $\pm$ 0.67 & 3.92 $\pm$ 0.65 & 24.9\% & 75 / 22 / 2 \\
+1 & 2a & Structural column A positioning & alignment & 2.30 $\pm$ 0.74 & 2.44 $\pm$ 0.86 & 4.41 $\pm$ 0.76 & 4.50 $\pm$ 0.73 & 44.9\% & 55 / 37 / 8 \\
+2 & 2b & Structural column B positioning & alignment & 2.18 $\pm$ 0.77 & 2.17 $\pm$ 0.76 & 4.64 $\pm$ 0.70 & 4.46 $\pm$ 0.70 & 52.8\% & 47 / 46 / 7 \\
+3 & 2c & Structural column C positioning & alignment & 2.50 $\pm$ 0.96 & 2.45 $\pm$ 1.01 & 4.48 $\pm$ 0.74 & 4.47 $\pm$ 0.72 & 50.5\% & 50 / 44 / 6 \\
+4 & 3a & Fastener insertion for column A & 2.40 $\pm$ 0.69 & 2.35 $\pm$ 0.78 & 4.86 $\pm$ 0.70 & 4.90 $\pm$ 0.60 & 60.8\% & 39 / 46 / 15 \\
+5 & 3b & Fastener insertion for column B & 2.26 $\pm$ 0.69 & 2.19 $\pm$ 0.72 & 4.98 $\pm$ 0.64 & 4.94 $\pm$ 0.69 & 64.6\% & 35 / 49 / 16 \\
+6 & 3c & Fastener insertion for column C & 2.59 $\pm$ 0.83 & 2.36 $\pm$ 0.78 & 4.79 $\pm$ 0.66 & 4.73 $\pm$ 0.65 & 58.9\% & 41 / 46 / 13 \\
+7 & 4 & Lower cross-brace installation & torque check & 5.33 $\pm$ 2.51 & 4.61 $\pm$ 1.55 & 4.62 $\pm$ 0.69 & 4.61 $\pm$ 0.63 & 51.5\% & 48 / 42 / 10 \\
+8 & 5 & Upper rail positioning & preliminary latching & 3.98 $\pm$ 1.27 & 3.87 $\pm$ 1.53 & 4.58 $\pm$ 0.49 & 4.59 $\pm$ 0.56 & 49.9\% & 50 / 40 / 10 \\
+9 & 6 & Upper guide subassembly mating & 3.45 $\pm$ 1.28 & 3.21 $\pm$ 1.42 & 4.76 $\pm$ 0.57 & 4.74 $\pm$ 0.65 & 58.5\% & 42 / 48 / 10 \\
+10 & 7 & Mid-tier support brace alignment & 3.19 $\pm$ 1.12 & 3.34 $\pm$ 1.40 & 4.75 $\pm$ 0.62 & 4.70 $\pm$ 0.59 & 58.9\% & 41 / 51 / 8 \\
+11 & 8 & Shaft guide subassembly insertion & 5.48 $\pm$ 2.05 & 5.34 $\pm$ 2.15 & 4.18 $\pm$ 0.59 & 4.25 $\pm$ 0.66 & 40.4\% & 60 / 39 / 2 \\
+\textbf{12} & \textbf{9} & \textbf{Main drive shaft placement & manual screw driving (Bottleneck)} & \textbf{23.21 $\pm$ 22.15} & \textbf{23.28 $\pm$ 19.02} & \textbf{4.60 $\pm$ 0.65} & \textbf{4.63 $\pm$ 0.72} & \textbf{54.5\%} & \textbf{46 / 51 / 3} \\
+13 & 10 & Top cap plate mounting & secondary alignment & 7.78 $\pm$ 3.83 & 7.20 $\pm$ 3.36 & 3.72 $\pm$ 0.46 & 3.78 $\pm$ 0.49 & 18.5\% & 82 / 18 / 1 \\
+14 & 11a & Final fastening sequence side A & 7.54 $\pm$ 5.47 & 6.53 $\pm$ 4.12 & 3.92 $\pm$ 0.63 & 3.89 $\pm$ 0.72 & 25.9\% & 74 / 24 / 2 \\
+15 & 11b & Final fastening sequence side B & 6.54 $\pm$ 3.09 & 5.81 $\pm$ 3.30 & 3.86 $\pm$ 0.51 & 3.84 $\pm$ 0.58 & 23.2\% & 77 / 21 / 2 \\
+16 & 12 & Final structural inspection, gauge verification & packing & 15.72 $\pm$ 7.18 & 13.24 $\pm$ 5.39 & 3.72 $\pm$ 0.52 & 3.78 $\pm$ 0.67 & 18.6\% & 81 / 17 / 1 \\
+\hline
+\multicolumn{9}{l}{\footnotesize \textit{Note:} Task 9 constitutes the empirical cycle-time bottleneck (mean 23.2s; binding in 22.0\% of LB1 evaluations). HAE denotes fraction of time with RULA $\ge 5$.} \\
+\end{tabular}
+\end{table*}

@@ -1,0 +1,7513 @@
+{
+  "1": {
+    "1": {
+      "count": 8,
+      "durations_s": [
+        4.2,
+        3.567,
+        3.9,
+        3.1,
+        2.8,
+        4.867,
+        6.467,
+        3.433
+      ],
+      "rula_scores": [
+        4.269,
+        3.782,
+        4.406,
+        3.516,
+        3.309,
+        3.295,
+        3.655,
+        3.495
+      ],
+      "hae_fractions": [
+        0.3654,
+        0.2529,
+        0.5942,
+        0.129,
+        0.0238,
+        0.0205,
+        0.2629,
+        0.0777
+      ],
+      "mean_duration_s": 4.042,
+      "mean_rula": 3.716,
+      "mean_hae": 0.2158
+    },
+    "2a": {
+      "count": 7,
+      "durations_s": [
+        3.5,
+        3.267,
+        2.333,
+        2.6,
+        2.8,
+        3.5,
+        2.867
+      ],
+      "rula_scores": [
+        4.123,
+        4.983,
+        4.7,
+        5.487,
+        3.5,
+        5.133,
+        4.691
+      ],
+      "hae_fractions": [
+        0.2923,
+        0.9492,
+        0.6714,
+        0.9102,
+        0.0238,
+        0.8857,
+        0.5588
+      ],
+      "mean_duration_s": 2.981,
+      "mean_rula": 4.66,
+      "mean_hae": 0.6131
+    },
+    "2b": {
+      "count": 8,
+      "durations_s": [
+        3.467,
+        2.667,
+        2.933,
+        2.3,
+        3.033,
+        2.167,
+        3.533,
+        2.767
+      ],
+      "rula_scores": [
+        4.254,
+        3.634,
+        3.939,
+        4.841,
+        4.637,
+        3.769,
+        5.151,
+        4.121
+      ],
+      "hae_fractions": [
+        0.4407,
+        0.2927,
+        0.4286,
+        0.6232,
+        0.4835,
+        0.1692,
+        0.9434,
+        0.3333
+      ],
+      "mean_duration_s": 2.858,
+      "mean_rula": 4.293,
+      "mean_hae": 0.4643
+    },
+    "2c": {
+      "count": 6,
+      "durations_s": [
+        3.167,
+        3.167,
+        3.233,
+        3.733,
+        3.667,
+        2.733
+      ],
+      "rula_scores": [
+        4.429,
+        4.674,
+        4.258,
+        3.821,
+        4.618,
+        4.091
+      ],
+      "hae_fractions": [
+        0.6786,
+        0.5263,
+        0.3608,
+        0.2411,
+        0.6182,
+        0.2576
+      ],
+      "mean_duration_s": 3.283,
+      "mean_rula": 4.315,
+      "mean_hae": 0.4471
+    },
+    "3a": {
+      "count": 7,
+      "durations_s": [
+        2.7,
+        2.7,
+        2.2,
+        2.933,
+        2.667,
+        4.1,
+        2.567
+      ],
+      "rula_scores": [
+        4.889,
+        4.689,
+        4.939,
+        4.716,
+        4.537,
+        5.285,
+        4.533
+      ],
+      "hae_fractions": [
+        0.8889,
+        0.7778,
+        0.6363,
+        0.5113,
+        0.425,
+        0.8618,
+        0.6
+      ],
+      "mean_duration_s": 2.838,
+      "mean_rula": 4.798,
+      "mean_hae": 0.6716
+    },
+    "3b": {
+      "count": 6,
+      "durations_s": [
+        3.067,
+        2.733,
+        2.967,
+        2.7,
+        3.967,
+        2.533
+      ],
+      "rula_scores": [
+        4.098,
+        5.305,
+        4.921,
+        4.926,
+        5.23,
+        5.377
+      ],
+      "hae_fractions": [
+        0.4263,
+        0.8171,
+        0.6404,
+        0.6049,
+        0.8938,
+        0.5849
+      ],
+      "mean_duration_s": 2.995,
+      "mean_rula": 4.976,
+      "mean_hae": 0.6612
+    },
+    "3c": {
+      "count": 6,
+      "durations_s": [
+        2.733,
+        2.933,
+        2.7,
+        2.5,
+        4.067,
+        2.567
+      ],
+      "rula_scores": [
+        4.226,
+        4.682,
+        4.852,
+        4.853,
+        4.325,
+        4.987
+      ],
+      "hae_fractions": [
+        0.4906,
+        0.6477,
+        0.5802,
+        0.6933,
+        0.4385,
+        0.7532
+      ],
+      "mean_duration_s": 2.917,
+      "mean_rula": 4.654,
+      "mean_hae": 0.6006
+    },
+    "4": {
+      "count": 8,
+      "durations_s": [
+        3.8,
+        4.0,
+        4.8,
+        4.233,
+        5.067,
+        3.433,
+        5.833,
+        3.5
+      ],
+      "rula_scores": [
+        5.245,
+        4.5,
+        4.902,
+        4.26,
+        4.533,
+        4.981,
+        4.229,
+        3.952
+      ],
+      "hae_fractions": [
+        0.883,
+        0.525,
+        0.8361,
+        0.3308,
+        0.5395,
+        0.5923,
+        0.36,
+        0.2571
+      ],
+      "mean_duration_s": 4.333,
+      "mean_rula": 4.575,
+      "mean_hae": 0.5405
+    },
+    "5": {
+      "count": 8,
+      "durations_s": [
+        3.7,
+        3.833,
+        4.267,
+        3.467,
+        4.567,
+        3.067,
+        4.6,
+        3.133
+      ],
+      "rula_scores": [
+        3.986,
+        3.929,
+        4.414,
+        4.106,
+        4.066,
+        4.429,
+        4.442,
+        3.608
+      ],
+      "hae_fractions": [
+        0.3151,
+        0.2323,
+        0.4296,
+        0.3654,
+        0.3139,
+        0.4405,
+        0.413,
+        0.0392
+      ],
+      "mean_duration_s": 3.829,
+      "mean_rula": 4.123,
+      "mean_hae": 0.3186
+    },
+    "6": {
+      "count": 8,
+      "durations_s": [
+        3.267,
+        3.467,
+        3.967,
+        4.733,
+        3.967,
+        2.867,
+        4.3,
+        2.967
+      ],
+      "rula_scores": [
+        4.575,
+        3.732,
+        4.286,
+        4.859,
+        3.478,
+        4.43,
+        3.954,
+        3.792
+      ],
+      "hae_fractions": [
+        0.3875,
+        0.2074,
+        0.3445,
+        0.4062,
+        0.1261,
+        0.5233,
+        0.2713,
+        0.0
+      ],
+      "mean_duration_s": 3.692,
+      "mean_rula": 4.138,
+      "mean_hae": 0.2833
+    },
+    "7": {
+      "count": 8,
+      "durations_s": [
+        3.433,
+        3.2,
+        3.0,
+        5.8,
+        4.033,
+        3.9,
+        4.0,
+        3.4
+      ],
+      "rula_scores": [
+        4.307,
+        3.408,
+        4.156,
+        3.558,
+        3.909,
+        4.111,
+        3.983,
+        3.471
+      ],
+      "hae_fractions": [
+        0.36,
+        0.0658,
+        0.4111,
+        0.1902,
+        0.3058,
+        0.4359,
+        0.3167,
+        0.0571
+      ],
+      "mean_duration_s": 3.846,
+      "mean_rula": 3.863,
+      "mean_hae": 0.2678
+    },
+    "8": {
+      "count": 8,
+      "durations_s": [
+        4.0,
+        3.767,
+        4.4,
+        4.533,
+        6.767,
+        4.6,
+        8.033,
+        4.633
+      ],
+      "rula_scores": [
+        4.321,
+        3.371,
+        3.364,
+        4.25,
+        3.246,
+        3.174,
+        3.353,
+        4.655
+      ],
+      "hae_fractions": [
+        0.4821,
+        0.1573,
+        0.0985,
+        0.5221,
+        0.0197,
+        0.0,
+        0.0539,
+        0.5755
+      ],
+      "mean_duration_s": 5.092,
+      "mean_rula": 3.717,
+      "mean_hae": 0.2386
+    },
+    "9": {
+      "count": 8,
+      "durations_s": [
+        8.433,
+        14.967,
+        17.7,
+        36.067,
+        17.567,
+        10.2,
+        11.1,
+        26.733
+      ],
+      "rula_scores": [
+        4.287,
+        4.414,
+        4.864,
+        4.976,
+        3.905,
+        3.869,
+        3.844,
+        3.643
+      ],
+      "hae_fractions": [
+        0.5,
+        0.5368,
+        0.7882,
+        0.7098,
+        0.334,
+        0.3725,
+        0.3423,
+        0.2618
+      ],
+      "mean_duration_s": 17.846,
+      "mean_rula": 4.225,
+      "mean_hae": 0.4807
+    },
+    "10": {
+      "count": 8,
+      "durations_s": [
+        9.433,
+        7.233,
+        7.333,
+        5.767,
+        8.867,
+        8.6,
+        11.6,
+        7.1
+      ],
+      "rula_scores": [
+        3.845,
+        3.716,
+        3.64,
+        3.266,
+        3.321,
+        3.337,
+        3.454,
+        3.549
+      ],
+      "hae_fractions": [
+        0.1949,
+        0.2559,
+        0.236,
+        0.0462,
+        0.0347,
+        0.0843,
+        0.0945,
+        0.2113
+      ],
+      "mean_duration_s": 8.242,
+      "mean_rula": 3.516,
+      "mean_hae": 0.1447
+    },
+    "11a": {
+      "count": 8,
+      "durations_s": [
+        5.333,
+        4.367,
+        6.733,
+        4.867,
+        6.567,
+        5.533,
+        7.233,
+        7.733
+      ],
+      "rula_scores": [
+        3.288,
+        3.481,
+        3.457,
+        3.308,
+        3.411,
+        3.488,
+        3.562,
+        3.231
+      ],
+      "hae_fractions": [
+        0.0,
+        0.1603,
+        0.1522,
+        0.0959,
+        0.132,
+        0.1627,
+        0.1843,
+        0.0802
+      ],
+      "mean_duration_s": 6.046,
+      "mean_rula": 3.403,
+      "mean_hae": 0.1209
+    },
+    "11b": {
+      "count": 8,
+      "durations_s": [
+        4.367,
+        4.467,
+        6.667,
+        4.6,
+        6.867,
+        5.5,
+        6.867,
+        7.2
+      ],
+      "rula_scores": [
+        3.443,
+        3.776,
+        3.37,
+        3.739,
+        3.398,
+        3.358,
+        3.568,
+        3.285
+      ],
+      "hae_fractions": [
+        0.1603,
+        0.3433,
+        0.1562,
+        0.2464,
+        0.1505,
+        0.0727,
+        0.2184,
+        0.0821
+      ],
+      "mean_duration_s": 5.817,
+      "mean_rula": 3.492,
+      "mean_hae": 0.1787
+    },
+    "12": {
+      "count": 8,
+      "durations_s": [
+        10.633,
+        14.767,
+        11.667,
+        9.4,
+        12.067,
+        9.4,
+        20.0,
+        15.967
+      ],
+      "rula_scores": [
+        3.533,
+        3.246,
+        3.319,
+        3.291,
+        3.287,
+        3.348,
+        3.352,
+        3.545
+      ],
+      "hae_fractions": [
+        0.0909,
+        0.07,
+        0.1166,
+        0.0745,
+        0.0912,
+        0.0993,
+        0.1126,
+        0.0805
+      ],
+      "mean_duration_s": 12.988,
+      "mean_rula": 3.365,
+      "mean_hae": 0.092
+    }
+  },
+  "2": {
+    "1": {
+      "count": 1,
+      "durations_s": [
+        3.067
+      ],
+      "rula_scores": [
+        4.315
+      ],
+      "hae_fractions": [
+        0.4783
+      ],
+      "mean_duration_s": 3.067,
+      "mean_rula": 4.315,
+      "mean_hae": 0.4783
+    },
+    "2a": {
+      "count": 1,
+      "durations_s": [
+        2.533
+      ],
+      "rula_scores": [
+        4.618
+      ],
+      "hae_fractions": [
+        0.3816
+      ],
+      "mean_duration_s": 2.533,
+      "mean_rula": 4.618,
+      "mean_hae": 0.3816
+    },
+    "2b": {
+      "count": 1,
+      "durations_s": [
+        3.067
+      ],
+      "rula_scores": [
+        4.378
+      ],
+      "hae_fractions": [
+        0.3919
+      ],
+      "mean_duration_s": 3.067,
+      "mean_rula": 4.378,
+      "mean_hae": 0.3919
+    },
+    "2c": {
+      "count": 1,
+      "durations_s": [
+        3.567
+      ],
+      "rula_scores": [
+        4.514
+      ],
+      "hae_fractions": [
+        0.4299
+      ],
+      "mean_duration_s": 3.567,
+      "mean_rula": 4.514,
+      "mean_hae": 0.4299
+    },
+    "3a": {
+      "count": 1,
+      "durations_s": [
+        2.367
+      ],
+      "rula_scores": [
+        4.732
+      ],
+      "hae_fractions": [
+        0.4366
+      ],
+      "mean_duration_s": 2.367,
+      "mean_rula": 4.732,
+      "mean_hae": 0.4366
+    },
+    "3b": {
+      "count": 1,
+      "durations_s": [
+        3.333
+      ],
+      "rula_scores": [
+        4.26
+      ],
+      "hae_fractions": [
+        0.34
+      ],
+      "mean_duration_s": 3.333,
+      "mean_rula": 4.26,
+      "mean_hae": 0.34
+    },
+    "3c": {
+      "count": 1,
+      "durations_s": [
+        3.033
+      ],
+      "rula_scores": [
+        5.0
+      ],
+      "hae_fractions": [
+        0.5385
+      ],
+      "mean_duration_s": 3.033,
+      "mean_rula": 5.0,
+      "mean_hae": 0.5385
+    },
+    "4": {
+      "count": 1,
+      "durations_s": [
+        6.767
+      ],
+      "rula_scores": [
+        5.66
+      ],
+      "hae_fractions": [
+        0.936
+      ],
+      "mean_duration_s": 6.767,
+      "mean_rula": 5.66,
+      "mean_hae": 0.936
+    },
+    "5": {
+      "count": 1,
+      "durations_s": [
+        5.367
+      ],
+      "rula_scores": [
+        4.113
+      ],
+      "hae_fractions": [
+        0.3667
+      ],
+      "mean_duration_s": 5.367,
+      "mean_rula": 4.113,
+      "mean_hae": 0.3667
+    },
+    "6": {
+      "count": 1,
+      "durations_s": [
+        3.967
+      ],
+      "rula_scores": [
+        5.412
+      ],
+      "hae_fractions": [
+        0.7647
+      ],
+      "mean_duration_s": 3.967,
+      "mean_rula": 5.412,
+      "mean_hae": 0.7647
+    },
+    "7": {
+      "count": 1,
+      "durations_s": [
+        4.067
+      ],
+      "rula_scores": [
+        5.353
+      ],
+      "hae_fractions": [
+        0.8115
+      ],
+      "mean_duration_s": 4.067,
+      "mean_rula": 5.353,
+      "mean_hae": 0.8115
+    },
+    "8": {
+      "count": 1,
+      "durations_s": [
+        3.733
+      ],
+      "rula_scores": [
+        4.661
+      ],
+      "hae_fractions": [
+        0.6161
+      ],
+      "mean_duration_s": 3.733,
+      "mean_rula": 4.661,
+      "mean_hae": 0.6161
+    },
+    "9": {
+      "count": 1,
+      "durations_s": [
+        32.0
+      ],
+      "rula_scores": [
+        5.708
+      ],
+      "hae_fractions": [
+        0.9354
+      ],
+      "mean_duration_s": 32.0,
+      "mean_rula": 5.708,
+      "mean_hae": 0.9354
+    },
+    "10": {
+      "count": 1,
+      "durations_s": [
+        8.5
+      ],
+      "rula_scores": [
+        3.314
+      ],
+      "hae_fractions": [
+        0.1098
+      ],
+      "mean_duration_s": 8.5,
+      "mean_rula": 3.314,
+      "mean_hae": 0.1098
+    },
+    "11a": {
+      "count": 1,
+      "durations_s": [
+        9.633
+      ],
+      "rula_scores": [
+        3.26
+      ],
+      "hae_fractions": [
+        0.0796
+      ],
+      "mean_duration_s": 9.633,
+      "mean_rula": 3.26,
+      "mean_hae": 0.0796
+    },
+    "11b": {
+      "count": 1,
+      "durations_s": [
+        14.567
+      ],
+      "rula_scores": [
+        3.158
+      ],
+      "hae_fractions": [
+        0.0526
+      ],
+      "mean_duration_s": 14.567,
+      "mean_rula": 3.158,
+      "mean_hae": 0.0526
+    },
+    "12": {
+      "count": 1,
+      "durations_s": [
+        8.833
+      ],
+      "rula_scores": [
+        3.377
+      ],
+      "hae_fractions": [
+        0.1208
+      ],
+      "mean_duration_s": 8.833,
+      "mean_rula": 3.377,
+      "mean_hae": 0.1208
+    }
+  },
+  "4": {
+    "1": {
+      "count": 5,
+      "durations_s": [
+        4.567,
+        3.0,
+        3.033,
+        4.7,
+        4.0
+      ],
+      "rula_scores": [
+        4.037,
+        3.511,
+        4.396,
+        3.879,
+        4.083
+      ],
+      "hae_fractions": [
+        0.2847,
+        0.0,
+        0.2308,
+        0.3121,
+        0.3
+      ],
+      "mean_duration_s": 3.86,
+      "mean_rula": 3.981,
+      "mean_hae": 0.2255
+    },
+    "2a": {
+      "count": 5,
+      "durations_s": [
+        2.933,
+        3.1,
+        2.133,
+        3.067,
+        2.567
+      ],
+      "rula_scores": [
+        4.632,
+        4.592,
+        5.0,
+        4.446,
+        4.05
+      ],
+      "hae_fractions": [
+        0.4342,
+        0.3421,
+        0.4531,
+        0.5326,
+        0.3
+      ],
+      "mean_duration_s": 2.76,
+      "mean_rula": 4.544,
+      "mean_hae": 0.4124
+    },
+    "2b": {
+      "count": 5,
+      "durations_s": [
+        2.267,
+        2.667,
+        2.167,
+        2.6,
+        2.567
+      ],
+      "rula_scores": [
+        4.868,
+        3.7,
+        4.585,
+        3.719,
+        4.667
+      ],
+      "hae_fractions": [
+        0.5294,
+        0.2,
+        0.3077,
+        0.193,
+        0.6275
+      ],
+      "mean_duration_s": 2.454,
+      "mean_rula": 4.308,
+      "mean_hae": 0.3715
+    },
+    "2c": {
+      "count": 5,
+      "durations_s": [
+        2.267,
+        2.633,
+        2.3,
+        4.433,
+        2.733
+      ],
+      "rula_scores": [
+        4.431,
+        4.0,
+        5.13,
+        4.422,
+        3.836
+      ],
+      "hae_fractions": [
+        0.451,
+        0.4,
+        0.6376,
+        0.4587,
+        0.2787
+      ],
+      "mean_duration_s": 2.873,
+      "mean_rula": 4.364,
+      "mean_hae": 0.4452
+    },
+    "3a": {
+      "count": 4,
+      "durations_s": [
+        2.867,
+        2.267,
+        2.633,
+        2.8
+      ],
+      "rula_scores": [
+        3.651,
+        5.353,
+        4.898,
+        4.914
+      ],
+      "hae_fractions": [
+        0.1746,
+        0.5735,
+        0.8136,
+        0.7758
+      ],
+      "mean_duration_s": 2.642,
+      "mean_rula": 4.704,
+      "mean_hae": 0.5844
+    },
+    "3b": {
+      "count": 4,
+      "durations_s": [
+        2.867,
+        2.033,
+        2.067,
+        2.933
+      ],
+      "rula_scores": [
+        3.608,
+        5.541,
+        4.649,
+        3.385
+      ],
+      "hae_fractions": [
+        0.1961,
+        0.6885,
+        0.6486,
+        0.0769
+      ],
+      "mean_duration_s": 2.475,
+      "mean_rula": 4.296,
+      "mean_hae": 0.4025
+    },
+    "3c": {
+      "count": 5,
+      "durations_s": [
+        2.933,
+        2.933,
+        2.433,
+        2.2,
+        2.267
+      ],
+      "rula_scores": [
+        3.814,
+        3.689,
+        5.192,
+        3.646,
+        3.179
+      ],
+      "hae_fractions": [
+        0.2881,
+        0.2432,
+        0.5754,
+        0.1875,
+        0.0769
+      ],
+      "mean_duration_s": 2.553,
+      "mean_rula": 3.904,
+      "mean_hae": 0.2742
+    },
+    "4": {
+      "count": 5,
+      "durations_s": [
+        2.967,
+        5.0,
+        3.033,
+        7.467,
+        4.0
+      ],
+      "rula_scores": [
+        4.382,
+        4.075,
+        4.791,
+        3.495,
+        3.942
+      ],
+      "hae_fractions": [
+        0.4045,
+        0.4,
+        0.3517,
+        0.125,
+        0.2667
+      ],
+      "mean_duration_s": 4.493,
+      "mean_rula": 4.137,
+      "mean_hae": 0.3096
+    },
+    "5": {
+      "count": 5,
+      "durations_s": [
+        3.633,
+        4.0,
+        5.7,
+        4.133,
+        3.967
+      ],
+      "rula_scores": [
+        4.67,
+        4.117,
+        4.17,
+        4.113,
+        4.798
+      ],
+      "hae_fractions": [
+        0.4312,
+        0.2703,
+        0.2573,
+        0.3145,
+        0.6471
+      ],
+      "mean_duration_s": 4.287,
+      "mean_rula": 4.374,
+      "mean_hae": 0.3841
+    },
+    "6": {
+      "count": 5,
+      "durations_s": [
+        3.2,
+        4.733,
+        2.1,
+        2.5,
+        2.6
+      ],
+      "rula_scores": [
+        5.125,
+        4.25,
+        4.794,
+        4.52,
+        5.962
+      ],
+      "hae_fractions": [
+        0.698,
+        0.3334,
+        0.5714,
+        0.48,
+        0.9231
+      ],
+      "mean_duration_s": 3.027,
+      "mean_rula": 4.93,
+      "mean_hae": 0.6012
+    },
+    "7": {
+      "count": 5,
+      "durations_s": [
+        4.033,
+        3.3,
+        2.267,
+        8.467,
+        4.2
+      ],
+      "rula_scores": [
+        5.198,
+        4.778,
+        4.632,
+        5.256,
+        4.897
+      ],
+      "hae_fractions": [
+        0.6612,
+        0.505,
+        0.5,
+        0.8189,
+        0.7064
+      ],
+      "mean_duration_s": 4.453,
+      "mean_rula": 4.952,
+      "mean_hae": 0.6383
+    },
+    "8": {
+      "count": 5,
+      "durations_s": [
+        4.2,
+        4.533,
+        3.533,
+        5.7,
+        4.5
+      ],
+      "rula_scores": [
+        5.016,
+        4.838,
+        4.085,
+        4.404,
+        4.637
+      ],
+      "hae_fractions": [
+        0.7858,
+        0.6691,
+        0.3679,
+        0.4152,
+        0.6518
+      ],
+      "mean_duration_s": 4.493,
+      "mean_rula": 4.596,
+      "mean_hae": 0.578
+    },
+    "9": {
+      "count": 5,
+      "durations_s": [
+        27.267,
+        38.167,
+        42.4,
+        24.233,
+        72.033
+      ],
+      "rula_scores": [
+        4.23,
+        4.037,
+        4.328,
+        3.626,
+        3.855
+      ],
+      "hae_fractions": [
+        0.4817,
+        0.2467,
+        0.2681,
+        0.1937,
+        0.1342
+      ],
+      "mean_duration_s": 40.82,
+      "mean_rula": 4.015,
+      "mean_hae": 0.2649
+    },
+    "10": {
+      "count": 5,
+      "durations_s": [
+        8.633,
+        7.0,
+        5.467,
+        6.267,
+        6.5
+      ],
+      "rula_scores": [
+        4.055,
+        3.533,
+        3.963,
+        3.729,
+        3.882
+      ],
+      "hae_fractions": [
+        0.2839,
+        0.0872,
+        0.2195,
+        0.2713,
+        0.1333
+      ],
+      "mean_duration_s": 6.773,
+      "mean_rula": 3.832,
+      "mean_hae": 0.199
+    },
+    "11a": {
+      "count": 5,
+      "durations_s": [
+        6.3,
+        7.1,
+        7.033,
+        7.667,
+        7.7
+      ],
+      "rula_scores": [
+        4.18,
+        3.114,
+        3.946,
+        3.342,
+        3.454
+      ],
+      "hae_fractions": [
+        0.2434,
+        0.0108,
+        0.1519,
+        0.1036,
+        0.1472
+      ],
+      "mean_duration_s": 7.16,
+      "mean_rula": 3.607,
+      "mean_hae": 0.1314
+    },
+    "11b": {
+      "count": 5,
+      "durations_s": [
+        8.167,
+        4.7,
+        4.6,
+        5.067,
+        4.533
+      ],
+      "rula_scores": [
+        4.024,
+        3.496,
+        3.877,
+        3.599,
+        3.699
+      ],
+      "hae_fractions": [
+        0.1551,
+        0.1513,
+        0.1957,
+        0.2105,
+        0.2279
+      ],
+      "mean_duration_s": 5.413,
+      "mean_rula": 3.739,
+      "mean_hae": 0.1881
+    },
+    "12": {
+      "count": 5,
+      "durations_s": [
+        11.033,
+        9.767,
+        9.333,
+        10.767,
+        12.367
+      ],
+      "rula_scores": [
+        4.13,
+        3.218,
+        3.682,
+        3.663,
+        3.38
+      ],
+      "hae_fractions": [
+        0.1631,
+        0.0375,
+        0.1107,
+        0.1425,
+        0.1267
+      ],
+      "mean_duration_s": 10.653,
+      "mean_rula": 3.615,
+      "mean_hae": 0.1161
+    }
+  },
+  "6": {
+    "1": {
+      "count": 1,
+      "durations_s": [
+        2.167
+      ],
+      "rula_scores": [
+        4.569
+      ],
+      "hae_fractions": [
+        0.4923
+      ],
+      "mean_duration_s": 2.167,
+      "mean_rula": 4.569,
+      "mean_hae": 0.4923
+    },
+    "2a": {
+      "count": 1,
+      "durations_s": [
+        2.667
+      ],
+      "rula_scores": [
+        5.031
+      ],
+      "hae_fractions": [
+        0.5625
+      ],
+      "mean_duration_s": 2.667,
+      "mean_rula": 5.031,
+      "mean_hae": 0.5625
+    },
+    "2b": {
+      "count": 1,
+      "durations_s": [
+        2.467
+      ],
+      "rula_scores": [
+        5.233
+      ],
+      "hae_fractions": [
+        0.6977
+      ],
+      "mean_duration_s": 2.467,
+      "mean_rula": 5.233,
+      "mean_hae": 0.6977
+    },
+    "2c": {
+      "count": 1,
+      "durations_s": [
+        2.733
+      ],
+      "rula_scores": [
+        4.755
+      ],
+      "hae_fractions": [
+        0.4529
+      ],
+      "mean_duration_s": 2.733,
+      "mean_rula": 4.755,
+      "mean_hae": 0.4529
+    },
+    "3a": {
+      "count": 1,
+      "durations_s": [
+        2.0
+      ],
+      "rula_scores": [
+        5.174
+      ],
+      "hae_fractions": [
+        0.6956
+      ],
+      "mean_duration_s": 2.0,
+      "mean_rula": 5.174,
+      "mean_hae": 0.6956
+    },
+    "3b": {
+      "count": 1,
+      "durations_s": [
+        2.367
+      ],
+      "rula_scores": [
+        5.333
+      ],
+      "hae_fractions": [
+        0.7963
+      ],
+      "mean_duration_s": 2.367,
+      "mean_rula": 5.333,
+      "mean_hae": 0.7963
+    },
+    "3c": {
+      "count": 1,
+      "durations_s": [
+        2.533
+      ],
+      "rula_scores": [
+        5.86
+      ],
+      "hae_fractions": [
+        0.9824
+      ],
+      "mean_duration_s": 2.533,
+      "mean_rula": 5.86,
+      "mean_hae": 0.9824
+    },
+    "4": {
+      "count": 1,
+      "durations_s": [
+        4.8
+      ],
+      "rula_scores": [
+        5.771
+      ],
+      "hae_fractions": [
+        0.8959
+      ],
+      "mean_duration_s": 4.8,
+      "mean_rula": 5.771,
+      "mean_hae": 0.8959
+    },
+    "5": {
+      "count": 1,
+      "durations_s": [
+        3.433
+      ],
+      "rula_scores": [
+        5.922
+      ],
+      "hae_fractions": [
+        0.9515
+      ],
+      "mean_duration_s": 3.433,
+      "mean_rula": 5.922,
+      "mean_hae": 0.9515
+    },
+    "6": {
+      "count": 1,
+      "durations_s": [
+        2.867
+      ],
+      "rula_scores": [
+        5.209
+      ],
+      "hae_fractions": [
+        0.7093
+      ],
+      "mean_duration_s": 2.867,
+      "mean_rula": 5.209,
+      "mean_hae": 0.7093
+    },
+    "7": {
+      "count": 1,
+      "durations_s": [
+        3.333
+      ],
+      "rula_scores": [
+        5.14
+      ],
+      "hae_fractions": [
+        0.55
+      ],
+      "mean_duration_s": 3.333,
+      "mean_rula": 5.14,
+      "mean_hae": 0.55
+    },
+    "8": {
+      "count": 1,
+      "durations_s": [
+        6.033
+      ],
+      "rula_scores": [
+        5.05
+      ],
+      "hae_fractions": [
+        0.7348
+      ],
+      "mean_duration_s": 6.033,
+      "mean_rula": 5.05,
+      "mean_hae": 0.7348
+    },
+    "9": {
+      "count": 1,
+      "durations_s": [
+        23.9
+      ],
+      "rula_scores": [
+        5.415
+      ],
+      "hae_fractions": [
+        0.9515
+      ],
+      "mean_duration_s": 23.9,
+      "mean_rula": 5.415,
+      "mean_hae": 0.9515
+    },
+    "10": {
+      "count": 1,
+      "durations_s": [
+        7.167
+      ],
+      "rula_scores": [
+        5.623
+      ],
+      "hae_fractions": [
+        0.9162
+      ],
+      "mean_duration_s": 7.167,
+      "mean_rula": 5.623,
+      "mean_hae": 0.9162
+    },
+    "11a": {
+      "count": 1,
+      "durations_s": [
+        7.5
+      ],
+      "rula_scores": [
+        3.636
+      ],
+      "hae_fractions": [
+        0.1378
+      ],
+      "mean_duration_s": 7.5,
+      "mean_rula": 3.636,
+      "mean_hae": 0.1378
+    },
+    "11b": {
+      "count": 1,
+      "durations_s": [
+        5.6
+      ],
+      "rula_scores": [
+        3.717
+      ],
+      "hae_fractions": [
+        0.1645
+      ],
+      "mean_duration_s": 5.6,
+      "mean_rula": 3.717,
+      "mean_hae": 0.1645
+    },
+    "12": {
+      "count": 1,
+      "durations_s": [
+        21.933
+      ],
+      "rula_scores": [
+        5.198
+      ],
+      "hae_fractions": [
+        0.7851
+      ],
+      "mean_duration_s": 21.933,
+      "mean_rula": 5.198,
+      "mean_hae": 0.7851
+    }
+  },
+  "7": {
+    "1": {
+      "count": 1,
+      "durations_s": [
+        2.7
+      ],
+      "rula_scores": [
+        3.753
+      ],
+      "hae_fractions": [
+        0.1852
+      ],
+      "mean_duration_s": 2.7,
+      "mean_rula": 3.753,
+      "mean_hae": 0.1852
+    },
+    "2a": {
+      "count": 1,
+      "durations_s": [
+        1.867
+      ],
+      "rula_scores": [
+        4.054
+      ],
+      "hae_fractions": [
+        0.375
+      ],
+      "mean_duration_s": 1.867,
+      "mean_rula": 4.054,
+      "mean_hae": 0.375
+    },
+    "2b": {
+      "count": 1,
+      "durations_s": [
+        1.867
+      ],
+      "rula_scores": [
+        4.107
+      ],
+      "hae_fractions": [
+        0.4286
+      ],
+      "mean_duration_s": 1.867,
+      "mean_rula": 4.107,
+      "mean_hae": 0.4286
+    },
+    "2c": {
+      "count": 1,
+      "durations_s": [
+        1.9
+      ],
+      "rula_scores": [
+        4.807
+      ],
+      "hae_fractions": [
+        0.6667
+      ],
+      "mean_duration_s": 1.9,
+      "mean_rula": 4.807,
+      "mean_hae": 0.6667
+    },
+    "3a": {
+      "count": 1,
+      "durations_s": [
+        3.667
+      ],
+      "rula_scores": [
+        5.691
+      ],
+      "hae_fractions": [
+        0.7
+      ],
+      "mean_duration_s": 3.667,
+      "mean_rula": 5.691,
+      "mean_hae": 0.7
+    },
+    "3b": {
+      "count": 1,
+      "durations_s": [
+        2.233
+      ],
+      "rula_scores": [
+        4.94
+      ],
+      "hae_fractions": [
+        0.5523
+      ],
+      "mean_duration_s": 2.233,
+      "mean_rula": 4.94,
+      "mean_hae": 0.5523
+    },
+    "3c": {
+      "count": 1,
+      "durations_s": [
+        2.167
+      ],
+      "rula_scores": [
+        5.246
+      ],
+      "hae_fractions": [
+        0.7692
+      ],
+      "mean_duration_s": 2.167,
+      "mean_rula": 5.246,
+      "mean_hae": 0.7692
+    },
+    "4": {
+      "count": 1,
+      "durations_s": [
+        3.667
+      ],
+      "rula_scores": [
+        5.255
+      ],
+      "hae_fractions": [
+        0.8182
+      ],
+      "mean_duration_s": 3.667,
+      "mean_rula": 5.255,
+      "mean_hae": 0.8182
+    },
+    "5": {
+      "count": 1,
+      "durations_s": [
+        4.067
+      ],
+      "rula_scores": [
+        4.721
+      ],
+      "hae_fractions": [
+        0.6312
+      ],
+      "mean_duration_s": 4.067,
+      "mean_rula": 4.721,
+      "mean_hae": 0.6312
+    },
+    "6": {
+      "count": 1,
+      "durations_s": [
+        3.567
+      ],
+      "rula_scores": [
+        5.636
+      ],
+      "hae_fractions": [
+        0.8131
+      ],
+      "mean_duration_s": 3.567,
+      "mean_rula": 5.636,
+      "mean_hae": 0.8131
+    },
+    "7": {
+      "count": 1,
+      "durations_s": [
+        2.367
+      ],
+      "rula_scores": [
+        4.704
+      ],
+      "hae_fractions": [
+        0.4366
+      ],
+      "mean_duration_s": 2.367,
+      "mean_rula": 4.704,
+      "mean_hae": 0.4366
+    },
+    "8": {
+      "count": 1,
+      "durations_s": [
+        4.7
+      ],
+      "rula_scores": [
+        4.121
+      ],
+      "hae_fractions": [
+        0.3901
+      ],
+      "mean_duration_s": 4.7,
+      "mean_rula": 4.121,
+      "mean_hae": 0.3901
+    },
+    "9": {
+      "count": 1,
+      "durations_s": [
+        9.633
+      ],
+      "rula_scores": [
+        4.446
+      ],
+      "hae_fractions": [
+        0.5398
+      ],
+      "mean_duration_s": 9.633,
+      "mean_rula": 4.446,
+      "mean_hae": 0.5398
+    },
+    "10": {
+      "count": 1,
+      "durations_s": [
+        8.267
+      ],
+      "rula_scores": [
+        3.573
+      ],
+      "hae_fractions": [
+        0.1774
+      ],
+      "mean_duration_s": 8.267,
+      "mean_rula": 3.573,
+      "mean_hae": 0.1774
+    },
+    "11a": {
+      "count": 1,
+      "durations_s": [
+        6.333
+      ],
+      "rula_scores": [
+        3.711
+      ],
+      "hae_fractions": [
+        0.2421
+      ],
+      "mean_duration_s": 6.333,
+      "mean_rula": 3.711,
+      "mean_hae": 0.2421
+    },
+    "11b": {
+      "count": 1,
+      "durations_s": [
+        5.1
+      ],
+      "rula_scores": [
+        3.693
+      ],
+      "hae_fractions": [
+        0.2026
+      ],
+      "mean_duration_s": 5.1,
+      "mean_rula": 3.693,
+      "mean_hae": 0.2026
+    },
+    "12": {
+      "count": 1,
+      "durations_s": [
+        18.667
+      ],
+      "rula_scores": [
+        3.671
+      ],
+      "hae_fractions": [
+        0.0803
+      ],
+      "mean_duration_s": 18.667,
+      "mean_rula": 3.671,
+      "mean_hae": 0.0803
+    }
+  },
+  "8": {
+    "1": {
+      "count": 1,
+      "durations_s": [
+        5.9
+      ],
+      "rula_scores": [
+        3.848
+      ],
+      "hae_fractions": [
+        0.0678
+      ],
+      "mean_duration_s": 5.9,
+      "mean_rula": 3.848,
+      "mean_hae": 0.0678
+    },
+    "2a": {
+      "count": 1,
+      "durations_s": [
+        3.733
+      ],
+      "rula_scores": [
+        4.009
+      ],
+      "hae_fractions": [
+        0.1786
+      ],
+      "mean_duration_s": 3.733,
+      "mean_rula": 4.009,
+      "mean_hae": 0.1786
+    },
+    "2b": {
+      "count": 1,
+      "durations_s": [
+        3.0
+      ],
+      "rula_scores": [
+        4.733
+      ],
+      "hae_fractions": [
+        0.6111
+      ],
+      "mean_duration_s": 3.0,
+      "mean_rula": 4.733,
+      "mean_hae": 0.6111
+    },
+    "2c": {
+      "count": 1,
+      "durations_s": [
+        3.633
+      ],
+      "rula_scores": [
+        5.184
+      ],
+      "hae_fractions": [
+        0.8073
+      ],
+      "mean_duration_s": 3.633,
+      "mean_rula": 5.184,
+      "mean_hae": 0.8073
+    },
+    "3a": {
+      "count": 1,
+      "durations_s": [
+        3.0
+      ],
+      "rula_scores": [
+        5.878
+      ],
+      "hae_fractions": [
+        1.0
+      ],
+      "mean_duration_s": 3.0,
+      "mean_rula": 5.878,
+      "mean_hae": 1.0
+    },
+    "3b": {
+      "count": 1,
+      "durations_s": [
+        3.1
+      ],
+      "rula_scores": [
+        5.871
+      ],
+      "hae_fractions": [
+        1.0
+      ],
+      "mean_duration_s": 3.1,
+      "mean_rula": 5.871,
+      "mean_hae": 1.0
+    },
+    "3c": {
+      "count": 1,
+      "durations_s": [
+        3.267
+      ],
+      "rula_scores": [
+        5.765
+      ],
+      "hae_fractions": [
+        0.9693
+      ],
+      "mean_duration_s": 3.267,
+      "mean_rula": 5.765,
+      "mean_hae": 0.9693
+    },
+    "4": {
+      "count": 1,
+      "durations_s": [
+        6.1
+      ],
+      "rula_scores": [
+        4.661
+      ],
+      "hae_fractions": [
+        0.3935
+      ],
+      "mean_duration_s": 6.1,
+      "mean_rula": 4.661,
+      "mean_hae": 0.3935
+    },
+    "5": {
+      "count": 1,
+      "durations_s": [
+        6.8
+      ],
+      "rula_scores": [
+        4.804
+      ],
+      "hae_fractions": [
+        0.5686
+      ],
+      "mean_duration_s": 6.8,
+      "mean_rula": 4.804,
+      "mean_hae": 0.5686
+    },
+    "6": {
+      "count": 1,
+      "durations_s": [
+        5.033
+      ],
+      "rula_scores": [
+        4.351
+      ],
+      "hae_fractions": [
+        0.3643
+      ],
+      "mean_duration_s": 5.033,
+      "mean_rula": 4.351,
+      "mean_hae": 0.3643
+    },
+    "7": {
+      "count": 1,
+      "durations_s": [
+        4.8
+      ],
+      "rula_scores": [
+        4.603
+      ],
+      "hae_fractions": [
+        0.471
+      ],
+      "mean_duration_s": 4.8,
+      "mean_rula": 4.603,
+      "mean_hae": 0.471
+    },
+    "8": {
+      "count": 1,
+      "durations_s": [
+        12.7
+      ],
+      "rula_scores": [
+        3.654
+      ],
+      "hae_fractions": [
+        0.2441
+      ],
+      "mean_duration_s": 12.7,
+      "mean_rula": 3.654,
+      "mean_hae": 0.2441
+    },
+    "9": {
+      "count": 1,
+      "durations_s": [
+        47.467
+      ],
+      "rula_scores": [
+        5.168
+      ],
+      "hae_fractions": [
+        0.849
+      ],
+      "mean_duration_s": 47.467,
+      "mean_rula": 5.168,
+      "mean_hae": 0.849
+    },
+    "10": {
+      "count": 1,
+      "durations_s": [
+        10.567
+      ],
+      "rula_scores": [
+        3.751
+      ],
+      "hae_fractions": [
+        0.3628
+      ],
+      "mean_duration_s": 10.567,
+      "mean_rula": 3.751,
+      "mean_hae": 0.3628
+    },
+    "11a": {
+      "count": 1,
+      "durations_s": [
+        13.9
+      ],
+      "rula_scores": [
+        3.293
+      ],
+      "hae_fractions": [
+        0.0815
+      ],
+      "mean_duration_s": 13.9,
+      "mean_rula": 3.293,
+      "mean_hae": 0.0815
+    },
+    "11b": {
+      "count": 1,
+      "durations_s": [
+        12.233
+      ],
+      "rula_scores": [
+        3.311
+      ],
+      "hae_fractions": [
+        0.1335
+      ],
+      "mean_duration_s": 12.233,
+      "mean_rula": 3.311,
+      "mean_hae": 0.1335
+    },
+    "12": {
+      "count": 1,
+      "durations_s": [
+        13.833
+      ],
+      "rula_scores": [
+        3.33
+      ],
+      "hae_fractions": [
+        0.1277
+      ],
+      "mean_duration_s": 13.833,
+      "mean_rula": 3.33,
+      "mean_hae": 0.1277
+    }
+  },
+  "9": {
+    "1": {
+      "count": 1,
+      "durations_s": [
+        5.133
+      ],
+      "rula_scores": [
+        3.974
+      ],
+      "hae_fractions": [
+        0.2922
+      ],
+      "mean_duration_s": 5.133,
+      "mean_rula": 3.974,
+      "mean_hae": 0.2922
+    },
+    "2a": {
+      "count": 1,
+      "durations_s": [
+        2.533
+      ],
+      "rula_scores": [
+        5.592
+      ],
+      "hae_fractions": [
+        0.7105
+      ],
+      "mean_duration_s": 2.533,
+      "mean_rula": 5.592,
+      "mean_hae": 0.7105
+    },
+    "2b": {
+      "count": 1,
+      "durations_s": [
+        1.633
+      ],
+      "rula_scores": [
+        4.163
+      ],
+      "hae_fractions": [
+        0.3061
+      ],
+      "mean_duration_s": 1.633,
+      "mean_rula": 4.163,
+      "mean_hae": 0.3061
+    },
+    "2c": {
+      "count": 1,
+      "durations_s": [
+        1.9
+      ],
+      "rula_scores": [
+        4.877
+      ],
+      "hae_fractions": [
+        0.4737
+      ],
+      "mean_duration_s": 1.9,
+      "mean_rula": 4.877,
+      "mean_hae": 0.4737
+    },
+    "3a": {
+      "count": 1,
+      "durations_s": [
+        3.4
+      ],
+      "rula_scores": [
+        4.461
+      ],
+      "hae_fractions": [
+        0.402
+      ],
+      "mean_duration_s": 3.4,
+      "mean_rula": 4.461,
+      "mean_hae": 0.402
+    },
+    "3b": {
+      "count": 1,
+      "durations_s": [
+        2.867
+      ],
+      "rula_scores": [
+        5.663
+      ],
+      "hae_fractions": [
+        0.6512
+      ],
+      "mean_duration_s": 2.867,
+      "mean_rula": 5.663,
+      "mean_hae": 0.6512
+    },
+    "3c": {
+      "count": 1,
+      "durations_s": [
+        2.267
+      ],
+      "rula_scores": [
+        4.647
+      ],
+      "hae_fractions": [
+        0.4264
+      ],
+      "mean_duration_s": 2.267,
+      "mean_rula": 4.647,
+      "mean_hae": 0.4264
+    },
+    "4": {
+      "count": 1,
+      "durations_s": [
+        4.467
+      ],
+      "rula_scores": [
+        3.784
+      ],
+      "hae_fractions": [
+        0.209
+      ],
+      "mean_duration_s": 4.467,
+      "mean_rula": 3.784,
+      "mean_hae": 0.209
+    },
+    "5": {
+      "count": 1,
+      "durations_s": [
+        7.367
+      ],
+      "rula_scores": [
+        3.977
+      ],
+      "hae_fractions": [
+        0.3131
+      ],
+      "mean_duration_s": 7.367,
+      "mean_rula": 3.977,
+      "mean_hae": 0.3131
+    },
+    "6": {
+      "count": 1,
+      "durations_s": [
+        8.8
+      ],
+      "rula_scores": [
+        4.803
+      ],
+      "hae_fractions": [
+        0.6402
+      ],
+      "mean_duration_s": 8.8,
+      "mean_rula": 4.803,
+      "mean_hae": 0.6402
+    },
+    "7": {
+      "count": 1,
+      "durations_s": [
+        3.2
+      ],
+      "rula_scores": [
+        5.25
+      ],
+      "hae_fractions": [
+        0.8438
+      ],
+      "mean_duration_s": 3.2,
+      "mean_rula": 5.25,
+      "mean_hae": 0.8438
+    },
+    "8": {
+      "count": 1,
+      "durations_s": [
+        10.267
+      ],
+      "rula_scores": [
+        3.429
+      ],
+      "hae_fractions": [
+        0.0844
+      ],
+      "mean_duration_s": 10.267,
+      "mean_rula": 3.429,
+      "mean_hae": 0.0844
+    },
+    "9": {
+      "count": 1,
+      "durations_s": [
+        19.967
+      ],
+      "rula_scores": [
+        3.79
+      ],
+      "hae_fractions": [
+        0.1452
+      ],
+      "mean_duration_s": 19.967,
+      "mean_rula": 3.79,
+      "mean_hae": 0.1452
+    },
+    "10": {
+      "count": 1,
+      "durations_s": [
+        12.133
+      ],
+      "rula_scores": [
+        3.53
+      ],
+      "hae_fractions": [
+        0.1868
+      ],
+      "mean_duration_s": 12.133,
+      "mean_rula": 3.53,
+      "mean_hae": 0.1868
+    },
+    "11a": {
+      "count": 1,
+      "durations_s": [
+        18.833
+      ],
+      "rula_scores": [
+        3.215
+      ],
+      "hae_fractions": [
+        0.0206
+      ],
+      "mean_duration_s": 18.833,
+      "mean_rula": 3.215,
+      "mean_hae": 0.0206
+    },
+    "11b": {
+      "count": 1,
+      "durations_s": [
+        13.733
+      ],
+      "rula_scores": [
+        3.26
+      ],
+      "hae_fractions": [
+        0.0429
+      ],
+      "mean_duration_s": 13.733,
+      "mean_rula": 3.26,
+      "mean_hae": 0.0429
+    },
+    "12": {
+      "count": 1,
+      "durations_s": [
+        16.433
+      ],
+      "rula_scores": [
+        3.172
+      ],
+      "hae_fractions": [
+        0.0651
+      ],
+      "mean_duration_s": 16.433,
+      "mean_rula": 3.172,
+      "mean_hae": 0.0651
+    }
+  },
+  "10": {
+    "1": {
+      "count": 1,
+      "durations_s": [
+        4.967
+      ],
+      "rula_scores": [
+        3.58
+      ],
+      "hae_fractions": [
+        0.1449
+      ],
+      "mean_duration_s": 4.967,
+      "mean_rula": 3.58,
+      "mean_hae": 0.1449
+    },
+    "2a": {
+      "count": 1,
+      "durations_s": [
+        3.767
+      ],
+      "rula_scores": [
+        4.943
+      ],
+      "hae_fractions": [
+        0.7925
+      ],
+      "mean_duration_s": 3.767,
+      "mean_rula": 4.943,
+      "mean_hae": 0.7925
+    },
+    "2b": {
+      "count": 1,
+      "durations_s": [
+        2.8
+      ],
+      "rula_scores": [
+        4.536
+      ],
+      "hae_fractions": [
+        0.4048
+      ],
+      "mean_duration_s": 2.8,
+      "mean_rula": 4.536,
+      "mean_hae": 0.4048
+    },
+    "2c": {
+      "count": 1,
+      "durations_s": [
+        2.933
+      ],
+      "rula_scores": [
+        3.871
+      ],
+      "hae_fractions": [
+        0.2857
+      ],
+      "mean_duration_s": 2.933,
+      "mean_rula": 3.871,
+      "mean_hae": 0.2857
+    },
+    "3a": {
+      "count": 1,
+      "durations_s": [
+        4.733
+      ],
+      "rula_scores": [
+        4.43
+      ],
+      "hae_fractions": [
+        0.4366
+      ],
+      "mean_duration_s": 4.733,
+      "mean_rula": 4.43,
+      "mean_hae": 0.4366
+    },
+    "3b": {
+      "count": 1,
+      "durations_s": [
+        3.2
+      ],
+      "rula_scores": [
+        4.625
+      ],
+      "hae_fractions": [
+        0.4688
+      ],
+      "mean_duration_s": 3.2,
+      "mean_rula": 4.625,
+      "mean_hae": 0.4688
+    },
+    "3c": {
+      "count": 1,
+      "durations_s": [
+        3.567
+      ],
+      "rula_scores": [
+        4.551
+      ],
+      "hae_fractions": [
+        0.5794
+      ],
+      "mean_duration_s": 3.567,
+      "mean_rula": 4.551,
+      "mean_hae": 0.5794
+    },
+    "4": {
+      "count": 1,
+      "durations_s": [
+        10.4
+      ],
+      "rula_scores": [
+        4.954
+      ],
+      "hae_fractions": [
+        0.6839
+      ],
+      "mean_duration_s": 10.4,
+      "mean_rula": 4.954,
+      "mean_hae": 0.6839
+    },
+    "5": {
+      "count": 1,
+      "durations_s": [
+        7.867
+      ],
+      "rula_scores": [
+        4.809
+      ],
+      "hae_fractions": [
+        0.6611
+      ],
+      "mean_duration_s": 7.867,
+      "mean_rula": 4.809,
+      "mean_hae": 0.6611
+    },
+    "6": {
+      "count": 1,
+      "durations_s": [
+        4.7
+      ],
+      "rula_scores": [
+        4.433
+      ],
+      "hae_fractions": [
+        0.3582
+      ],
+      "mean_duration_s": 4.7,
+      "mean_rula": 4.433,
+      "mean_hae": 0.3582
+    },
+    "7": {
+      "count": 1,
+      "durations_s": [
+        5.8
+      ],
+      "rula_scores": [
+        4.798
+      ],
+      "hae_fractions": [
+        0.5715
+      ],
+      "mean_duration_s": 5.8,
+      "mean_rula": 4.798,
+      "mean_hae": 0.5715
+    },
+    "8": {
+      "count": 1,
+      "durations_s": [
+        8.167
+      ],
+      "rula_scores": [
+        3.986
+      ],
+      "hae_fractions": [
+        0.2227
+      ],
+      "mean_duration_s": 8.167,
+      "mean_rula": 3.986,
+      "mean_hae": 0.2227
+    },
+    "9": {
+      "count": 1,
+      "durations_s": [
+        17.6
+      ],
+      "rula_scores": [
+        4.093
+      ],
+      "hae_fractions": [
+        0.2597
+      ],
+      "mean_duration_s": 17.6,
+      "mean_rula": 4.093,
+      "mean_hae": 0.2597
+    },
+    "10": {
+      "count": 1,
+      "durations_s": [
+        14.2
+      ],
+      "rula_scores": [
+        3.874
+      ],
+      "hae_fractions": [
+        0.2171
+      ],
+      "mean_duration_s": 14.2,
+      "mean_rula": 3.874,
+      "mean_hae": 0.2171
+    },
+    "11a": {
+      "count": 1,
+      "durations_s": [
+        22.833
+      ],
+      "rula_scores": [
+        3.958
+      ],
+      "hae_fractions": [
+        0.0
+      ],
+      "mean_duration_s": 22.833,
+      "mean_rula": 3.958,
+      "mean_hae": 0.0
+    },
+    "11b": {
+      "count": 1,
+      "durations_s": [
+        18.367
+      ],
+      "rula_scores": [
+        3.633
+      ],
+      "hae_fractions": [
+        0.0454
+      ],
+      "mean_duration_s": 18.367,
+      "mean_rula": 3.633,
+      "mean_hae": 0.0454
+    },
+    "12": {
+      "count": 1,
+      "durations_s": [
+        14.133
+      ],
+      "rula_scores": [
+        3.825
+      ],
+      "hae_fractions": [
+        0.1042
+      ],
+      "mean_duration_s": 14.133,
+      "mean_rula": 3.825,
+      "mean_hae": 0.1042
+    }
+  },
+  "11": {
+    "1": {
+      "count": 1,
+      "durations_s": [
+        4.367
+      ],
+      "rula_scores": [
+        4.209
+      ],
+      "hae_fractions": [
+        0.2198
+      ],
+      "mean_duration_s": 4.367,
+      "mean_rula": 4.209,
+      "mean_hae": 0.2198
+    },
+    "2a": {
+      "count": 1,
+      "durations_s": [
+        3.567
+      ],
+      "rula_scores": [
+        3.916
+      ],
+      "hae_fractions": [
+        0.1549
+      ],
+      "mean_duration_s": 3.567,
+      "mean_rula": 3.916,
+      "mean_hae": 0.1549
+    },
+    "2b": {
+      "count": 1,
+      "durations_s": [
+        3.533
+      ],
+      "rula_scores": [
+        4.494
+      ],
+      "hae_fractions": [
+        0.3373
+      ],
+      "mean_duration_s": 3.533,
+      "mean_rula": 4.494,
+      "mean_hae": 0.3373
+    },
+    "2c": {
+      "count": 1,
+      "durations_s": [
+        3.3
+      ],
+      "rula_scores": [
+        4.92
+      ],
+      "hae_fractions": [
+        0.4773
+      ],
+      "mean_duration_s": 3.3,
+      "mean_rula": 4.92,
+      "mean_hae": 0.4773
+    },
+    "3a": {
+      "count": 1,
+      "durations_s": [
+        3.2
+      ],
+      "rula_scores": [
+        3.708
+      ],
+      "hae_fractions": [
+        0.1944
+      ],
+      "mean_duration_s": 3.2,
+      "mean_rula": 3.708,
+      "mean_hae": 0.1944
+    },
+    "3b": {
+      "count": 1,
+      "durations_s": [
+        3.333
+      ],
+      "rula_scores": [
+        4.691
+      ],
+      "hae_fractions": [
+        0.605
+      ],
+      "mean_duration_s": 3.333,
+      "mean_rula": 4.691,
+      "mean_hae": 0.605
+    },
+    "3c": {
+      "count": 1,
+      "durations_s": [
+        4.667
+      ],
+      "rula_scores": [
+        3.848
+      ],
+      "hae_fractions": [
+        0.2589
+      ],
+      "mean_duration_s": 4.667,
+      "mean_rula": 3.848,
+      "mean_hae": 0.2589
+    },
+    "4": {
+      "count": 1,
+      "durations_s": [
+        7.3
+      ],
+      "rula_scores": [
+        4.521
+      ],
+      "hae_fractions": [
+        0.3014
+      ],
+      "mean_duration_s": 7.3,
+      "mean_rula": 4.521,
+      "mean_hae": 0.3014
+    },
+    "5": {
+      "count": 1,
+      "durations_s": [
+        8.8
+      ],
+      "rula_scores": [
+        3.682
+      ],
+      "hae_fractions": [
+        0.1629
+      ],
+      "mean_duration_s": 8.8,
+      "mean_rula": 3.682,
+      "mean_hae": 0.1629
+    },
+    "6": {
+      "count": 1,
+      "durations_s": [
+        4.833
+      ],
+      "rula_scores": [
+        3.931
+      ],
+      "hae_fractions": [
+        0.2896
+      ],
+      "mean_duration_s": 4.833,
+      "mean_rula": 3.931,
+      "mean_hae": 0.2896
+    },
+    "7": {
+      "count": 1,
+      "durations_s": [
+        5.033
+      ],
+      "rula_scores": [
+        5.232
+      ],
+      "hae_fractions": [
+        0.8013
+      ],
+      "mean_duration_s": 5.033,
+      "mean_rula": 5.232,
+      "mean_hae": 0.8013
+    },
+    "8": {
+      "count": 1,
+      "durations_s": [
+        9.733
+      ],
+      "rula_scores": [
+        4.329
+      ],
+      "hae_fractions": [
+        0.5445
+      ],
+      "mean_duration_s": 9.733,
+      "mean_rula": 4.329,
+      "mean_hae": 0.5445
+    },
+    "9": {
+      "count": 1,
+      "durations_s": [
+        18.467
+      ],
+      "rula_scores": [
+        3.955
+      ],
+      "hae_fractions": [
+        0.2726
+      ],
+      "mean_duration_s": 18.467,
+      "mean_rula": 3.955,
+      "mean_hae": 0.2726
+    },
+    "10": {
+      "count": 1,
+      "durations_s": [
+        10.4
+      ],
+      "rula_scores": [
+        3.724
+      ],
+      "hae_fractions": [
+        0.2596
+      ],
+      "mean_duration_s": 10.4,
+      "mean_rula": 3.724,
+      "mean_hae": 0.2596
+    },
+    "11a": {
+      "count": 1,
+      "durations_s": [
+        16.233
+      ],
+      "rula_scores": [
+        3.471
+      ],
+      "hae_fractions": [
+        0.0619
+      ],
+      "mean_duration_s": 16.233,
+      "mean_rula": 3.471,
+      "mean_hae": 0.0619
+    },
+    "11b": {
+      "count": 1,
+      "durations_s": [
+        9.167
+      ],
+      "rula_scores": [
+        3.716
+      ],
+      "hae_fractions": [
+        0.0634
+      ],
+      "mean_duration_s": 9.167,
+      "mean_rula": 3.716,
+      "mean_hae": 0.0634
+    },
+    "12": {
+      "count": 1,
+      "durations_s": [
+        31.733
+      ],
+      "rula_scores": [
+        3.378
+      ],
+      "hae_fractions": [
+        0.0578
+      ],
+      "mean_duration_s": 31.733,
+      "mean_rula": 3.378,
+      "mean_hae": 0.0578
+    }
+  },
+  "12": {
+    "1": {
+      "count": 2,
+      "durations_s": [
+        3.833,
+        3.6
+      ],
+      "rula_scores": [
+        5.539,
+        6.278
+      ],
+      "hae_fractions": [
+        0.9565,
+        0.9352
+      ],
+      "mean_duration_s": 3.716,
+      "mean_rula": 5.909,
+      "mean_hae": 0.9459
+    },
+    "2a": {
+      "count": 2,
+      "durations_s": [
+        3.8,
+        2.5
+      ],
+      "rula_scores": [
+        5.535,
+        6.093
+      ],
+      "hae_fractions": [
+        1.0,
+        1.0
+      ],
+      "mean_duration_s": 3.15,
+      "mean_rula": 5.814,
+      "mean_hae": 1.0
+    },
+    "2b": {
+      "count": 2,
+      "durations_s": [
+        4.3,
+        2.367
+      ],
+      "rula_scores": [
+        5.31,
+        5.577
+      ],
+      "hae_fractions": [
+        1.0,
+        0.8169
+      ],
+      "mean_duration_s": 3.333,
+      "mean_rula": 5.444,
+      "mean_hae": 0.9084
+    },
+    "2c": {
+      "count": 2,
+      "durations_s": [
+        3.4,
+        1.767
+      ],
+      "rula_scores": [
+        5.333,
+        5.717
+      ],
+      "hae_fractions": [
+        0.7941,
+        0.9623
+      ],
+      "mean_duration_s": 2.583,
+      "mean_rula": 5.525,
+      "mean_hae": 0.8782
+    },
+    "3a": {
+      "count": 2,
+      "durations_s": [
+        3.0,
+        2.2
+      ],
+      "rula_scores": [
+        5.6,
+        5.833
+      ],
+      "hae_fractions": [
+        0.9445,
+        0.9091
+      ],
+      "mean_duration_s": 2.6,
+      "mean_rula": 5.716,
+      "mean_hae": 0.9268
+    },
+    "3b": {
+      "count": 2,
+      "durations_s": [
+        3.2,
+        2.733
+      ],
+      "rula_scores": [
+        5.427,
+        5.695
+      ],
+      "hae_fractions": [
+        0.9167,
+        0.8537
+      ],
+      "mean_duration_s": 2.966,
+      "mean_rula": 5.561,
+      "mean_hae": 0.8852
+    },
+    "3c": {
+      "count": 2,
+      "durations_s": [
+        2.867,
+        2.167
+      ],
+      "rula_scores": [
+        5.1,
+        5.662
+      ],
+      "hae_fractions": [
+        1.0,
+        0.8923
+      ],
+      "mean_duration_s": 2.517,
+      "mean_rula": 5.381,
+      "mean_hae": 0.9462
+    },
+    "4": {
+      "count": 2,
+      "durations_s": [
+        5.0,
+        6.4
+      ],
+      "rula_scores": [
+        5.709,
+        5.473
+      ],
+      "hae_fractions": [
+        1.0,
+        0.8924
+      ],
+      "mean_duration_s": 5.7,
+      "mean_rula": 5.591,
+      "mean_hae": 0.9462
+    },
+    "5": {
+      "count": 2,
+      "durations_s": [
+        3.467,
+        4.3
+      ],
+      "rula_scores": [
+        5.527,
+        5.077
+      ],
+      "hae_fractions": [
+        0.973,
+        0.6589
+      ],
+      "mean_duration_s": 3.883,
+      "mean_rula": 5.302,
+      "mean_hae": 0.8159
+    },
+    "6": {
+      "count": 2,
+      "durations_s": [
+        4.1,
+        3.833
+      ],
+      "rula_scores": [
+        5.135,
+        5.748
+      ],
+      "hae_fractions": [
+        0.8333,
+        0.8609
+      ],
+      "mean_duration_s": 3.966,
+      "mean_rula": 5.441,
+      "mean_hae": 0.8471
+    },
+    "7": {
+      "count": 2,
+      "durations_s": [
+        5.9,
+        3.4
+      ],
+      "rula_scores": [
+        5.113,
+        5.706
+      ],
+      "hae_fractions": [
+        0.9398,
+        0.8725
+      ],
+      "mean_duration_s": 4.65,
+      "mean_rula": 5.41,
+      "mean_hae": 0.9062
+    },
+    "8": {
+      "count": 2,
+      "durations_s": [
+        4.7,
+        4.3
+      ],
+      "rula_scores": [
+        5.596,
+        5.674
+      ],
+      "hae_fractions": [
+        0.9504,
+        0.9768
+      ],
+      "mean_duration_s": 4.5,
+      "mean_rula": 5.635,
+      "mean_hae": 0.9636
+    },
+    "9": {
+      "count": 2,
+      "durations_s": [
+        24.2,
+        68.7
+      ],
+      "rula_scores": [
+        6.835,
+        6.276
+      ],
+      "hae_fractions": [
+        0.9811,
+        0.9666
+      ],
+      "mean_duration_s": 46.45,
+      "mean_rula": 6.556,
+      "mean_hae": 0.9738
+    },
+    "10": {
+      "count": 2,
+      "durations_s": [
+        8.267,
+        10.667
+      ],
+      "rula_scores": [
+        3.943,
+        4.242
+      ],
+      "hae_fractions": [
+        0.2016,
+        0.3626
+      ],
+      "mean_duration_s": 9.467,
+      "mean_rula": 4.093,
+      "mean_hae": 0.2821
+    },
+    "11a": {
+      "count": 2,
+      "durations_s": [
+        5.067,
+        3.733
+      ],
+      "rula_scores": [
+        4.322,
+        5.625
+      ],
+      "hae_fractions": [
+        0.4276,
+        0.8929
+      ],
+      "mean_duration_s": 4.4,
+      "mean_rula": 4.973,
+      "mean_hae": 0.6603
+    },
+    "11b": {
+      "count": 2,
+      "durations_s": [
+        4.567,
+        3.467
+      ],
+      "rula_scores": [
+        5.569,
+        5.488
+      ],
+      "hae_fractions": [
+        1.0,
+        1.0
+      ],
+      "mean_duration_s": 4.017,
+      "mean_rula": 5.529,
+      "mean_hae": 1.0
+    },
+    "12": {
+      "count": 2,
+      "durations_s": [
+        11.167,
+        10.333
+      ],
+      "rula_scores": [
+        4.278,
+        5.536
+      ],
+      "hae_fractions": [
+        0.3373,
+        0.7217
+      ],
+      "mean_duration_s": 10.75,
+      "mean_rula": 4.907,
+      "mean_hae": 0.5295
+    }
+  },
+  "14": {
+    "1": {
+      "count": 1,
+      "durations_s": [
+        3.233
+      ],
+      "rula_scores": [
+        5.051
+      ],
+      "hae_fractions": [
+        0.701
+      ],
+      "mean_duration_s": 3.233,
+      "mean_rula": 5.051,
+      "mean_hae": 0.701
+    },
+    "2a": {
+      "count": 1,
+      "durations_s": [
+        2.133
+      ],
+      "rula_scores": [
+        5.344
+      ],
+      "hae_fractions": [
+        0.9531
+      ],
+      "mean_duration_s": 2.133,
+      "mean_rula": 5.344,
+      "mean_hae": 0.9531
+    },
+    "2b": {
+      "count": 1,
+      "durations_s": [
+        2.667
+      ],
+      "rula_scores": [
+        5.275
+      ],
+      "hae_fractions": [
+        1.0
+      ],
+      "mean_duration_s": 2.667,
+      "mean_rula": 5.275,
+      "mean_hae": 1.0
+    },
+    "2c": {
+      "count": 1,
+      "durations_s": [
+        3.833
+      ],
+      "rula_scores": [
+        5.149
+      ],
+      "hae_fractions": [
+        0.9307
+      ],
+      "mean_duration_s": 3.833,
+      "mean_rula": 5.149,
+      "mean_hae": 0.9307
+    },
+    "3a": {
+      "count": 1,
+      "durations_s": [
+        2.0
+      ],
+      "rula_scores": [
+        5.5
+      ],
+      "hae_fractions": [
+        0.9833
+      ],
+      "mean_duration_s": 2.0,
+      "mean_rula": 5.5,
+      "mean_hae": 0.9833
+    },
+    "3b": {
+      "count": 1,
+      "durations_s": [
+        2.033
+      ],
+      "rula_scores": [
+        5.917
+      ],
+      "hae_fractions": [
+        1.0
+      ],
+      "mean_duration_s": 2.033,
+      "mean_rula": 5.917,
+      "mean_hae": 1.0
+    },
+    "3c": {
+      "count": 1,
+      "durations_s": [
+        2.333
+      ],
+      "rula_scores": [
+        5.837
+      ],
+      "hae_fractions": [
+        1.0
+      ],
+      "mean_duration_s": 2.333,
+      "mean_rula": 5.837,
+      "mean_hae": 1.0
+    },
+    "4": {
+      "count": 1,
+      "durations_s": [
+        7.367
+      ],
+      "rula_scores": [
+        5.233
+      ],
+      "hae_fractions": [
+        0.8705
+      ],
+      "mean_duration_s": 7.367,
+      "mean_rula": 5.233,
+      "mean_hae": 0.8705
+    },
+    "5": {
+      "count": 1,
+      "durations_s": [
+        4.533
+      ],
+      "rula_scores": [
+        5.133
+      ],
+      "hae_fractions": [
+        0.625
+      ],
+      "mean_duration_s": 4.533,
+      "mean_rula": 5.133,
+      "mean_hae": 0.625
+    },
+    "6": {
+      "count": 1,
+      "durations_s": [
+        4.5
+      ],
+      "rula_scores": [
+        5.053
+      ],
+      "hae_fractions": [
+        0.7965
+      ],
+      "mean_duration_s": 4.5,
+      "mean_rula": 5.053,
+      "mean_hae": 0.7965
+    },
+    "7": {
+      "count": 1,
+      "durations_s": [
+        4.033
+      ],
+      "rula_scores": [
+        5.281
+      ],
+      "hae_fractions": [
+        0.9504
+      ],
+      "mean_duration_s": 4.033,
+      "mean_rula": 5.281,
+      "mean_hae": 0.9504
+    },
+    "8": {
+      "count": 1,
+      "durations_s": [
+        4.833
+      ],
+      "rula_scores": [
+        4.807
+      ],
+      "hae_fractions": [
+        0.7448
+      ],
+      "mean_duration_s": 4.833,
+      "mean_rula": 4.807,
+      "mean_hae": 0.7448
+    },
+    "9": {
+      "count": 1,
+      "durations_s": [
+        15.033
+      ],
+      "rula_scores": [
+        5.659
+      ],
+      "hae_fractions": [
+        0.9345
+      ],
+      "mean_duration_s": 15.033,
+      "mean_rula": 5.659,
+      "mean_hae": 0.9345
+    },
+    "10": {
+      "count": 1,
+      "durations_s": [
+        5.967
+      ],
+      "rula_scores": [
+        4.302
+      ],
+      "hae_fractions": [
+        0.3798
+      ],
+      "mean_duration_s": 5.967,
+      "mean_rula": 4.302,
+      "mean_hae": 0.3798
+    },
+    "11a": {
+      "count": 1,
+      "durations_s": [
+        10.667
+      ],
+      "rula_scores": [
+        4.041
+      ],
+      "hae_fractions": [
+        0.1125
+      ],
+      "mean_duration_s": 10.667,
+      "mean_rula": 4.041,
+      "mean_hae": 0.1125
+    },
+    "11b": {
+      "count": 1,
+      "durations_s": [
+        9.2
+      ],
+      "rula_scores": [
+        3.744
+      ],
+      "hae_fractions": [
+        0.2305
+      ],
+      "mean_duration_s": 9.2,
+      "mean_rula": 3.744,
+      "mean_hae": 0.2305
+    },
+    "12": {
+      "count": 1,
+      "durations_s": [
+        9.567
+      ],
+      "rula_scores": [
+        4.247
+      ],
+      "hae_fractions": [
+        0.4843
+      ],
+      "mean_duration_s": 9.567,
+      "mean_rula": 4.247,
+      "mean_hae": 0.4843
+    }
+  },
+  "15": {
+    "1": {
+      "count": 1,
+      "durations_s": [
+        3.667
+      ],
+      "rula_scores": [
+        3.109
+      ],
+      "hae_fractions": [
+        0.0435
+      ],
+      "mean_duration_s": 3.667,
+      "mean_rula": 3.109,
+      "mean_hae": 0.0435
+    },
+    "2a": {
+      "count": 1,
+      "durations_s": [
+        1.9
+      ],
+      "rula_scores": [
+        3.872
+      ],
+      "hae_fractions": [
+        0.4103
+      ],
+      "mean_duration_s": 1.9,
+      "mean_rula": 3.872,
+      "mean_hae": 0.4103
+    },
+    "2b": {
+      "count": 1,
+      "durations_s": [
+        2.1
+      ],
+      "rula_scores": [
+        3.796
+      ],
+      "hae_fractions": [
+        0.2955
+      ],
+      "mean_duration_s": 2.1,
+      "mean_rula": 3.796,
+      "mean_hae": 0.2955
+    },
+    "2c": {
+      "count": 1,
+      "durations_s": [
+        2.233
+      ],
+      "rula_scores": [
+        4.051
+      ],
+      "hae_fractions": [
+        0.4872
+      ],
+      "mean_duration_s": 2.233,
+      "mean_rula": 4.051,
+      "mean_hae": 0.4872
+    },
+    "3a": {
+      "count": 1,
+      "durations_s": [
+        1.6
+      ],
+      "rula_scores": [
+        4.028
+      ],
+      "hae_fractions": [
+        0.4445
+      ],
+      "mean_duration_s": 1.6,
+      "mean_rula": 4.028,
+      "mean_hae": 0.4445
+    },
+    "3b": {
+      "count": 1,
+      "durations_s": [
+        1.9
+      ],
+      "rula_scores": [
+        4.717
+      ],
+      "hae_fractions": [
+        0.5652
+      ],
+      "mean_duration_s": 1.9,
+      "mean_rula": 4.717,
+      "mean_hae": 0.5652
+    },
+    "3c": {
+      "count": 1,
+      "durations_s": [
+        1.767
+      ],
+      "rula_scores": [
+        4.275
+      ],
+      "hae_fractions": [
+        0.5
+      ],
+      "mean_duration_s": 1.767,
+      "mean_rula": 4.275,
+      "mean_hae": 0.5
+    },
+    "4": {
+      "count": 1,
+      "durations_s": [
+        3.833
+      ],
+      "rula_scores": [
+        5.026
+      ],
+      "hae_fractions": [
+        0.8087
+      ],
+      "mean_duration_s": 3.833,
+      "mean_rula": 5.026,
+      "mean_hae": 0.8087
+    },
+    "5": {
+      "count": 1,
+      "durations_s": [
+        4.333
+      ],
+      "rula_scores": [
+        4.223
+      ],
+      "hae_fractions": [
+        0.3923
+      ],
+      "mean_duration_s": 4.333,
+      "mean_rula": 4.223,
+      "mean_hae": 0.3923
+    },
+    "6": {
+      "count": 1,
+      "durations_s": [
+        3.267
+      ],
+      "rula_scores": [
+        4.694
+      ],
+      "hae_fractions": [
+        0.6326
+      ],
+      "mean_duration_s": 3.267,
+      "mean_rula": 4.694,
+      "mean_hae": 0.6326
+    },
+    "7": {
+      "count": 1,
+      "durations_s": [
+        3.833
+      ],
+      "rula_scores": [
+        3.913
+      ],
+      "hae_fractions": [
+        0.3478
+      ],
+      "mean_duration_s": 3.833,
+      "mean_rula": 3.913,
+      "mean_hae": 0.3478
+    },
+    "8": {
+      "count": 1,
+      "durations_s": [
+        9.867
+      ],
+      "rula_scores": [
+        3.561
+      ],
+      "hae_fractions": [
+        0.1385
+      ],
+      "mean_duration_s": 9.867,
+      "mean_rula": 3.561,
+      "mean_hae": 0.1385
+    },
+    "9": {
+      "count": 1,
+      "durations_s": [
+        38.633
+      ],
+      "rula_scores": [
+        4.412
+      ],
+      "hae_fractions": [
+        0.4504
+      ],
+      "mean_duration_s": 38.633,
+      "mean_rula": 4.412,
+      "mean_hae": 0.4504
+    },
+    "10": {
+      "count": 1,
+      "durations_s": [
+        19.133
+      ],
+      "rula_scores": [
+        3.404
+      ],
+      "hae_fractions": [
+        0.1254
+      ],
+      "mean_duration_s": 19.133,
+      "mean_rula": 3.404,
+      "mean_hae": 0.1254
+    },
+    "11a": {
+      "count": 1,
+      "durations_s": [
+        3.767
+      ],
+      "rula_scores": [
+        3.637
+      ],
+      "hae_fractions": [
+        0.0619
+      ],
+      "mean_duration_s": 3.767,
+      "mean_rula": 3.637,
+      "mean_hae": 0.0619
+    },
+    "11b": {
+      "count": 1,
+      "durations_s": [
+        4.4
+      ],
+      "rula_scores": [
+        3.167
+      ],
+      "hae_fractions": [
+        0.0
+      ],
+      "mean_duration_s": 4.4,
+      "mean_rula": 3.167,
+      "mean_hae": 0.0
+    },
+    "12": {
+      "count": 1,
+      "durations_s": [
+        23.967
+      ],
+      "rula_scores": [
+        3.101
+      ],
+      "hae_fractions": [
+        0.0
+      ],
+      "mean_duration_s": 23.967,
+      "mean_rula": 3.101,
+      "mean_hae": 0.0
+    }
+  },
+  "17": {
+    "1": {
+      "count": 1,
+      "durations_s": [
+        3.9
+      ],
+      "rula_scores": [
+        4.846
+      ],
+      "hae_fractions": [
+        0.6752
+      ],
+      "mean_duration_s": 3.9,
+      "mean_rula": 4.846,
+      "mean_hae": 0.6752
+    },
+    "2a": {
+      "count": 1,
+      "durations_s": [
+        2.233
+      ],
+      "rula_scores": [
+        6.06
+      ],
+      "hae_fractions": [
+        0.9254
+      ],
+      "mean_duration_s": 2.233,
+      "mean_rula": 6.06,
+      "mean_hae": 0.9254
+    },
+    "2b": {
+      "count": 1,
+      "durations_s": [
+        2.333
+      ],
+      "rula_scores": [
+        5.586
+      ],
+      "hae_fractions": [
+        0.8
+      ],
+      "mean_duration_s": 2.333,
+      "mean_rula": 5.586,
+      "mean_hae": 0.8
+    },
+    "2c": {
+      "count": 1,
+      "durations_s": [
+        2.067
+      ],
+      "rula_scores": [
+        5.903
+      ],
+      "hae_fractions": [
+        0.9193
+      ],
+      "mean_duration_s": 2.067,
+      "mean_rula": 5.903,
+      "mean_hae": 0.9193
+    },
+    "3a": {
+      "count": 1,
+      "durations_s": [
+        3.167
+      ],
+      "rula_scores": [
+        5.174
+      ],
+      "hae_fractions": [
+        0.8372
+      ],
+      "mean_duration_s": 3.167,
+      "mean_rula": 5.174,
+      "mean_hae": 0.8372
+    },
+    "3b": {
+      "count": 1,
+      "durations_s": [
+        2.267
+      ],
+      "rula_scores": [
+        6.152
+      ],
+      "hae_fractions": [
+        1.0
+      ],
+      "mean_duration_s": 2.267,
+      "mean_rula": 6.152,
+      "mean_hae": 1.0
+    },
+    "3c": {
+      "count": 1,
+      "durations_s": [
+        2.567
+      ],
+      "rula_scores": [
+        5.39
+      ],
+      "hae_fractions": [
+        0.8813
+      ],
+      "mean_duration_s": 2.567,
+      "mean_rula": 5.39,
+      "mean_hae": 0.8813
+    },
+    "4": {
+      "count": 1,
+      "durations_s": [
+        4.8
+      ],
+      "rula_scores": [
+        5.111
+      ],
+      "hae_fractions": [
+        0.6805
+      ],
+      "mean_duration_s": 4.8,
+      "mean_rula": 5.111,
+      "mean_hae": 0.6805
+    },
+    "5": {
+      "count": 1,
+      "durations_s": [
+        3.7
+      ],
+      "rula_scores": [
+        4.721
+      ],
+      "hae_fractions": [
+        0.4415
+      ],
+      "mean_duration_s": 3.7,
+      "mean_rula": 4.721,
+      "mean_hae": 0.4415
+    },
+    "6": {
+      "count": 1,
+      "durations_s": [
+        3.2
+      ],
+      "rula_scores": [
+        5.104
+      ],
+      "hae_fractions": [
+        0.5625
+      ],
+      "mean_duration_s": 3.2,
+      "mean_rula": 5.104,
+      "mean_hae": 0.5625
+    },
+    "7": {
+      "count": 1,
+      "durations_s": [
+        3.9
+      ],
+      "rula_scores": [
+        4.869
+      ],
+      "hae_fractions": [
+        0.4205
+      ],
+      "mean_duration_s": 3.9,
+      "mean_rula": 4.869,
+      "mean_hae": 0.4205
+    },
+    "8": {
+      "count": 1,
+      "durations_s": [
+        5.833
+      ],
+      "rula_scores": [
+        3.874
+      ],
+      "hae_fractions": [
+        0.1371
+      ],
+      "mean_duration_s": 5.833,
+      "mean_rula": 3.874,
+      "mean_hae": 0.1371
+    },
+    "9": {
+      "count": 1,
+      "durations_s": [
+        39.067
+      ],
+      "rula_scores": [
+        4.577
+      ],
+      "hae_fractions": [
+        0.5232
+      ],
+      "mean_duration_s": 39.067,
+      "mean_rula": 4.577,
+      "mean_hae": 0.5232
+    },
+    "10": {
+      "count": 1,
+      "durations_s": [
+        9.467
+      ],
+      "rula_scores": [
+        4.234
+      ],
+      "hae_fractions": [
+        0.2226
+      ],
+      "mean_duration_s": 9.467,
+      "mean_rula": 4.234,
+      "mean_hae": 0.2226
+    },
+    "11a": {
+      "count": 1,
+      "durations_s": [
+        6.267
+      ],
+      "rula_scores": [
+        4.539
+      ],
+      "hae_fractions": [
+        0.2276
+      ],
+      "mean_duration_s": 6.267,
+      "mean_rula": 4.539,
+      "mean_hae": 0.2276
+    },
+    "11b": {
+      "count": 1,
+      "durations_s": [
+        5.633
+      ],
+      "rula_scores": [
+        4.569
+      ],
+      "hae_fractions": [
+        0.2385
+      ],
+      "mean_duration_s": 5.633,
+      "mean_rula": 4.569,
+      "mean_hae": 0.2385
+    },
+    "12": {
+      "count": 1,
+      "durations_s": [
+        16.233
+      ],
+      "rula_scores": [
+        4.219
+      ],
+      "hae_fractions": [
+        0.1263
+      ],
+      "mean_duration_s": 16.233,
+      "mean_rula": 4.219,
+      "mean_hae": 0.1263
+    }
+  },
+  "18": {
+    "1": {
+      "count": 1,
+      "durations_s": [
+        3.1
+      ],
+      "rula_scores": [
+        3.72
+      ],
+      "hae_fractions": [
+        0.1935
+      ],
+      "mean_duration_s": 3.1,
+      "mean_rula": 3.72,
+      "mean_hae": 0.1935
+    },
+    "2a": {
+      "count": 1,
+      "durations_s": [
+        2.167
+      ],
+      "rula_scores": [
+        4.061
+      ],
+      "hae_fractions": [
+        0.3231
+      ],
+      "mean_duration_s": 2.167,
+      "mean_rula": 4.061,
+      "mean_hae": 0.3231
+    },
+    "2b": {
+      "count": 1,
+      "durations_s": [
+        2.133
+      ],
+      "rula_scores": [
+        3.859
+      ],
+      "hae_fractions": [
+        0.3125
+      ],
+      "mean_duration_s": 2.133,
+      "mean_rula": 3.859,
+      "mean_hae": 0.3125
+    },
+    "2c": {
+      "count": 1,
+      "durations_s": [
+        3.4
+      ],
+      "rula_scores": [
+        4.284
+      ],
+      "hae_fractions": [
+        0.451
+      ],
+      "mean_duration_s": 3.4,
+      "mean_rula": 4.284,
+      "mean_hae": 0.451
+    },
+    "3a": {
+      "count": 1,
+      "durations_s": [
+        2.8
+      ],
+      "rula_scores": [
+        4.571
+      ],
+      "hae_fractions": [
+        0.4524
+      ],
+      "mean_duration_s": 2.8,
+      "mean_rula": 4.571,
+      "mean_hae": 0.4524
+    },
+    "3b": {
+      "count": 1,
+      "durations_s": [
+        2.467
+      ],
+      "rula_scores": [
+        4.473
+      ],
+      "hae_fractions": [
+        0.2567
+      ],
+      "mean_duration_s": 2.467,
+      "mean_rula": 4.473,
+      "mean_hae": 0.2567
+    },
+    "3c": {
+      "count": 1,
+      "durations_s": [
+        2.733
+      ],
+      "rula_scores": [
+        4.634
+      ],
+      "hae_fractions": [
+        0.5732
+      ],
+      "mean_duration_s": 2.733,
+      "mean_rula": 4.634,
+      "mean_hae": 0.5732
+    },
+    "4": {
+      "count": 1,
+      "durations_s": [
+        4.967
+      ],
+      "rula_scores": [
+        4.705
+      ],
+      "hae_fractions": [
+        0.651
+      ],
+      "mean_duration_s": 4.967,
+      "mean_rula": 4.705,
+      "mean_hae": 0.651
+    },
+    "5": {
+      "count": 1,
+      "durations_s": [
+        4.033
+      ],
+      "rula_scores": [
+        4.687
+      ],
+      "hae_fractions": [
+        0.2956
+      ],
+      "mean_duration_s": 4.033,
+      "mean_rula": 4.687,
+      "mean_hae": 0.2956
+    },
+    "6": {
+      "count": 1,
+      "durations_s": [
+        2.8
+      ],
+      "rula_scores": [
+        4.0
+      ],
+      "hae_fractions": [
+        0.0
+      ],
+      "mean_duration_s": 2.8,
+      "mean_rula": 4.0,
+      "mean_hae": 0.0
+    },
+    "7": {
+      "count": 1,
+      "durations_s": [
+        3.033
+      ],
+      "rula_scores": [
+        4.308
+      ],
+      "hae_fractions": [
+        0.2308
+      ],
+      "mean_duration_s": 3.033,
+      "mean_rula": 4.308,
+      "mean_hae": 0.2308
+    },
+    "8": {
+      "count": 1,
+      "durations_s": [
+        3.4
+      ],
+      "rula_scores": [
+        4.137
+      ],
+      "hae_fractions": [
+        0.2157
+      ],
+      "mean_duration_s": 3.4,
+      "mean_rula": 4.137,
+      "mean_hae": 0.2157
+    },
+    "9": {
+      "count": 1,
+      "durations_s": [
+        95.9
+      ],
+      "rula_scores": [
+        4.147
+      ],
+      "hae_fractions": [
+        0.3371
+      ],
+      "mean_duration_s": 95.9,
+      "mean_rula": 4.147,
+      "mean_hae": 0.3371
+    },
+    "10": {
+      "count": 1,
+      "durations_s": [
+        5.467
+      ],
+      "rula_scores": [
+        3.549
+      ],
+      "hae_fractions": [
+        0.0
+      ],
+      "mean_duration_s": 5.467,
+      "mean_rula": 3.549,
+      "mean_hae": 0.0
+    },
+    "11a": {
+      "count": 1,
+      "durations_s": [
+        4.733
+      ],
+      "rula_scores": [
+        3.162
+      ],
+      "hae_fractions": [
+        0.0141
+      ],
+      "mean_duration_s": 4.733,
+      "mean_rula": 3.162,
+      "mean_hae": 0.0141
+    },
+    "11b": {
+      "count": 1,
+      "durations_s": [
+        3.733
+      ],
+      "rula_scores": [
+        3.951
+      ],
+      "hae_fractions": [
+        0.0583
+      ],
+      "mean_duration_s": 3.733,
+      "mean_rula": 3.951,
+      "mean_hae": 0.0583
+    },
+    "12": {
+      "count": 1,
+      "durations_s": [
+        19.267
+      ],
+      "rula_scores": [
+        3.182
+      ],
+      "hae_fractions": [
+        0.0017
+      ],
+      "mean_duration_s": 19.267,
+      "mean_rula": 3.182,
+      "mean_hae": 0.0017
+    }
+  },
+  "21": {
+    "1": {
+      "count": 1,
+      "durations_s": [
+        8.233
+      ],
+      "rula_scores": [
+        4.332
+      ],
+      "hae_fractions": [
+        0.4085
+      ],
+      "mean_duration_s": 8.233,
+      "mean_rula": 4.332,
+      "mean_hae": 0.4085
+    },
+    "2a": {
+      "count": 1,
+      "durations_s": [
+        5.6
+      ],
+      "rula_scores": [
+        5.429
+      ],
+      "hae_fractions": [
+        0.7917
+      ],
+      "mean_duration_s": 5.6,
+      "mean_rula": 5.429,
+      "mean_hae": 0.7917
+    },
+    "2b": {
+      "count": 1,
+      "durations_s": [
+        1.9
+      ],
+      "rula_scores": [
+        5.368
+      ],
+      "hae_fractions": [
+        0.9474
+      ],
+      "mean_duration_s": 1.9,
+      "mean_rula": 5.368,
+      "mean_hae": 0.9474
+    },
+    "2c": {
+      "count": 1,
+      "durations_s": [
+        5.8
+      ],
+      "rula_scores": [
+        5.095
+      ],
+      "hae_fractions": [
+        0.9206
+      ],
+      "mean_duration_s": 5.8,
+      "mean_rula": 5.095,
+      "mean_hae": 0.9206
+    },
+    "3a": {
+      "count": 1,
+      "durations_s": [
+        2.867
+      ],
+      "rula_scores": [
+        5.419
+      ],
+      "hae_fractions": [
+        0.9302
+      ],
+      "mean_duration_s": 2.867,
+      "mean_rula": 5.419,
+      "mean_hae": 0.9302
+    },
+    "3b": {
+      "count": 1,
+      "durations_s": [
+        1.833
+      ],
+      "rula_scores": [
+        5.545
+      ],
+      "hae_fractions": [
+        1.0
+      ],
+      "mean_duration_s": 1.833,
+      "mean_rula": 5.545,
+      "mean_hae": 1.0
+    },
+    "3c": {
+      "count": 1,
+      "durations_s": [
+        2.4
+      ],
+      "rula_scores": [
+        5.0
+      ],
+      "hae_fractions": [
+        0.6528
+      ],
+      "mean_duration_s": 2.4,
+      "mean_rula": 5.0,
+      "mean_hae": 0.6528
+    },
+    "4": {
+      "count": 1,
+      "durations_s": [
+        5.633
+      ],
+      "rula_scores": [
+        4.532
+      ],
+      "hae_fractions": [
+        0.2722
+      ],
+      "mean_duration_s": 5.633,
+      "mean_rula": 4.532,
+      "mean_hae": 0.2722
+    },
+    "5": {
+      "count": 1,
+      "durations_s": [
+        4.5
+      ],
+      "rula_scores": [
+        4.95
+      ],
+      "hae_fractions": [
+        0.647
+      ],
+      "mean_duration_s": 4.5,
+      "mean_rula": 4.95,
+      "mean_hae": 0.647
+    },
+    "6": {
+      "count": 1,
+      "durations_s": [
+        4.033
+      ],
+      "rula_scores": [
+        4.901
+      ],
+      "hae_fractions": [
+        0.4794
+      ],
+      "mean_duration_s": 4.033,
+      "mean_rula": 4.901,
+      "mean_hae": 0.4794
+    },
+    "7": {
+      "count": 1,
+      "durations_s": [
+        3.633
+      ],
+      "rula_scores": [
+        5.248
+      ],
+      "hae_fractions": [
+        0.8807
+      ],
+      "mean_duration_s": 3.633,
+      "mean_rula": 5.248,
+      "mean_hae": 0.8807
+    },
+    "8": {
+      "count": 1,
+      "durations_s": [
+        7.6
+      ],
+      "rula_scores": [
+        4.987
+      ],
+      "hae_fractions": [
+        0.8026
+      ],
+      "mean_duration_s": 7.6,
+      "mean_rula": 4.987,
+      "mean_hae": 0.8026
+    },
+    "9": {
+      "count": 1,
+      "durations_s": [
+        10.067
+      ],
+      "rula_scores": [
+        5.03
+      ],
+      "hae_fractions": [
+        0.8179
+      ],
+      "mean_duration_s": 10.067,
+      "mean_rula": 5.03,
+      "mean_hae": 0.8179
+    },
+    "10": {
+      "count": 1,
+      "durations_s": [
+        10.167
+      ],
+      "rula_scores": [
+        3.37
+      ],
+      "hae_fractions": [
+        0.0754
+      ],
+      "mean_duration_s": 10.167,
+      "mean_rula": 3.37,
+      "mean_hae": 0.0754
+    },
+    "11a": {
+      "count": 1,
+      "durations_s": [
+        6.267
+      ],
+      "rula_scores": [
+        6.293
+      ],
+      "hae_fractions": [
+        0.9787
+      ],
+      "mean_duration_s": 6.267,
+      "mean_rula": 6.293,
+      "mean_hae": 0.9787
+    },
+    "11b": {
+      "count": 1,
+      "durations_s": [
+        4.867
+      ],
+      "rula_scores": [
+        4.123
+      ],
+      "hae_fractions": [
+        0.4178
+      ],
+      "mean_duration_s": 4.867,
+      "mean_rula": 4.123,
+      "mean_hae": 0.4178
+    },
+    "12": {
+      "count": 1,
+      "durations_s": [
+        22.6
+      ],
+      "rula_scores": [
+        4.263
+      ],
+      "hae_fractions": [
+        0.177
+      ],
+      "mean_duration_s": 22.6,
+      "mean_rula": 4.263,
+      "mean_hae": 0.177
+    }
+  },
+  "22": {
+    "1": {
+      "count": 2,
+      "durations_s": [
+        5.067,
+        3.267
+      ],
+      "rula_scores": [
+        4.007,
+        4.704
+      ],
+      "hae_fractions": [
+        0.4737,
+        0.7551
+      ],
+      "mean_duration_s": 4.167,
+      "mean_rula": 4.355,
+      "mean_hae": 0.6144
+    },
+    "2a": {
+      "count": 2,
+      "durations_s": [
+        3.033,
+        2.733
+      ],
+      "rula_scores": [
+        3.736,
+        3.72
+      ],
+      "hae_fractions": [
+        0.1758,
+        0.122
+      ],
+      "mean_duration_s": 2.883,
+      "mean_rula": 3.728,
+      "mean_hae": 0.1489
+    },
+    "2b": {
+      "count": 2,
+      "durations_s": [
+        2.333,
+        2.367
+      ],
+      "rula_scores": [
+        4.1,
+        3.535
+      ],
+      "hae_fractions": [
+        0.3143,
+        0.1549
+      ],
+      "mean_duration_s": 2.35,
+      "mean_rula": 3.817,
+      "mean_hae": 0.2346
+    },
+    "2c": {
+      "count": 2,
+      "durations_s": [
+        2.367,
+        2.5
+      ],
+      "rula_scores": [
+        4.07,
+        3.773
+      ],
+      "hae_fractions": [
+        0.3803,
+        0.2667
+      ],
+      "mean_duration_s": 2.433,
+      "mean_rula": 3.921,
+      "mean_hae": 0.3235
+    },
+    "3a": {
+      "count": 2,
+      "durations_s": [
+        2.133,
+        2.8
+      ],
+      "rula_scores": [
+        5.328,
+        5.039
+      ],
+      "hae_fractions": [
+        0.9219,
+        0.6493
+      ],
+      "mean_duration_s": 2.466,
+      "mean_rula": 5.184,
+      "mean_hae": 0.7856
+    },
+    "3b": {
+      "count": 2,
+      "durations_s": [
+        2.2,
+        2.0
+      ],
+      "rula_scores": [
+        4.818,
+        5.167
+      ],
+      "hae_fractions": [
+        0.7121,
+        0.7333
+      ],
+      "mean_duration_s": 2.1,
+      "mean_rula": 4.992,
+      "mean_hae": 0.7227
+    },
+    "3c": {
+      "count": 2,
+      "durations_s": [
+        2.533,
+        2.167
+      ],
+      "rula_scores": [
+        4.513,
+        4.719
+      ],
+      "hae_fractions": [
+        0.5132,
+        0.579
+      ],
+      "mean_duration_s": 2.35,
+      "mean_rula": 4.616,
+      "mean_hae": 0.5461
+    },
+    "4": {
+      "count": 2,
+      "durations_s": [
+        5.133,
+        5.333
+      ],
+      "rula_scores": [
+        4.617,
+        3.856
+      ],
+      "hae_fractions": [
+        0.2922,
+        0.2875
+      ],
+      "mean_duration_s": 5.233,
+      "mean_rula": 4.236,
+      "mean_hae": 0.2898
+    },
+    "5": {
+      "count": 2,
+      "durations_s": [
+        4.233,
+        3.167
+      ],
+      "rula_scores": [
+        3.793,
+        5.358
+      ],
+      "hae_fractions": [
+        0.2523,
+        0.779
+      ],
+      "mean_duration_s": 3.7,
+      "mean_rula": 4.575,
+      "mean_hae": 0.5157
+    },
+    "6": {
+      "count": 2,
+      "durations_s": [
+        6.6,
+        3.7
+      ],
+      "rula_scores": [
+        4.271,
+        5.095
+      ],
+      "hae_fractions": [
+        0.2881,
+        0.6571
+      ],
+      "mean_duration_s": 5.15,
+      "mean_rula": 4.683,
+      "mean_hae": 0.4726
+    },
+    "7": {
+      "count": 2,
+      "durations_s": [
+        4.9,
+        4.033
+      ],
+      "rula_scores": [
+        4.748,
+        4.156
+      ],
+      "hae_fractions": [
+        0.3401,
+        0.5333
+      ],
+      "mean_duration_s": 4.466,
+      "mean_rula": 4.452,
+      "mean_hae": 0.4367
+    },
+    "8": {
+      "count": 2,
+      "durations_s": [
+        6.633,
+        7.933
+      ],
+      "rula_scores": [
+        3.472,
+        3.579
+      ],
+      "hae_fractions": [
+        0.1461,
+        0.1623
+      ],
+      "mean_duration_s": 7.283,
+      "mean_rula": 3.526,
+      "mean_hae": 0.1542
+    },
+    "9": {
+      "count": 2,
+      "durations_s": [
+        19.067,
+        24.9
+      ],
+      "rula_scores": [
+        5.23,
+        4.754
+      ],
+      "hae_fractions": [
+        0.7631,
+        0.6103
+      ],
+      "mean_duration_s": 21.983,
+      "mean_rula": 4.992,
+      "mean_hae": 0.6867
+    },
+    "10": {
+      "count": 2,
+      "durations_s": [
+        9.633,
+        9.867
+      ],
+      "rula_scores": [
+        3.408,
+        3.632
+      ],
+      "hae_fractions": [
+        0.09,
+        0.1385
+      ],
+      "mean_duration_s": 9.75,
+      "mean_rula": 3.52,
+      "mean_hae": 0.1143
+    },
+    "11a": {
+      "count": 2,
+      "durations_s": [
+        7.033,
+        4.967
+      ],
+      "rula_scores": [
+        3.488,
+        4.179
+      ],
+      "hae_fractions": [
+        0.1801,
+        0.35
+      ],
+      "mean_duration_s": 6.0,
+      "mean_rula": 3.833,
+      "mean_hae": 0.2651
+    },
+    "11b": {
+      "count": 2,
+      "durations_s": [
+        5.8,
+        6.167
+      ],
+      "rula_scores": [
+        3.747,
+        3.294
+      ],
+      "hae_fractions": [
+        0.1897,
+        0.0809
+      ],
+      "mean_duration_s": 5.983,
+      "mean_rula": 3.521,
+      "mean_hae": 0.1353
+    },
+    "12": {
+      "count": 2,
+      "durations_s": [
+        13.833,
+        17.133
+      ],
+      "rula_scores": [
+        3.755,
+        3.61
+      ],
+      "hae_fractions": [
+        0.1979,
+        0.1069
+      ],
+      "mean_duration_s": 15.483,
+      "mean_rula": 3.683,
+      "mean_hae": 0.1524
+    }
+  },
+  "23": {
+    "1": {
+      "count": 2,
+      "durations_s": [
+        3.033,
+        3.933
+      ],
+      "rula_scores": [
+        3.418,
+        3.299
+      ],
+      "hae_fractions": [
+        0.0,
+        0.026
+      ],
+      "mean_duration_s": 3.483,
+      "mean_rula": 3.359,
+      "mean_hae": 0.013
+    },
+    "2a": {
+      "count": 2,
+      "durations_s": [
+        2.133,
+        1.933
+      ],
+      "rula_scores": [
+        4.016,
+        4.025
+      ],
+      "hae_fractions": [
+        0.3125,
+        0.45
+      ],
+      "mean_duration_s": 2.033,
+      "mean_rula": 4.021,
+      "mean_hae": 0.3812
+    },
+    "2b": {
+      "count": 2,
+      "durations_s": [
+        2.067,
+        1.967
+      ],
+      "rula_scores": [
+        4.226,
+        4.021
+      ],
+      "hae_fractions": [
+        0.3226,
+        0.4166
+      ],
+      "mean_duration_s": 2.017,
+      "mean_rula": 4.123,
+      "mean_hae": 0.3696
+    },
+    "2c": {
+      "count": 2,
+      "durations_s": [
+        2.033,
+        1.867
+      ],
+      "rula_scores": [
+        4.787,
+        3.954
+      ],
+      "hae_fractions": [
+        0.8298,
+        0.3489
+      ],
+      "mean_duration_s": 1.95,
+      "mean_rula": 4.37,
+      "mean_hae": 0.5894
+    },
+    "3a": {
+      "count": 2,
+      "durations_s": [
+        2.0,
+        1.9
+      ],
+      "rula_scores": [
+        4.933,
+        4.293
+      ],
+      "hae_fractions": [
+        0.5333,
+        0.3658
+      ],
+      "mean_duration_s": 1.95,
+      "mean_rula": 4.613,
+      "mean_hae": 0.4496
+    },
+    "3b": {
+      "count": 2,
+      "durations_s": [
+        0.967,
+        1.733
+      ],
+      "rula_scores": [
+        3.172,
+        4.346
+      ],
+      "hae_fractions": [
+        0.069,
+        0.4423
+      ],
+      "mean_duration_s": 1.35,
+      "mean_rula": 3.759,
+      "mean_hae": 0.2557
+    },
+    "3c": {
+      "count": 2,
+      "durations_s": [
+        4.367,
+        1.933
+      ],
+      "rula_scores": [
+        4.949,
+        4.143
+      ],
+      "hae_fractions": [
+        0.9091,
+        0.3571
+      ],
+      "mean_duration_s": 3.15,
+      "mean_rula": 4.546,
+      "mean_hae": 0.6331
+    },
+    "4": {
+      "count": 2,
+      "durations_s": [
+        4.333,
+        3.233
+      ],
+      "rula_scores": [
+        4.362,
+        4.863
+      ],
+      "hae_fractions": [
+        0.3539,
+        0.4706
+      ],
+      "mean_duration_s": 3.783,
+      "mean_rula": 4.613,
+      "mean_hae": 0.4123
+    },
+    "5": {
+      "count": 2,
+      "durations_s": [
+        3.1,
+        4.067
+      ],
+      "rula_scores": [
+        4.875,
+        4.984
+      ],
+      "hae_fractions": [
+        0.6625,
+        0.7787
+      ],
+      "mean_duration_s": 3.583,
+      "mean_rula": 4.929,
+      "mean_hae": 0.7206
+    },
+    "6": {
+      "count": 2,
+      "durations_s": [
+        3.1,
+        2.0
+      ],
+      "rula_scores": [
+        4.53,
+        5.217
+      ],
+      "hae_fractions": [
+        0.7108,
+        0.9833
+      ],
+      "mean_duration_s": 2.55,
+      "mean_rula": 4.873,
+      "mean_hae": 0.847
+    },
+    "7": {
+      "count": 2,
+      "durations_s": [
+        2.833,
+        2.1
+      ],
+      "rula_scores": [
+        5.012,
+        5.41
+      ],
+      "hae_fractions": [
+        0.7058,
+        1.0
+      ],
+      "mean_duration_s": 2.466,
+      "mean_rula": 5.211,
+      "mean_hae": 0.8529
+    },
+    "8": {
+      "count": 2,
+      "durations_s": [
+        5.167,
+        3.2
+      ],
+      "rula_scores": [
+        4.665,
+        3.704
+      ],
+      "hae_fractions": [
+        0.7613,
+        0.2841
+      ],
+      "mean_duration_s": 4.184,
+      "mean_rula": 4.184,
+      "mean_hae": 0.5227
+    },
+    "9": {
+      "count": 2,
+      "durations_s": [
+        51.733,
+        7.367
+      ],
+      "rula_scores": [
+        4.621,
+        3.931
+      ],
+      "hae_fractions": [
+        0.456,
+        0.3991
+      ],
+      "mean_duration_s": 29.55,
+      "mean_rula": 4.276,
+      "mean_hae": 0.4275
+    },
+    "10": {
+      "count": 2,
+      "durations_s": [
+        7.9,
+        3.7
+      ],
+      "rula_scores": [
+        3.518,
+        3.136
+      ],
+      "hae_fractions": [
+        0.0811,
+        0.0
+      ],
+      "mean_duration_s": 5.8,
+      "mean_rula": 3.327,
+      "mean_hae": 0.0406
+    },
+    "11a": {
+      "count": 1,
+      "durations_s": [
+        6.4
+      ],
+      "rula_scores": [
+        3.543
+      ],
+      "hae_fractions": [
+        0.1775
+      ],
+      "mean_duration_s": 6.4,
+      "mean_rula": 3.543,
+      "mean_hae": 0.1775
+    },
+    "11b": {
+      "count": 2,
+      "durations_s": [
+        7.833,
+        5.367
+      ],
+      "rula_scores": [
+        4.133,
+        3.863
+      ],
+      "hae_fractions": [
+        0.2486,
+        0.2236
+      ],
+      "mean_duration_s": 6.6,
+      "mean_rula": 3.998,
+      "mean_hae": 0.2361
+    },
+    "12": {
+      "count": 2,
+      "durations_s": [
+        16.7,
+        23.7
+      ],
+      "rula_scores": [
+        3.529,
+        3.312
+      ],
+      "hae_fractions": [
+        0.1321,
+        0.0894
+      ],
+      "mean_duration_s": 20.2,
+      "mean_rula": 3.42,
+      "mean_hae": 0.1107
+    }
+  },
+  "24": {
+    "1": {
+      "count": 2,
+      "durations_s": [
+        1.633,
+        1.7
+      ],
+      "rula_scores": [
+        3.755,
+        3.333
+      ],
+      "hae_fractions": [
+        0.0,
+        0.0
+      ],
+      "mean_duration_s": 1.667,
+      "mean_rula": 3.544,
+      "mean_hae": 0.0
+    },
+    "2a": {
+      "count": 2,
+      "durations_s": [
+        1.667,
+        2.167
+      ],
+      "rula_scores": [
+        3.98,
+        3.815
+      ],
+      "hae_fractions": [
+        0.22,
+        0.2616
+      ],
+      "mean_duration_s": 1.917,
+      "mean_rula": 3.897,
+      "mean_hae": 0.2408
+    },
+    "2b": {
+      "count": 2,
+      "durations_s": [
+        1.5,
+        1.7
+      ],
+      "rula_scores": [
+        3.867,
+        4.765
+      ],
+      "hae_fractions": [
+        0.2889,
+        0.5294
+      ],
+      "mean_duration_s": 1.6,
+      "mean_rula": 4.316,
+      "mean_hae": 0.4092
+    },
+    "2c": {
+      "count": 2,
+      "durations_s": [
+        1.7,
+        1.267
+      ],
+      "rula_scores": [
+        3.588,
+        4.105
+      ],
+      "hae_fractions": [
+        0.2157,
+        0.3684
+      ],
+      "mean_duration_s": 1.483,
+      "mean_rula": 3.847,
+      "mean_hae": 0.2921
+    },
+    "3a": {
+      "count": 2,
+      "durations_s": [
+        1.867,
+        1.667
+      ],
+      "rula_scores": [
+        3.559,
+        4.769
+      ],
+      "hae_fractions": [
+        0.1765,
+        0.5641
+      ],
+      "mean_duration_s": 1.767,
+      "mean_rula": 4.164,
+      "mean_hae": 0.3703
+    },
+    "3b": {
+      "count": 2,
+      "durations_s": [
+        1.6,
+        1.433
+      ],
+      "rula_scores": [
+        4.458,
+        5.558
+      ],
+      "hae_fractions": [
+        0.4792,
+        0.8837
+      ],
+      "mean_duration_s": 1.517,
+      "mean_rula": 5.008,
+      "mean_hae": 0.6815
+    },
+    "3c": {
+      "count": 2,
+      "durations_s": [
+        1.733,
+        1.5
+      ],
+      "rula_scores": [
+        3.897,
+        4.897
+      ],
+      "hae_fractions": [
+        0.3333,
+        0.5897
+      ],
+      "mean_duration_s": 1.617,
+      "mean_rula": 4.397,
+      "mean_hae": 0.4615
+    },
+    "4": {
+      "count": 2,
+      "durations_s": [
+        4.467,
+        2.167
+      ],
+      "rula_scores": [
+        3.419,
+        3.985
+      ],
+      "hae_fractions": [
+        0.1129,
+        0.3231
+      ],
+      "mean_duration_s": 3.317,
+      "mean_rula": 3.702,
+      "mean_hae": 0.218
+    },
+    "5": {
+      "count": 2,
+      "durations_s": [
+        2.467,
+        2.267
+      ],
+      "rula_scores": [
+        4.672,
+        5.103
+      ],
+      "hae_fractions": [
+        0.6035,
+        0.8382
+      ],
+      "mean_duration_s": 2.367,
+      "mean_rula": 4.887,
+      "mean_hae": 0.7208
+    },
+    "6": {
+      "count": 2,
+      "durations_s": [
+        2.6,
+        1.5
+      ],
+      "rula_scores": [
+        3.39,
+        5.667
+      ],
+      "hae_fractions": [
+        0.1864,
+        0.8667
+      ],
+      "mean_duration_s": 2.05,
+      "mean_rula": 4.529,
+      "mean_hae": 0.5266
+    },
+    "7": {
+      "count": 2,
+      "durations_s": [
+        1.633,
+        2.267
+      ],
+      "rula_scores": [
+        3.5,
+        4.441
+      ],
+      "hae_fractions": [
+        0.2308,
+        0.4853
+      ],
+      "mean_duration_s": 1.95,
+      "mean_rula": 3.97,
+      "mean_hae": 0.358
+    },
+    "8": {
+      "count": 2,
+      "durations_s": [
+        2.667,
+        3.533
+      ],
+      "rula_scores": [
+        3.0,
+        3.877
+      ],
+      "hae_fractions": [
+        0.0,
+        0.3208
+      ],
+      "mean_duration_s": 3.1,
+      "mean_rula": 3.438,
+      "mean_hae": 0.1604
+    },
+    "9": {
+      "count": 2,
+      "durations_s": [
+        26.833,
+        4.667
+      ],
+      "rula_scores": [
+        4.258,
+        4.071
+      ],
+      "hae_fractions": [
+        0.3742,
+        0.4
+      ],
+      "mean_duration_s": 15.75,
+      "mean_rula": 4.165,
+      "mean_hae": 0.3871
+    },
+    "10": {
+      "count": 2,
+      "durations_s": [
+        5.4,
+        2.4
+      ],
+      "rula_scores": [
+        3.352,
+        3.333
+      ],
+      "hae_fractions": [
+        0.0617,
+        0.0
+      ],
+      "mean_duration_s": 3.9,
+      "mean_rula": 3.343,
+      "mean_hae": 0.0308
+    },
+    "11a": {
+      "count": 2,
+      "durations_s": [
+        3.7,
+        3.3
+      ],
+      "rula_scores": [
+        3.847,
+        4.624
+      ],
+      "hae_fractions": [
+        0.2162,
+        0.4839
+      ],
+      "mean_duration_s": 3.5,
+      "mean_rula": 4.236,
+      "mean_hae": 0.35
+    },
+    "11b": {
+      "count": 2,
+      "durations_s": [
+        2.633,
+        2.833
+      ],
+      "rula_scores": [
+        3.823,
+        3.787
+      ],
+      "hae_fractions": [
+        0.3165,
+        0.24
+      ],
+      "mean_duration_s": 2.733,
+      "mean_rula": 3.805,
+      "mean_hae": 0.2782
+    },
+    "12": {
+      "count": 2,
+      "durations_s": [
+        10.467,
+        6.433
+      ],
+      "rula_scores": [
+        3.495,
+        3.764
+      ],
+      "hae_fractions": [
+        0.2116,
+        0.2919
+      ],
+      "mean_duration_s": 8.45,
+      "mean_rula": 3.63,
+      "mean_hae": 0.2518
+    }
+  },
+  "26": {
+    "1": {
+      "count": 2,
+      "durations_s": [
+        3.733,
+        2.2
+      ],
+      "rula_scores": [
+        3.329,
+        3.22
+      ],
+      "hae_fractions": [
+        0.0658,
+        0.04
+      ],
+      "mean_duration_s": 2.966,
+      "mean_rula": 3.275,
+      "mean_hae": 0.0529
+    },
+    "2a": {
+      "count": 2,
+      "durations_s": [
+        1.767,
+        1.533
+      ],
+      "rula_scores": [
+        4.103,
+        3.895
+      ],
+      "hae_fractions": [
+        0.2413,
+        0.3157
+      ],
+      "mean_duration_s": 1.65,
+      "mean_rula": 3.999,
+      "mean_hae": 0.2785
+    },
+    "2b": {
+      "count": 2,
+      "durations_s": [
+        1.367,
+        1.3
+      ],
+      "rula_scores": [
+        4.585,
+        5.281
+      ],
+      "hae_fractions": [
+        0.3415,
+        0.875
+      ],
+      "mean_duration_s": 1.333,
+      "mean_rula": 4.933,
+      "mean_hae": 0.6082
+    },
+    "2c": {
+      "count": 1,
+      "durations_s": [
+        1.333
+      ],
+      "rula_scores": [
+        4.85
+      ],
+      "hae_fractions": [
+        0.625
+      ],
+      "mean_duration_s": 1.333,
+      "mean_rula": 4.85,
+      "mean_hae": 0.625
+    },
+    "3a": {
+      "count": 2,
+      "durations_s": [
+        1.267,
+        1.367
+      ],
+      "rula_scores": [
+        5.158,
+        4.854
+      ],
+      "hae_fractions": [
+        0.5789,
+        0.4391
+      ],
+      "mean_duration_s": 1.317,
+      "mean_rula": 5.006,
+      "mean_hae": 0.509
+    },
+    "3b": {
+      "count": 2,
+      "durations_s": [
+        1.367,
+        1.667
+      ],
+      "rula_scores": [
+        4.258,
+        5.184
+      ],
+      "hae_fractions": [
+        0.1613,
+        0.9211
+      ],
+      "mean_duration_s": 1.517,
+      "mean_rula": 4.721,
+      "mean_hae": 0.5412
+    },
+    "3c": {
+      "count": 2,
+      "durations_s": [
+        2.0,
+        1.533
+      ],
+      "rula_scores": [
+        4.333,
+        4.571
+      ],
+      "hae_fractions": [
+        0.2667,
+        0.4643
+      ],
+      "mean_duration_s": 1.766,
+      "mean_rula": 4.452,
+      "mean_hae": 0.3655
+    },
+    "4": {
+      "count": 2,
+      "durations_s": [
+        3.733,
+        5.1
+      ],
+      "rula_scores": [
+        4.054,
+        4.791
+      ],
+      "hae_fractions": [
+        0.125,
+        0.7582
+      ],
+      "mean_duration_s": 4.417,
+      "mean_rula": 4.423,
+      "mean_hae": 0.4416
+    },
+    "5": {
+      "count": 2,
+      "durations_s": [
+        3.6,
+        2.2
+      ],
+      "rula_scores": [
+        3.722,
+        4.394
+      ],
+      "hae_fractions": [
+        0.1574,
+        0.4545
+      ],
+      "mean_duration_s": 2.9,
+      "mean_rula": 4.058,
+      "mean_hae": 0.3059
+    },
+    "6": {
+      "count": 2,
+      "durations_s": [
+        2.367,
+        1.867
+      ],
+      "rula_scores": [
+        4.577,
+        4.429
+      ],
+      "hae_fractions": [
+        0.4648,
+        0.5179
+      ],
+      "mean_duration_s": 2.117,
+      "mean_rula": 4.503,
+      "mean_hae": 0.4914
+    },
+    "7": {
+      "count": 2,
+      "durations_s": [
+        2.567,
+        1.633
+      ],
+      "rula_scores": [
+        4.87,
+        4.286
+      ],
+      "hae_fractions": [
+        0.7273,
+        0.4082
+      ],
+      "mean_duration_s": 2.1,
+      "mean_rula": 4.578,
+      "mean_hae": 0.5677
+    },
+    "8": {
+      "count": 2,
+      "durations_s": [
+        4.833,
+        6.933
+      ],
+      "rula_scores": [
+        4.2,
+        3.788
+      ],
+      "hae_fractions": [
+        0.2414,
+        0.0433
+      ],
+      "mean_duration_s": 5.883,
+      "mean_rula": 3.994,
+      "mean_hae": 0.1424
+    },
+    "9": {
+      "count": 2,
+      "durations_s": [
+        20.533,
+        5.467
+      ],
+      "rula_scores": [
+        4.554,
+        4.963
+      ],
+      "hae_fractions": [
+        0.4631,
+        0.6768
+      ],
+      "mean_duration_s": 13.0,
+      "mean_rula": 4.758,
+      "mean_hae": 0.5699
+    },
+    "10": {
+      "count": 2,
+      "durations_s": [
+        5.467,
+        5.633
+      ],
+      "rula_scores": [
+        3.098,
+        3.783
+      ],
+      "hae_fractions": [
+        0.0,
+        0.0904
+      ],
+      "mean_duration_s": 5.55,
+      "mean_rula": 3.441,
+      "mean_hae": 0.0452
+    },
+    "11a": {
+      "count": 2,
+      "durations_s": [
+        3.933,
+        4.567
+      ],
+      "rula_scores": [
+        3.356,
+        4.276
+      ],
+      "hae_fractions": [
+        0.0339,
+        0.2239
+      ],
+      "mean_duration_s": 4.25,
+      "mean_rula": 3.816,
+      "mean_hae": 0.1289
+    },
+    "11b": {
+      "count": 2,
+      "durations_s": [
+        4.233,
+        5.5
+      ],
+      "rula_scores": [
+        3.252,
+        4.0
+      ],
+      "hae_fractions": [
+        0.0315,
+        0.2174
+      ],
+      "mean_duration_s": 4.867,
+      "mean_rula": 3.626,
+      "mean_hae": 0.1245
+    },
+    "12": {
+      "count": 2,
+      "durations_s": [
+        12.533,
+        13.033
+      ],
+      "rula_scores": [
+        3.618,
+        3.211
+      ],
+      "hae_fractions": [
+        0.1573,
+        0.0459
+      ],
+      "mean_duration_s": 12.783,
+      "mean_rula": 3.414,
+      "mean_hae": 0.1016
+    }
+  },
+  "27": {
+    "1": {
+      "count": 2,
+      "durations_s": [
+        1.733,
+        1.733
+      ],
+      "rula_scores": [
+        3.5,
+        4.5
+      ],
+      "hae_fractions": [
+        0.0577,
+        0.3654
+      ],
+      "mean_duration_s": 1.733,
+      "mean_rula": 4.0,
+      "mean_hae": 0.2116
+    },
+    "2a": {
+      "count": 2,
+      "durations_s": [
+        1.433,
+        1.533
+      ],
+      "rula_scores": [
+        3.326,
+        4.75
+      ],
+      "hae_fractions": [
+        0.0,
+        0.675
+      ],
+      "mean_duration_s": 1.483,
+      "mean_rula": 4.038,
+      "mean_hae": 0.3375
+    },
+    "2b": {
+      "count": 2,
+      "durations_s": [
+        1.533,
+        1.4
+      ],
+      "rula_scores": [
+        3.196,
+        4.433
+      ],
+      "hae_fractions": [
+        0.0,
+        0.6666
+      ],
+      "mean_duration_s": 1.466,
+      "mean_rula": 3.814,
+      "mean_hae": 0.3333
+    },
+    "2c": {
+      "count": 2,
+      "durations_s": [
+        1.4,
+        1.5
+      ],
+      "rula_scores": [
+        3.0,
+        3.722
+      ],
+      "hae_fractions": [
+        0.0,
+        0.3056
+      ],
+      "mean_duration_s": 1.45,
+      "mean_rula": 3.361,
+      "mean_hae": 0.1528
+    },
+    "3a": {
+      "count": 2,
+      "durations_s": [
+        1.567,
+        2.2
+      ],
+      "rula_scores": [
+        4.553,
+        4.439
+      ],
+      "hae_fractions": [
+        0.5319,
+        0.4242
+      ],
+      "mean_duration_s": 1.884,
+      "mean_rula": 4.496,
+      "mean_hae": 0.4781
+    },
+    "3b": {
+      "count": 2,
+      "durations_s": [
+        1.733,
+        1.333
+      ],
+      "rula_scores": [
+        5.192,
+        4.786
+      ],
+      "hae_fractions": [
+        0.9231,
+        0.6785
+      ],
+      "mean_duration_s": 1.533,
+      "mean_rula": 4.989,
+      "mean_hae": 0.8008
+    },
+    "3c": {
+      "count": 2,
+      "durations_s": [
+        1.467,
+        1.967
+      ],
+      "rula_scores": [
+        5.568,
+        4.271
+      ],
+      "hae_fractions": [
+        1.0,
+        0.3728
+      ],
+      "mean_duration_s": 1.717,
+      "mean_rula": 4.919,
+      "mean_hae": 0.6864
+    },
+    "4": {
+      "count": 2,
+      "durations_s": [
+        3.533,
+        3.867
+      ],
+      "rula_scores": [
+        4.811,
+        3.509
+      ],
+      "hae_fractions": [
+        0.6887,
+        0.1725
+      ],
+      "mean_duration_s": 3.7,
+      "mean_rula": 4.16,
+      "mean_hae": 0.4306
+    },
+    "5": {
+      "count": 2,
+      "durations_s": [
+        2.267,
+        2.3
+      ],
+      "rula_scores": [
+        4.824,
+        4.913
+      ],
+      "hae_fractions": [
+        0.8235,
+        0.8261
+      ],
+      "mean_duration_s": 2.284,
+      "mean_rula": 4.869,
+      "mean_hae": 0.8248
+    },
+    "6": {
+      "count": 2,
+      "durations_s": [
+        2.2,
+        1.767
+      ],
+      "rula_scores": [
+        5.034,
+        4.045
+      ],
+      "hae_fractions": [
+        0.9322,
+        0.3864
+      ],
+      "mean_duration_s": 1.984,
+      "mean_rula": 4.54,
+      "mean_hae": 0.6593
+    },
+    "7": {
+      "count": 2,
+      "durations_s": [
+        1.733,
+        1.633
+      ],
+      "rula_scores": [
+        5.115,
+        4.943
+      ],
+      "hae_fractions": [
+        0.9038,
+        0.9429
+      ],
+      "mean_duration_s": 1.683,
+      "mean_rula": 5.029,
+      "mean_hae": 0.9234
+    },
+    "8": {
+      "count": 2,
+      "durations_s": [
+        3.667,
+        3.233
+      ],
+      "rula_scores": [
+        4.842,
+        3.639
+      ],
+      "hae_fractions": [
+        0.8515,
+        0.2165
+      ],
+      "mean_duration_s": 3.45,
+      "mean_rula": 4.24,
+      "mean_hae": 0.534
+    },
+    "9": {
+      "count": 2,
+      "durations_s": [
+        9.6,
+        8.233
+      ],
+      "rula_scores": [
+        5.295,
+        3.874
+      ],
+      "hae_fractions": [
+        0.8159,
+        0.332
+      ],
+      "mean_duration_s": 8.916,
+      "mean_rula": 4.585,
+      "mean_hae": 0.5739
+    },
+    "10": {
+      "count": 2,
+      "durations_s": [
+        4.467,
+        4.6
+      ],
+      "rula_scores": [
+        3.61,
+        3.529
+      ],
+      "hae_fractions": [
+        0.0424,
+        0.0
+      ],
+      "mean_duration_s": 4.534,
+      "mean_rula": 3.569,
+      "mean_hae": 0.0212
+    },
+    "11a": {
+      "count": 2,
+      "durations_s": [
+        3.8,
+        4.167
+      ],
+      "rula_scores": [
+        3.342,
+        3.48
+      ],
+      "hae_fractions": [
+        0.1491,
+        0.168
+      ],
+      "mean_duration_s": 3.983,
+      "mean_rula": 3.411,
+      "mean_hae": 0.1586
+    },
+    "11b": {
+      "count": 2,
+      "durations_s": [
+        4.5,
+        4.6
+      ],
+      "rula_scores": [
+        3.318,
+        3.312
+      ],
+      "hae_fractions": [
+        0.1481,
+        0.1159
+      ],
+      "mean_duration_s": 4.55,
+      "mean_rula": 3.315,
+      "mean_hae": 0.132
+    },
+    "12": {
+      "count": 2,
+      "durations_s": [
+        11.6,
+        8.933
+      ],
+      "rula_scores": [
+        3.129,
+        3.052
+      ],
+      "hae_fractions": [
+        0.0402,
+        0.0224
+      ],
+      "mean_duration_s": 10.267,
+      "mean_rula": 3.091,
+      "mean_hae": 0.0313
+    }
+  },
+  "28": {
+    "1": {
+      "count": 2,
+      "durations_s": [
+        2.533,
+        2.133
+      ],
+      "rula_scores": [
+        4.113,
+        4.16
+      ],
+      "hae_fractions": [
+        0.1549,
+        0.3
+      ],
+      "mean_duration_s": 2.333,
+      "mean_rula": 4.136,
+      "mean_hae": 0.2274
+    },
+    "2a": {
+      "count": 2,
+      "durations_s": [
+        1.667,
+        1.6
+      ],
+      "rula_scores": [
+        4.462,
+        4.625
+      ],
+      "hae_fractions": [
+        0.2308,
+        0.4792
+      ],
+      "mean_duration_s": 1.634,
+      "mean_rula": 4.543,
+      "mean_hae": 0.355
+    },
+    "2b": {
+      "count": 2,
+      "durations_s": [
+        1.0,
+        1.467
+      ],
+      "rula_scores": [
+        4.0,
+        4.886
+      ],
+      "hae_fractions": [
+        0.0,
+        0.6364
+      ],
+      "mean_duration_s": 1.234,
+      "mean_rula": 4.443,
+      "mean_hae": 0.3182
+    },
+    "2c": {
+      "count": 2,
+      "durations_s": [
+        1.767,
+        1.567
+      ],
+      "rula_scores": [
+        4.019,
+        4.83
+      ],
+      "hae_fractions": [
+        0.0189,
+        0.5957
+      ],
+      "mean_duration_s": 1.667,
+      "mean_rula": 4.425,
+      "mean_hae": 0.3073
+    },
+    "3a": {
+      "count": 2,
+      "durations_s": [
+        1.533,
+        1.767
+      ],
+      "rula_scores": [
+        4.761,
+        6.0
+      ],
+      "hae_fractions": [
+        0.2826,
+        1.0
+      ],
+      "mean_duration_s": 1.65,
+      "mean_rula": 5.38,
+      "mean_hae": 0.6413
+    },
+    "3b": {
+      "count": 2,
+      "durations_s": [
+        1.433,
+        1.467
+      ],
+      "rula_scores": [
+        5.026,
+        5.659
+      ],
+      "hae_fractions": [
+        0.4474,
+        0.7955
+      ],
+      "mean_duration_s": 1.45,
+      "mean_rula": 5.342,
+      "mean_hae": 0.6215
+    },
+    "3c": {
+      "count": 2,
+      "durations_s": [
+        1.7,
+        1.867
+      ],
+      "rula_scores": [
+        4.444,
+        5.24
+      ],
+      "hae_fractions": [
+        0.2222,
+        0.78
+      ],
+      "mean_duration_s": 1.784,
+      "mean_rula": 4.842,
+      "mean_hae": 0.5011
+    },
+    "4": {
+      "count": 2,
+      "durations_s": [
+        3.367,
+        3.6
+      ],
+      "rula_scores": [
+        4.297,
+        5.491
+      ],
+      "hae_fractions": [
+        0.1584,
+        0.8889
+      ],
+      "mean_duration_s": 3.484,
+      "mean_rula": 4.894,
+      "mean_hae": 0.5237
+    },
+    "5": {
+      "count": 2,
+      "durations_s": [
+        1.9,
+        2.633
+      ],
+      "rula_scores": [
+        4.596,
+        5.266
+      ],
+      "hae_fractions": [
+        0.2982,
+        0.8608
+      ],
+      "mean_duration_s": 2.266,
+      "mean_rula": 4.931,
+      "mean_hae": 0.5795
+    },
+    "6": {
+      "count": 2,
+      "durations_s": [
+        1.867,
+        1.867
+      ],
+      "rula_scores": [
+        5.018,
+        5.018
+      ],
+      "hae_fractions": [
+        0.6786,
+        0.6607
+      ],
+      "mean_duration_s": 1.867,
+      "mean_rula": 5.018,
+      "mean_hae": 0.6696
+    },
+    "7": {
+      "count": 2,
+      "durations_s": [
+        1.833,
+        2.0
+      ],
+      "rula_scores": [
+        4.618,
+        5.333
+      ],
+      "hae_fractions": [
+        0.5818,
+        0.6166
+      ],
+      "mean_duration_s": 1.917,
+      "mean_rula": 4.976,
+      "mean_hae": 0.5992
+    },
+    "8": {
+      "count": 2,
+      "durations_s": [
+        4.0,
+        3.333
+      ],
+      "rula_scores": [
+        4.583,
+        4.74
+      ],
+      "hae_fractions": [
+        0.5333,
+        0.72
+      ],
+      "mean_duration_s": 3.667,
+      "mean_rula": 4.662,
+      "mean_hae": 0.6266
+    },
+    "9": {
+      "count": 2,
+      "durations_s": [
+        15.767,
+        11.0
+      ],
+      "rula_scores": [
+        4.25,
+        5.519
+      ],
+      "hae_fractions": [
+        0.3142,
+        0.9038
+      ],
+      "mean_duration_s": 13.383,
+      "mean_rula": 4.885,
+      "mean_hae": 0.609
+    },
+    "10": {
+      "count": 2,
+      "durations_s": [
+        4.433,
+        4.633
+      ],
+      "rula_scores": [
+        4.0,
+        4.583
+      ],
+      "hae_fractions": [
+        0.0,
+        0.5612
+      ],
+      "mean_duration_s": 4.533,
+      "mean_rula": 4.292,
+      "mean_hae": 0.2806
+    },
+    "11a": {
+      "count": 2,
+      "durations_s": [
+        2.1,
+        4.233
+      ],
+      "rula_scores": [
+        4.921,
+        5.0
+      ],
+      "hae_fractions": [
+        0.7778,
+        1.0
+      ],
+      "mean_duration_s": 3.167,
+      "mean_rula": 4.96,
+      "mean_hae": 0.8889
+    },
+    "11b": {
+      "count": 2,
+      "durations_s": [
+        2.767,
+        4.1
+      ],
+      "rula_scores": [
+        4.301,
+        4.854
+      ],
+      "hae_fractions": [
+        0.2169,
+        0.8374
+      ],
+      "mean_duration_s": 3.433,
+      "mean_rula": 4.578,
+      "mean_hae": 0.5272
+    },
+    "12": {
+      "count": 2,
+      "durations_s": [
+        12.9,
+        13.433
+      ],
+      "rula_scores": [
+        4.116,
+        4.653
+      ],
+      "hae_fractions": [
+        0.1158,
+        0.6198
+      ],
+      "mean_duration_s": 13.166,
+      "mean_rula": 4.384,
+      "mean_hae": 0.3678
+    }
+  },
+  "32": {
+    "1": {
+      "count": 2,
+      "durations_s": [
+        4.767,
+        2.3
+      ],
+      "rula_scores": [
+        3.089,
+        3.507
+      ],
+      "hae_fractions": [
+        0.0,
+        0.0145
+      ],
+      "mean_duration_s": 3.534,
+      "mean_rula": 3.298,
+      "mean_hae": 0.0073
+    },
+    "2a": {
+      "count": 2,
+      "durations_s": [
+        1.6,
+        1.833
+      ],
+      "rula_scores": [
+        3.0,
+        4.714
+      ],
+      "hae_fractions": [
+        0.0,
+        0.5477
+      ],
+      "mean_duration_s": 1.716,
+      "mean_rula": 3.857,
+      "mean_hae": 0.2738
+    },
+    "2b": {
+      "count": 2,
+      "durations_s": [
+        1.733,
+        0.833
+      ],
+      "rula_scores": [
+        3.0,
+        5.32
+      ],
+      "hae_fractions": [
+        0.0,
+        0.84
+      ],
+      "mean_duration_s": 1.283,
+      "mean_rula": 4.16,
+      "mean_hae": 0.42
+    },
+    "2c": {
+      "count": 2,
+      "durations_s": [
+        1.833,
+        0.867
+      ],
+      "rula_scores": [
+        3.213,
+        4.077
+      ],
+      "hae_fractions": [
+        0.0638,
+        0.0769
+      ],
+      "mean_duration_s": 1.35,
+      "mean_rula": 3.645,
+      "mean_hae": 0.0703
+    },
+    "3a": {
+      "count": 2,
+      "durations_s": [
+        1.8,
+        1.2
+      ],
+      "rula_scores": [
+        4.407,
+        5.875
+      ],
+      "hae_fractions": [
+        0.574,
+        1.0
+      ],
+      "mean_duration_s": 1.5,
+      "mean_rula": 5.141,
+      "mean_hae": 0.787
+    },
+    "3b": {
+      "count": 2,
+      "durations_s": [
+        1.233,
+        1.333
+      ],
+      "rula_scores": [
+        5.513,
+        5.6
+      ],
+      "hae_fractions": [
+        1.0,
+        0.65
+      ],
+      "mean_duration_s": 1.283,
+      "mean_rula": 5.556,
+      "mean_hae": 0.825
+    },
+    "3c": {
+      "count": 2,
+      "durations_s": [
+        1.1,
+        1.433
+      ],
+      "rula_scores": [
+        5.364,
+        5.349
+      ],
+      "hae_fractions": [
+        1.0,
+        0.7441
+      ],
+      "mean_duration_s": 1.267,
+      "mean_rula": 5.357,
+      "mean_hae": 0.872
+    },
+    "4": {
+      "count": 2,
+      "durations_s": [
+        2.767,
+        5.933
+      ],
+      "rula_scores": [
+        4.108,
+        5.112
+      ],
+      "hae_fractions": [
+        0.4096,
+        0.9719
+      ],
+      "mean_duration_s": 4.35,
+      "mean_rula": 4.61,
+      "mean_hae": 0.6907
+    },
+    "5": {
+      "count": 2,
+      "durations_s": [
+        3.0,
+        1.833
+      ],
+      "rula_scores": [
+        5.089,
+        5.109
+      ],
+      "hae_fractions": [
+        0.8222,
+        0.6727
+      ],
+      "mean_duration_s": 2.417,
+      "mean_rula": 5.099,
+      "mean_hae": 0.7474
+    },
+    "6": {
+      "count": 2,
+      "durations_s": [
+        1.5,
+        2.0
+      ],
+      "rula_scores": [
+        6.378,
+        4.783
+      ],
+      "hae_fractions": [
+        1.0,
+        0.5667
+      ],
+      "mean_duration_s": 1.75,
+      "mean_rula": 5.581,
+      "mean_hae": 0.7833
+    },
+    "7": {
+      "count": 2,
+      "durations_s": [
+        2.8,
+        1.467
+      ],
+      "rula_scores": [
+        5.417,
+        4.5
+      ],
+      "hae_fractions": [
+        0.9762,
+        0.5
+      ],
+      "mean_duration_s": 2.133,
+      "mean_rula": 4.958,
+      "mean_hae": 0.7381
+    },
+    "8": {
+      "count": 2,
+      "durations_s": [
+        6.0,
+        3.667
+      ],
+      "rula_scores": [
+        3.767,
+        4.909
+      ],
+      "hae_fractions": [
+        0.2222,
+        0.5727
+      ],
+      "mean_duration_s": 4.833,
+      "mean_rula": 4.338,
+      "mean_hae": 0.3974
+    },
+    "9": {
+      "count": 2,
+      "durations_s": [
+        15.1,
+        8.367
+      ],
+      "rula_scores": [
+        4.455,
+        5.538
+      ],
+      "hae_fractions": [
+        0.5217,
+        0.811
+      ],
+      "mean_duration_s": 11.733,
+      "mean_rula": 4.997,
+      "mean_hae": 0.6663
+    },
+    "10": {
+      "count": 2,
+      "durations_s": [
+        5.3,
+        2.4
+      ],
+      "rula_scores": [
+        3.686,
+        3.831
+      ],
+      "hae_fractions": [
+        0.0719,
+        0.1385
+      ],
+      "mean_duration_s": 3.85,
+      "mean_rula": 3.758,
+      "mean_hae": 0.1052
+    },
+    "11a": {
+      "count": 2,
+      "durations_s": [
+        6.0,
+        3.233
+      ],
+      "rula_scores": [
+        3.511,
+        3.639
+      ],
+      "hae_fractions": [
+        0.0833,
+        0.134
+      ],
+      "mean_duration_s": 4.617,
+      "mean_rula": 3.575,
+      "mean_hae": 0.1086
+    },
+    "11b": {
+      "count": 2,
+      "durations_s": [
+        2.567,
+        3.133
+      ],
+      "rula_scores": [
+        3.727,
+        3.568
+      ],
+      "hae_fractions": [
+        0.2078,
+        0.2045
+      ],
+      "mean_duration_s": 2.85,
+      "mean_rula": 3.647,
+      "mean_hae": 0.2061
+    },
+    "12": {
+      "count": 2,
+      "durations_s": [
+        11.033,
+        8.067
+      ],
+      "rula_scores": [
+        3.423,
+        3.389
+      ],
+      "hae_fractions": [
+        0.0605,
+        0.0913
+      ],
+      "mean_duration_s": 9.55,
+      "mean_rula": 3.406,
+      "mean_hae": 0.0759
+    }
+  },
+  "33": {
+    "1": {
+      "count": 2,
+      "durations_s": [
+        2.067,
+        2.0
+      ],
+      "rula_scores": [
+        3.064,
+        3.467
+      ],
+      "hae_fractions": [
+        0.0161,
+        0.0833
+      ],
+      "mean_duration_s": 2.034,
+      "mean_rula": 3.266,
+      "mean_hae": 0.0497
+    },
+    "2a": {
+      "count": 2,
+      "durations_s": [
+        1.5,
+        1.7
+      ],
+      "rula_scores": [
+        3.289,
+        4.902
+      ],
+      "hae_fractions": [
+        0.0667,
+        0.902
+      ],
+      "mean_duration_s": 1.6,
+      "mean_rula": 4.096,
+      "mean_hae": 0.4844
+    },
+    "2b": {
+      "count": 2,
+      "durations_s": [
+        1.367,
+        1.467
+      ],
+      "rula_scores": [
+        3.098,
+        4.932
+      ],
+      "hae_fractions": [
+        0.0,
+        0.9318
+      ],
+      "mean_duration_s": 1.417,
+      "mean_rula": 4.015,
+      "mean_hae": 0.4659
+    },
+    "2c": {
+      "count": 2,
+      "durations_s": [
+        1.6,
+        1.767
+      ],
+      "rula_scores": [
+        3.0,
+        5.0
+      ],
+      "hae_fractions": [
+        0.0,
+        1.0
+      ],
+      "mean_duration_s": 1.683,
+      "mean_rula": 4.0,
+      "mean_hae": 0.5
+    },
+    "3a": {
+      "count": 2,
+      "durations_s": [
+        1.9,
+        2.033
+      ],
+      "rula_scores": [
+        4.105,
+        4.755
+      ],
+      "hae_fractions": [
+        0.3334,
+        0.6327
+      ],
+      "mean_duration_s": 1.966,
+      "mean_rula": 4.43,
+      "mean_hae": 0.483
+    },
+    "3b": {
+      "count": 2,
+      "durations_s": [
+        1.867,
+        1.9
+      ],
+      "rula_scores": [
+        3.786,
+        4.293
+      ],
+      "hae_fractions": [
+        0.3036,
+        0.4878
+      ],
+      "mean_duration_s": 1.883,
+      "mean_rula": 4.04,
+      "mean_hae": 0.3957
+    },
+    "3c": {
+      "count": 2,
+      "durations_s": [
+        1.633,
+        2.3
+      ],
+      "rula_scores": [
+        4.367,
+        3.731
+      ],
+      "hae_fractions": [
+        0.449,
+        0.2692
+      ],
+      "mean_duration_s": 1.966,
+      "mean_rula": 4.049,
+      "mean_hae": 0.3591
+    },
+    "4": {
+      "count": 2,
+      "durations_s": [
+        2.7,
+        3.033
+      ],
+      "rula_scores": [
+        4.63,
+        3.857
+      ],
+      "hae_fractions": [
+        0.4074,
+        0.2528
+      ],
+      "mean_duration_s": 2.867,
+      "mean_rula": 4.244,
+      "mean_hae": 0.3301
+    },
+    "5": {
+      "count": 2,
+      "durations_s": [
+        4.4,
+        4.367
+      ],
+      "rula_scores": [
+        4.947,
+        3.687
+      ],
+      "hae_fractions": [
+        0.5909,
+        0.2748
+      ],
+      "mean_duration_s": 4.383,
+      "mean_rula": 4.317,
+      "mean_hae": 0.4328
+    },
+    "6": {
+      "count": 2,
+      "durations_s": [
+        2.067,
+        2.267
+      ],
+      "rula_scores": [
+        5.532,
+        4.279
+      ],
+      "hae_fractions": [
+        1.0,
+        0.4118
+      ],
+      "mean_duration_s": 2.167,
+      "mean_rula": 4.905,
+      "mean_hae": 0.7059
+    },
+    "7": {
+      "count": 2,
+      "durations_s": [
+        2.633,
+        2.367
+      ],
+      "rula_scores": [
+        5.266,
+        5.042
+      ],
+      "hae_fractions": [
+        1.0,
+        0.8169
+      ],
+      "mean_duration_s": 2.5,
+      "mean_rula": 5.154,
+      "mean_hae": 0.9084
+    },
+    "8": {
+      "count": 2,
+      "durations_s": [
+        5.3,
+        5.133
+      ],
+      "rula_scores": [
+        4.509,
+        4.221
+      ],
+      "hae_fractions": [
+        0.5975,
+        0.5909
+      ],
+      "mean_duration_s": 5.216,
+      "mean_rula": 4.365,
+      "mean_hae": 0.5942
+    },
+    "9": {
+      "count": 2,
+      "durations_s": [
+        13.233,
+        6.6
+      ],
+      "rula_scores": [
+        4.215,
+        4.151
+      ],
+      "hae_fractions": [
+        0.3342,
+        0.4022
+      ],
+      "mean_duration_s": 9.916,
+      "mean_rula": 4.183,
+      "mean_hae": 0.3682
+    },
+    "10": {
+      "count": 2,
+      "durations_s": [
+        3.333,
+        8.0
+      ],
+      "rula_scores": [
+        3.77,
+        4.129
+      ],
+      "hae_fractions": [
+        0.15,
+        0.3378
+      ],
+      "mean_duration_s": 5.667,
+      "mean_rula": 3.949,
+      "mean_hae": 0.2439
+    },
+    "11a": {
+      "count": 2,
+      "durations_s": [
+        3.9,
+        4.733
+      ],
+      "rula_scores": [
+        4.863,
+        3.0
+      ],
+      "hae_fractions": [
+        0.8547,
+        0.0
+      ],
+      "mean_duration_s": 4.316,
+      "mean_rula": 3.932,
+      "mean_hae": 0.4274
+    },
+    "11b": {
+      "count": 2,
+      "durations_s": [
+        3.267,
+        4.9
+      ],
+      "rula_scores": [
+        5.101,
+        3.136
+      ],
+      "hae_fractions": [
+        0.8116,
+        0.0
+      ],
+      "mean_duration_s": 4.083,
+      "mean_rula": 4.119,
+      "mean_hae": 0.4058
+    },
+    "12": {
+      "count": 2,
+      "durations_s": [
+        9.2,
+        9.733
+      ],
+      "rula_scores": [
+        5.297,
+        3.716
+      ],
+      "hae_fractions": [
+        0.8975,
+        0.2123
+      ],
+      "mean_duration_s": 9.466,
+      "mean_rula": 4.506,
+      "mean_hae": 0.5549
+    }
+  },
+  "40": {
+    "1": {
+      "count": 2,
+      "durations_s": [
+        2.6,
+        1.333
+      ],
+      "rula_scores": [
+        3.372,
+        3.825
+      ],
+      "hae_fractions": [
+        0.0,
+        0.225
+      ],
+      "mean_duration_s": 1.966,
+      "mean_rula": 3.599,
+      "mean_hae": 0.1125
+    },
+    "2a": {
+      "count": 2,
+      "durations_s": [
+        1.333,
+        1.767
+      ],
+      "rula_scores": [
+        3.9,
+        4.417
+      ],
+      "hae_fractions": [
+        0.0,
+        0.4167
+      ],
+      "mean_duration_s": 1.55,
+      "mean_rula": 4.159,
+      "mean_hae": 0.2084
+    },
+    "2b": {
+      "count": 2,
+      "durations_s": [
+        1.367,
+        1.1
+      ],
+      "rula_scores": [
+        3.878,
+        5.515
+      ],
+      "hae_fractions": [
+        0.0,
+        0.8788
+      ],
+      "mean_duration_s": 1.234,
+      "mean_rula": 4.697,
+      "mean_hae": 0.4394
+    },
+    "2c": {
+      "count": 2,
+      "durations_s": [
+        1.3,
+        1.3
+      ],
+      "rula_scores": [
+        3.846,
+        5.974
+      ],
+      "hae_fractions": [
+        0.0,
+        1.0
+      ],
+      "mean_duration_s": 1.3,
+      "mean_rula": 4.91,
+      "mean_hae": 0.5
+    },
+    "3a": {
+      "count": 2,
+      "durations_s": [
+        1.8,
+        0.967
+      ],
+      "rula_scores": [
+        4.556,
+        5.586
+      ],
+      "hae_fractions": [
+        0.2963,
+        0.7931
+      ],
+      "mean_duration_s": 1.383,
+      "mean_rula": 5.071,
+      "mean_hae": 0.5447
+    },
+    "3b": {
+      "count": 2,
+      "durations_s": [
+        1.767,
+        1.3
+      ],
+      "rula_scores": [
+        4.359,
+        5.359
+      ],
+      "hae_fractions": [
+        0.3207,
+        0.7692
+      ],
+      "mean_duration_s": 1.534,
+      "mean_rula": 4.859,
+      "mean_hae": 0.545
+    },
+    "3c": {
+      "count": 2,
+      "durations_s": [
+        1.767,
+        0.833
+      ],
+      "rula_scores": [
+        4.226,
+        5.32
+      ],
+      "hae_fractions": [
+        0.3019,
+        0.96
+      ],
+      "mean_duration_s": 1.3,
+      "mean_rula": 4.773,
+      "mean_hae": 0.631
+    },
+    "4": {
+      "count": 2,
+      "durations_s": [
+        4.5,
+        2.633
+      ],
+      "rula_scores": [
+        3.644,
+        4.557
+      ],
+      "hae_fractions": [
+        0.1481,
+        0.5696
+      ],
+      "mean_duration_s": 3.567,
+      "mean_rula": 4.101,
+      "mean_hae": 0.3589
+    },
+    "5": {
+      "count": 2,
+      "durations_s": [
+        1.933,
+        1.633
+      ],
+      "rula_scores": [
+        3.707,
+        4.98
+      ],
+      "hae_fractions": [
+        0.2414,
+        0.7959
+      ],
+      "mean_duration_s": 1.783,
+      "mean_rula": 4.344,
+      "mean_hae": 0.5187
+    },
+    "6": {
+      "count": 2,
+      "durations_s": [
+        1.9,
+        1.533
+      ],
+      "rula_scores": [
+        3.965,
+        5.217
+      ],
+      "hae_fractions": [
+        0.3508,
+        0.9348
+      ],
+      "mean_duration_s": 1.716,
+      "mean_rula": 4.591,
+      "mean_hae": 0.6428
+    },
+    "7": {
+      "count": 2,
+      "durations_s": [
+        2.067,
+        1.567
+      ],
+      "rula_scores": [
+        4.048,
+        5.043
+      ],
+      "hae_fractions": [
+        0.2258,
+        1.0
+      ],
+      "mean_duration_s": 1.817,
+      "mean_rula": 4.546,
+      "mean_hae": 0.6129
+    },
+    "8": {
+      "count": 2,
+      "durations_s": [
+        5.2,
+        3.6
+      ],
+      "rula_scores": [
+        4.404,
+        4.75
+      ],
+      "hae_fractions": [
+        0.3397,
+        0.7222
+      ],
+      "mean_duration_s": 4.4,
+      "mean_rula": 4.577,
+      "mean_hae": 0.531
+    },
+    "9": {
+      "count": 2,
+      "durations_s": [
+        6.3,
+        10.133
+      ],
+      "rula_scores": [
+        4.899,
+        5.168
+      ],
+      "hae_fractions": [
+        0.5873,
+        0.7073
+      ],
+      "mean_duration_s": 8.216,
+      "mean_rula": 5.034,
+      "mean_hae": 0.6473
+    },
+    "10": {
+      "count": 2,
+      "durations_s": [
+        2.3,
+        1.833
+      ],
+      "rula_scores": [
+        4.464,
+        4.073
+      ],
+      "hae_fractions": [
+        0.5072,
+        0.1455
+      ],
+      "mean_duration_s": 2.067,
+      "mean_rula": 4.269,
+      "mean_hae": 0.3263
+    },
+    "11a": {
+      "count": 2,
+      "durations_s": [
+        2.2,
+        3.133
+      ],
+      "rula_scores": [
+        4.227,
+        4.426
+      ],
+      "hae_fractions": [
+        0.3333,
+        0.4574
+      ],
+      "mean_duration_s": 2.667,
+      "mean_rula": 4.327,
+      "mean_hae": 0.3953
+    },
+    "11b": {
+      "count": 2,
+      "durations_s": [
+        7.567,
+        1.833
+      ],
+      "rula_scores": [
+        4.367,
+        4.091
+      ],
+      "hae_fractions": [
+        0.3899,
+        0.3273
+      ],
+      "mean_duration_s": 4.7,
+      "mean_rula": 4.229,
+      "mean_hae": 0.3586
+    },
+    "12": {
+      "count": 2,
+      "durations_s": [
+        5.633,
+        4.567
+      ],
+      "rula_scores": [
+        4.104,
+        3.701
+      ],
+      "hae_fractions": [
+        0.411,
+        0.2263
+      ],
+      "mean_duration_s": 5.1,
+      "mean_rula": 3.902,
+      "mean_hae": 0.3186
+    }
+  },
+  "41": {
+    "1": {
+      "count": 2,
+      "durations_s": [
+        3.2,
+        2.4
+      ],
+      "rula_scores": [
+        4.115,
+        3.894
+      ],
+      "hae_fractions": [
+        0.3229,
+        0.1489
+      ],
+      "mean_duration_s": 2.8,
+      "mean_rula": 4.005,
+      "mean_hae": 0.2359
+    },
+    "2a": {
+      "count": 2,
+      "durations_s": [
+        2.0,
+        1.5
+      ],
+      "rula_scores": [
+        5.383,
+        4.978
+      ],
+      "hae_fractions": [
+        1.0,
+        0.6667
+      ],
+      "mean_duration_s": 1.75,
+      "mean_rula": 5.181,
+      "mean_hae": 0.8334
+    },
+    "2b": {
+      "count": 2,
+      "durations_s": [
+        1.5,
+        1.267
+      ],
+      "rula_scores": [
+        5.178,
+        5.5
+      ],
+      "hae_fractions": [
+        1.0,
+        1.0
+      ],
+      "mean_duration_s": 1.383,
+      "mean_rula": 5.339,
+      "mean_hae": 1.0
+    },
+    "2c": {
+      "count": 2,
+      "durations_s": [
+        2.033,
+        1.3
+      ],
+      "rula_scores": [
+        5.147,
+        5.48
+      ],
+      "hae_fractions": [
+        1.0,
+        1.0
+      ],
+      "mean_duration_s": 1.667,
+      "mean_rula": 5.314,
+      "mean_hae": 1.0
+    },
+    "3a": {
+      "count": 2,
+      "durations_s": [
+        2.267,
+        1.233
+      ],
+      "rula_scores": [
+        5.324,
+        5.405
+      ],
+      "hae_fractions": [
+        1.0,
+        0.5946
+      ],
+      "mean_duration_s": 1.75,
+      "mean_rula": 5.364,
+      "mean_hae": 0.7973
+    },
+    "3b": {
+      "count": 2,
+      "durations_s": [
+        2.133,
+        1.333
+      ],
+      "rula_scores": [
+        5.406,
+        5.125
+      ],
+      "hae_fractions": [
+        1.0,
+        0.525
+      ],
+      "mean_duration_s": 1.733,
+      "mean_rula": 5.265,
+      "mean_hae": 0.7625
+    },
+    "3c": {
+      "count": 2,
+      "durations_s": [
+        2.0,
+        1.933
+      ],
+      "rula_scores": [
+        5.517,
+        5.138
+      ],
+      "hae_fractions": [
+        1.0,
+        0.5
+      ],
+      "mean_duration_s": 1.966,
+      "mean_rula": 5.328,
+      "mean_hae": 0.75
+    },
+    "4": {
+      "count": 2,
+      "durations_s": [
+        4.867,
+        3.9
+      ],
+      "rula_scores": [
+        5.24,
+        5.701
+      ],
+      "hae_fractions": [
+        1.0,
+        0.9317
+      ],
+      "mean_duration_s": 4.383,
+      "mean_rula": 5.47,
+      "mean_hae": 0.9658
+    },
+    "5": {
+      "count": 2,
+      "durations_s": [
+        3.767,
+        2.233
+      ],
+      "rula_scores": [
+        5.274,
+        5.085
+      ],
+      "hae_fractions": [
+        0.6726,
+        0.6102
+      ],
+      "mean_duration_s": 3.0,
+      "mean_rula": 5.179,
+      "mean_hae": 0.6414
+    },
+    "6": {
+      "count": 2,
+      "durations_s": [
+        2.133,
+        2.1
+      ],
+      "rula_scores": [
+        5.188,
+        5.118
+      ],
+      "hae_fractions": [
+        0.7656,
+        1.0
+      ],
+      "mean_duration_s": 2.117,
+      "mean_rula": 5.153,
+      "mean_hae": 0.8828
+    },
+    "7": {
+      "count": 2,
+      "durations_s": [
+        3.233,
+        2.1
+      ],
+      "rula_scores": [
+        5.317,
+        4.698
+      ],
+      "hae_fractions": [
+        0.9842,
+        0.4127
+      ],
+      "mean_duration_s": 2.667,
+      "mean_rula": 5.008,
+      "mean_hae": 0.6985
+    },
+    "8": {
+      "count": 2,
+      "durations_s": [
+        4.167,
+        3.8
+      ],
+      "rula_scores": [
+        5.348,
+        4.942
+      ],
+      "hae_fractions": [
+        0.9652,
+        0.9029
+      ],
+      "mean_duration_s": 3.983,
+      "mean_rula": 5.145,
+      "mean_hae": 0.9341
+    },
+    "9": {
+      "count": 2,
+      "durations_s": [
+        9.3,
+        12.6
+      ],
+      "rula_scores": [
+        5.098,
+        5.338
+      ],
+      "hae_fractions": [
+        0.7863,
+        0.9945
+      ],
+      "mean_duration_s": 10.95,
+      "mean_rula": 5.218,
+      "mean_hae": 0.8904
+    },
+    "10": {
+      "count": 2,
+      "durations_s": [
+        3.367,
+        3.467
+      ],
+      "rula_scores": [
+        5.228,
+        3.615
+      ],
+      "hae_fractions": [
+        0.7065,
+        0.2212
+      ],
+      "mean_duration_s": 3.417,
+      "mean_rula": 4.421,
+      "mean_hae": 0.4638
+    },
+    "11a": {
+      "count": 2,
+      "durations_s": [
+        5.833,
+        3.1
+      ],
+      "rula_scores": [
+        4.949,
+        4.988
+      ],
+      "hae_fractions": [
+        0.8291,
+        0.9765
+      ],
+      "mean_duration_s": 4.466,
+      "mean_rula": 4.969,
+      "mean_hae": 0.9028
+    },
+    "11b": {
+      "count": 2,
+      "durations_s": [
+        2.733,
+        2.6
+      ],
+      "rula_scores": [
+        4.79,
+        4.422
+      ],
+      "hae_fractions": [
+        0.6452,
+        0.4219
+      ],
+      "mean_duration_s": 2.667,
+      "mean_rula": 4.606,
+      "mean_hae": 0.5335
+    },
+    "12": {
+      "count": 2,
+      "durations_s": [
+        9.8,
+        7.633
+      ],
+      "rula_scores": [
+        5.541,
+        5.306
+      ],
+      "hae_fractions": [
+        0.9762,
+        0.9584
+      ],
+      "mean_duration_s": 8.716,
+      "mean_rula": 5.424,
+      "mean_hae": 0.9673
+    }
+  }
+}

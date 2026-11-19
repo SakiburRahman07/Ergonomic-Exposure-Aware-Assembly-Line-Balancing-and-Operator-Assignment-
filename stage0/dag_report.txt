@@ -1,0 +1,92 @@
+== operations (17): 1 2a 2b 2c 3a 3b 3c 4 5 6 7 8 9 10 11a 11b 12
+trials: 217
+
+== pairwise order frequency; non-100% pairs (i before j / 217):
+41 of 136 pairs are not fixed in all trials
+    1 vs   5 : 214 /   3
+    1 vs   6 : 214 /   3
+    1 vs   7 : 214 /   3
+    1 vs   8 : 215 /   2
+   2a vs   4 : 216 /   1
+   2a vs   5 : 213 /   4
+   2a vs   6 : 213 /   4
+   2a vs   7 : 214 /   3
+   2a vs   8 : 215 /   2
+   2b vs  3a : 172 /  45
+   2b vs   4 : 214 /   3
+   2b vs   5 : 213 /   4
+   2b vs   6 : 213 /   4
+   2b vs   7 : 214 /   3
+   2b vs   8 : 215 /   2
+   2c vs  3a : 171 /  46
+   2c vs  3b : 173 /  44
+   2c vs   4 : 213 /   4
+   2c vs   5 : 213 /   4
+   2c vs   6 : 213 /   4
+   2c vs   7 : 213 /   4
+   2c vs   8 : 215 /   2
+   3a vs   4 : 215 /   2
+   3a vs   5 : 213 /   4
+   3a vs   6 : 213 /   4
+   3a vs   7 : 214 /   3
+   3a vs   8 : 215 /   2
+   3b vs   4 : 213 /   4
+   3b vs   5 : 213 /   4
+   3b vs   6 : 213 /   4
+   3b vs   7 : 213 /   4
+   3b vs   8 : 215 /   2
+   3c vs   4 : 213 /   4
+   3c vs   5 : 213 /   4
+   3c vs   6 : 213 /   4
+   3c vs   7 : 213 /   4
+   3c vs   8 : 215 /   2
+    4 vs   5 : 212 /   5
+    4 vs   6 : 212 /   5
+    4 vs   7 : 213 /   4
+    4 vs   8 : 214 /   3
+
+== DAG by agreement threshold (precedence kept only if i before j in >= threshold of trials)
+100% {'threshold': 217, 'relation_pairs': 95, 'hasse_edges': 19, 'acyclic': True, 'n_downsets': 110, 'feasible_assignments_6': 1075032, 'trials_violating': 0}
+99% {'threshold': 215, 'relation_pairs': 104, 'hasse_edges': 19, 'acyclic': True, 'n_downsets': 75, 'feasible_assignments_6': 422057, 'trials_violating': 3}
+97% {'threshold': 211, 'relation_pairs': 133, 'hasse_edges': 18, 'acyclic': True, 'n_downsets': 21, 'feasible_assignments_6': 8827, 'trials_violating': 6}
+95% {'threshold': 207, 'relation_pairs': 133, 'hasse_edges': 18, 'acyclic': True, 'n_downsets': 21, 'feasible_assignments_6': 8827, 'trials_violating': 6}
+(x 6! = 720 operator-to-station permutations for the total allocation count; 100% DAG: 1075032 x 720 = 774023040)
+Original 12-chain model: C(11,5) x 720 = 332640
+DP transitions (downset pairs, 100% DAG): 2995 ; downsets: 110
+
+== Hasse diagram of the 100%% DAG ('i -> j' = i must precede j, transitive reduction):
+  1 -> 2a
+  1 -> 4
+  2a -> 2b
+  2a -> 3a
+  2b -> 2c
+  2b -> 3b
+  2c -> 3c
+  3a -> 3b
+  3b -> 3c
+  3c -> 9
+  4 -> 9
+  5 -> 6
+  6 -> 7
+  7 -> 8
+  8 -> 9
+  9 -> 10
+  10 -> 11a
+  11a -> 11b
+  11b -> 12
+sources: ['1', '5']
+sinks: ['12']
+
+Trials violating the 100% DAG: 0 (must be 0 by construction)
+distinct orderings: 8 - all satisfy the DAG: True
+
+== don't-care (action 0) segments
+count 435 | leading: 194 | trailing: 215 | interior: 26 | adjacent to another 0-segment: 0
+duration s: mean 1.53 sd 1.10 median 1.20 p90 3.03 max 6.00 total 664 s
+  leading  n=194 mean 1.14 median 1.07 p90 1.82 max 5.10 sum 221 s
+  trailing n=215 mean 1.83 median 1.50 p90 3.63 max 5.90 sum 394 s
+  interior n= 26 mean 1.92 median 1.38 p90 4.13 max 6.00 sum 50 s
+share of total labelled time: don't-care 3.1%, operations 96.9%
+trials with 0/1/2/3+ transition segments: [0, 24, 172] 21
+most common interior (previous op -> next op) positions: [(('4', '5'), 6), (('3c', '4'), 3), (('8', '9'), 3), (('11b', '12'), 2), (('8', '1'), 2), (('2a', '2b'), 1), (('3c', '9'), 1), (('7', '8'), 1)]
+by preceding op (n, mean s): {'12': (215, 1.83), '4': (8, 1.71), '8': (5, 3.66), '3c': (4, 1.26), '11b': (2, 1.77), '2a': (1, 1.07), '7': (1, 1.0), '6': (1, 0.9)}

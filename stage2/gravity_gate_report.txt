@@ -1,0 +1,18 @@
+G1': 217 npz loaded; shapes/present-counts/manifest consistent for all: True; inconsistent trials: []
+   label rows 642268 = frames present 638378 + absent 3890  (of the absent, ambiguous = 3)
+G1' PASS
+
+G8' per camera (trial-level medians; a trial contributes if it has >= 5 valid leading frames)
+  camera 000099302712: 111 trials (87 with a usable leading segment)
+     alpha=11  leading trunk flexion median  -1.5 deg (p5  -6.3, p95  +3.5) | leading lateral median  +1.2 | working flexion median +13.5, working lateral median  +3.6
+     alpha=17  leading trunk flexion median  -7.5 deg (p5 -12.3, p95  -2.5) | leading lateral median  +1.2 | working flexion median  +7.5, working lateral median  +3.6
+     alpha=23  leading trunk flexion median -13.5 deg (p5 -18.3, p95  -8.5) | leading lateral median  +1.3 | working flexion median  +1.5, working lateral median  +3.6
+  camera 000124702712: 106 trials (106 with a usable leading segment)
+     alpha=11  leading trunk flexion median +13.2 deg (p5  +7.4, p95 +20.5) | leading lateral median  +1.0 | working flexion median +26.4, working lateral median  +3.8
+     alpha=17  leading trunk flexion median  +7.2 deg (p5  +1.4, p95 +14.5) | leading lateral median  +0.9 | working flexion median +20.4, working lateral median  +3.7
+     alpha=23  leading trunk flexion median  +1.2 deg (p5  -4.6, p95  +8.5) | leading lateral median  +0.9 | working flexion median +14.4, working lateral median  +3.5
+  camera 000099302712: |median| <= 10 deg: True (median -7.50)
+  camera 000124702712: |median| <= 10 deg: True (median +7.18)
+  camera difference 14.68 deg (<= 6.0 required)
+G8' per-camera tilt check: FAIL
+  lateral (roll-sensitive) medians at alpha=17: 000099302712 +1.2 deg, 000124702712 +0.9 deg  -> trunk side-bend flagged roll-uncorrected

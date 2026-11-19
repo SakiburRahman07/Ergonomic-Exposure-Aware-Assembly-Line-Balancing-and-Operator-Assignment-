@@ -1,0 +1,21 @@
+\begin{table*}[t]
+\centering
+\caption{Optimization and Discrete-Event Simulation Outcomes with Owen (2007) Pigeonhole Bootstrap Inference Across 1,000 Crews}
+\label{tab:method_comparison}
+\small
+\begin{tabular}{lcccccc}
+\hline
+\textbf{Balancing Method} & \textbf{Train $C_{\max}$ [s]} & \textbf{Throughput [jobs/s]} & \textbf{$\Delta X$ [\%]} & \textbf{Held-Out $E_{\max}$} & \textbf{$\Delta E_{\max}$ [95\% Pigeonhole CI]} & \textbf{HAE [\%]} \\
+\hline
+Min-$C_{\max}$ Baseline (Deterministic) & 13.72 & 0.0530 & --- & 5.136 & --- & 76.7\% \\
+Workload Smoothing & 15.63 & 0.0508 & -1.70\% & 5.150 & +0.014 [-0.120, 0.167] & 77.4\% \\
+M3($\epsilon=0.00$): Ergo with strict $C_{\max}$ & 13.72 & 0.0527 & +0.17\% & 5.064 & -0.073 [-0.209, 0.011] & 73.4\% \\
+M3($\epsilon=0.05$): Ergo with 5\% slack & 13.97 & 0.0520 & -0.03\% & 4.972 & -0.164 [-0.353, -0.014] & 69.6\% \\
+\textbf{M3($\epsilon=0.10$): Proposed Policy (10\% slack)} & \textbf{14.36} & \textbf{0.0511} & \textbf{-0.91\%} & \textbf{4.929} & \textbf{-0.207 [-0.434, -0.041]} & \textbf{68.3\%} \\
+M3($\epsilon=0.20$): Ergo with 20\% slack & 15.36 & 0.0488 & -4.29\% & 4.853 & -0.283 [-0.532, -0.074] & 65.9\% \\
+\hline
+\multicolumn{7}{l}{\footnotesize \textit{Inference:} Primary comparison M3(0.10) vs M1: $\Delta E_{\max} = -0.207$ (95\% CI: $[-0.434, -0.041]$, $B=2,000$).} \\
+\multicolumn{7}{l}{\footnotesize Naive crew bootstrap CI is $[-0.227, -0.187]$ (ratio 9.83x); Degeneracy rate: 0.024\%; Median positively weighted crews: 45 (threshold $\ge 30$).} \\
+\multicolumn{7}{l}{\footnotesize Supplementary operator-level Wilcoxon signed-rank test: $W=0.0$, $p=5.96 \times 10^{-8}$ ($N=25$).} \\
+\end{tabular}
+\end{table*}

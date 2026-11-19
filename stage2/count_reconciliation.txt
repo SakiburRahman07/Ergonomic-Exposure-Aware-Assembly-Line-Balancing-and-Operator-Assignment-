@@ -1,0 +1,17 @@
+COUNT RECONCILIATION (computed from labels + manifest + npz; verified by src/01_gravity_gate.py G1')
+labelled frames (rows of Labels.txt, all 217 trials)              : 642268
+   of which action 0 (don't care)                                  : 19935
+   of which operation frames (action 1-12)                         : 622333
+skeleton files on the server (one TXT per frame), all trials       : 639571
+   of which index >= number of label rows (after last label)       : 1190  (unused, no label)
+   of which unusable: two skeletons share one body ID (ambiguous)  : 3
+   of which stored as present frames (inside the label range)      : 638378
+check: files = present + beyond + ambiguous  : 639571 = 638378 + 1190 + 3 -> True
+check: label rows = present + absent         : 642268 = 638378 + 3890 -> True
+absent label rows = no skeleton file (3887) + ambiguous (3) = 3890
+absent among operation frames: 3847 of 622333 = 0.62%
+absent overall: 3890 of 642268 = 0.61%
+
+Where the '~934,000' came from: it was MY error. In the 23:05 status message I wrote 'about 0.4% of the 934k frames'; no such total exists.
+The correct denominator is 642,268 label rows (0.61% absent). The earlier summary sentence '642,268 per-frame files' was also imprecise:
+642,268 is the number of LABELLED FRAMES; the server holds 639,571 skeleton files (fewer, because some frames have no file, and some are ambiguous).
