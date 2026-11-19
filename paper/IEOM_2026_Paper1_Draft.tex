@@ -23,7 +23,7 @@ IEOM Bangladesh 2026 Technical Conference Paper}
 \maketitle
 
 \begin{abstract}
-Manual assembly lines frequently subject workers to sustained non-neutral body postures, contributing to cumulative musculoskeletal fatigue and injury risks. Conventional assembly line balancing formulations minimize cycle time or level total station processing times without addressing worker-specific posture exposures. This research establishes an empirical, data-driven optimization and simulation pipeline combining 3D skeletal kinematic analysis from the HA4M dataset (217 trials, 642,268 frames) with exact dynamic programming and discrete-event simulation. Using a deterministic 60/40 train/held-out split with zero leakage, we extract the assembly precedence directed acyclic graph (22 Hasse edges, 75 order ideals, 401,307 feasible station mappings). We evaluate deterministic cycle-time minimization ($M1$), workload smoothing ($M2$), and joint posture-aware balancing and assignment ($M3(\epsilon)$) across 1,000 distinct 6-operator crews sampled from 25 eligible operators. Held-out evaluation (posture analytically, throughput by trace-driven SimPy simulation with common random numbers) shows that the pre-specified policy $M3(\epsilon=0.10)$ lowers peak posture exposure by $\Delta E_{\max} = -0.207$ RULA points (95\% operator-level pigeonhole bootstrap CI: $[-0.434, -0.041]$, $B=2,000$; about 0.73 SD of crew-level $E_{\max}$). Exposure falls in 65\% of crews and rises in 20\%. The throughput change is $-3.5\%$ (95\% CI $[-13.7\%, +7.3\%]$), so a loss above 10\% cannot be excluded, and the reduction in time at RULA $\ge 5$ ($-3.5$ pp pooled, CI $[-8.3, +0.6]$; $-8.3$ pp at the worst station, CI $[-20.0, +0.1]$) is not statistically distinguishable from zero. Workload smoothing shows no detectable benefit, as sum-of-squares ($M2$: $+0.014$, CI $[-0.120, +0.167]$) or near-exact variance minimization ($+0.001$, CI $[-0.150, +0.167]$). Ablations show that the gain requires the joint decision (operator matching only $-0.051$; task partition only $-0.037$; shuffled exposure $-0.010$). The effect replicates under six splits and two precedence graphs ($-0.186$ to $-0.233$) and 82\% survives camera neutralization, but camera and operator group are fully confounded in HA4M. Holm-adjusted $p=0.08$ across the $\epsilon$ sweep, so only the pre-specified $M3(0.10)$ contrast is confirmatory.
+Manual assembly lines frequently subject workers to sustained non-neutral body postures, contributing to cumulative musculoskeletal fatigue and injury risks. Conventional assembly line balancing formulations minimize cycle time or level total station processing times without addressing worker-specific posture exposures. This research establishes an empirical, data-driven optimization and simulation pipeline combining 3D skeletal kinematic analysis from the HA4M dataset (217 trials, 642,268 frames) with exact dynamic programming and discrete-event simulation. Using a deterministic 60/40 train/held-out split with zero leakage, we extract the assembly precedence directed acyclic graph (22 Hasse edges, 75 order ideals, 401,307 feasible station mappings). We evaluate deterministic cycle-time minimization ($M1$), workload smoothing ($M2$), and joint posture-aware balancing and assignment ($M3(\epsilon)$) across 1,000 distinct 6-operator crews sampled from 25 eligible operators. The pre-specified policy $M3(\epsilon=0.10)$ lowers held-out peak station exposure by $\Delta E_{\max} = -0.207$ RULA points (95\% operator-level pigeonhole bootstrap CI $[-0.434, -0.041]$; 1,000 crews), improving 65\% of crews and worsening 20\%; workload smoothing shows no detectable benefit ($+0.014$; exact variance minimization $+0.001$). Ablations show that the gain needs the joint decision (operator matching only $-0.051$, task partition only $-0.037$, shuffled-exposure placebo $-0.010$). A posture-dose objective $M4$ and a 10-split cross-fit (3,000 crews) were designed afterwards and are post-hoc: $M4(0.05)$ lowers the share of time at RULA $\ge 5$ by 4.4 pp (CI $[-6.5, -2.4]$) at a simulated throughput change of $-4.0\%$ (CI $[-9.4\%, +1.1\%]$), and $M4(0.10)$ by 6.4 pp at $-7.1\%$ (CI $[-13.4\%, -1.0\%]$), roughly 1 pp per 1\% of throughput. Re-scoring all trials from raw skeletons under relaxed assumptions keeps $\Delta E_{\max}$ negative with CI excluding zero in four of five declared variants and a 17--23\% relative reduction in time at RULA $\ge 5$. Camera and operator group are confounded in HA4M, and the exposure measure (posture-only Kinect RULA) is not validated against expert ratings.
 \end{abstract}
 
 \section{Introduction}
@@ -62,11 +62,12 @@ Let $M=6$ stations and $K=6$ assigned workers from a crew $c \subset \mathcal{A}
 T_m &= \sum_{w \in S_m} t[w, \pi(m)] \\
 E_m &= \frac{\sum_{w \in S_m} t[w, \pi(m)] E[w, \pi(m)]}{T_m}
 \end{align}
-Three models are optimized:
+Four models are optimized ($M4$ was added post-hoc):
 \begin{itemize}
     \item \textbf{M1 (Min Cycle Time):} $\min C_{\max} = \max_m T_m$.
     \item \textbf{M2 (Workload Smoothing):} $\min \sum_{m=1}^6 T_m^2$.
     \item \textbf{M3($\epsilon$) (Ergo Balancing):} $\min E_{\max} = \max_m E_m$ subject to $C_{\max} \le (1+\epsilon) C_{\max}^*(M1)$.
+    \item \textbf{M4($\epsilon$) (Posture-Dose, post-hoc):} $\min \sum_m [(E_m/E_1)^8 + d_m/(D_1/6)]$ with $d_m=\sum_{w\in S_m} t\,h$ (seconds at RULA $\ge 5$), subject to the same cap; $E_1,D_1$ are the training peak exposure and dose of the crew's $M1$ allocation.
 \end{itemize}
 
 \subsection{Exact Layered Dynamic Programming}
@@ -142,13 +143,56 @@ All rows below are held-out, 1,000 crews, operator pigeonhole 95\% CI. Sensitivi
     \item Throughput under common random numbers is identical for $B=1,2,5$: $-3.52\%$ $[-13.67\%, +7.26\%]$ for $M3(0.10)$.
 \end{itemize}
 
+\subsection{Posture-Dose Objective M4 and the Exposure--Throughput Frontier (post-hoc)}
+Cross-fit over 10 trial-level splits (3,000 crews, common random numbers); $\Delta$ vs $M1$ with operator-pigeonhole 95\% CIs.
+\begin{table*}[t]
+\centering
+\caption{M1--M4 comparison. Time at RULA $\ge 5$ is the pooled share over stations.}
+\label{tab:m4}
+\small
+\begin{tabular}{lccccccc}
+\toprule
+\textbf{Method} & \textbf{$E_{\max}$} & \textbf{$\Delta E_{\max}$} & \textbf{$\Delta$ dose [s]} & \textbf{$\Delta$ time RULA$\ge5$ [pp]} & \textbf{$\Delta$ throughput} & \textbf{Helped/harmed} \\
+\midrule
+M1 & 5.077 & --- & --- & --- & --- & --- \\
+M2 & 5.103 & +0.026 [-0.067, +0.131] & -1.15 [-2.89, +0.87] & +0.33 [-1.63, +2.39] & -5.6\% [-12.5, +2.1] & 35/43\% \\
+M3(0.10) & 4.888 & -0.189 [-0.324, -0.079] & -2.00 [-4.31, +0.11] & -3.34 [-5.90, -0.96] & -4.6\% [-11.0, +1.5] & 64/20\% \\
+M4(0.05) & 4.946 & -0.131 [-0.242, -0.034] & -2.84 [-4.71, -1.08] & -4.44 [-6.51, -2.44] & -4.0\% [-9.4, +1.1] & 57/23\% \\
+M4(0.10) & 4.888 & -0.189 [-0.322, -0.075] & -4.22 [-6.39, -2.19] & -6.43 [-9.02, -4.05] & -7.1\% [-13.4, -1.0] & 65/22\% \\
+\bottomrule
+\end{tabular}
+\end{table*}
+Zero slack gives a small gain (time at RULA $\ge 5$ $-1.8$ pp, CI $[-3.3,-0.6]$; throughput $-1.8\%$, CI $[-5.3,+1.1]$); beyond that exposure falls by roughly 1 pp per 1\% of throughput. A variance-aware cycle cap (mean + 1 SD) did not help (baseline throughput $-3.6\%$, CI $[-9.2,+2.3]$; $M4$ cost more), which we attribute to the 1--2 held-out instances per operator and task.
+
+\subsection{Robustness to Scoring Assumptions}
+Re-scoring all 217 trials from raw skeletons with the original settings reproduces the stored table exactly. Variants and the success criterion were declared before running (1,000 crews).
+\begin{table}[t]
+\centering
+\caption{Scoring-assumption robustness.}
+\label{tab:scoring}
+\scriptsize
+\begin{tabular}{p{2.4cm}ccc}
+\toprule
+\textbf{Variant} & \textbf{$M1$ time RULA$\ge5$} & \textbf{$\Delta E_{\max}$ $M3(0.10)$} & \textbf{$M4(0.10)$ rel.} \\
+\midrule
+Original & 41.1\% & -0.207 [-0.432,-0.039] & -17.1\% \\
+No muscle-use term & 7.6\% & -0.153 [-0.304,-0.038] & -20.0\% \\
+Neck offset removed & 35.2\% & -0.305 [-0.629,-0.075] & -18.2\% \\
+Mean of sides & 41.1\% & -0.139 [-0.365,+0.048] & -17.6\% \\
+Central 60\% only & 40.5\% & -0.228 [-0.448,-0.049] & -19.3\% \\
+All three fixes & 10.3\% & -0.209 [-0.391,-0.054] & -22.6\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+The criterion is met in four of five declared variants (mean-of-sides: estimate negative, CI includes zero). The fixed muscle-use +1 term makes the lowest action level impossible and inflates absolute shares; relative reductions are stable at 17--23\%.
+
 \section{Discussion and Limitations}
 Neither sum-of-squares smoothing nor near-exact variance minimization changed peak exposure, as expected since neither objective contains posture. A possible mechanism---that duration balancing co-locates several short high-strain precision tasks while joint balancing separates them---was not tested. The ablations indicate that the benefit requires changing the task partition and the operator assignment together.
 
-\textbf{Limitations:} (1) The line is a simulation built from laboratory trials in which one operator performs the whole assembly; precedence is learned from observed order. (2) Pigeonhole validity is empirical (additive and pairwise-interaction cases calibrated to this study), not proven in general. (3) Every operator used one of two cameras, so camera and operator group are confounded; the smaller camera group (9 operators) shows no benefit. (4) Exposure is posture-only Kinect RULA with fixed unobservable terms, not validated against expert or marker-based ratings; a 0.207-point shift of an ordinal mean has no established clinical meaning. (5) Cells rest on a median of 3 training and 1--2 held-out instances. (6) Only the $M3(0.10)$ versus $M1$ contrast was pre-specified; all other analyses are post-hoc. (7) The duration-exposure association ($\beta = -0.0577$) is observational and may partly reflect segmentation dilution.
+\textbf{Limitations:} (1) The line is a simulation built from laboratory trials in which one operator performs the whole assembly; precedence is learned from observed order. (2) Pigeonhole validity is empirical (additive and pairwise-interaction cases calibrated to this study), not proven in general. (3) Every operator used one of two cameras, so camera and operator group are confounded; the smaller camera group (9 operators) shows no benefit. (4) Exposure is posture-only Kinect RULA with fixed unobservable terms, not validated against expert or marker-based ratings; a 0.207-point shift of an ordinal mean has no established clinical meaning. (5) Cells rest on a median of 3 training and 1--2 held-out instances. (6) Only the $M3(0.10)$ versus $M1$ contrast was pre-specified; $M4$, the cross-fit and all other analyses are post-hoc. (6b) The muscle-use +1 assumption inflates absolute exposure shares; only differences and relative reductions are interpretable. (7) The duration-exposure association ($\beta = -0.0577$) is observational and may partly reflect segmentation dilution.
 
 \section{Conclusion}
-We combined 3D skeletal posture tracking, exact dynamic programming and discrete-event simulation for joint assembly line balancing and operator assignment. On 217 HA4M trials and 1,000 crews, the pre-specified policy $M3(0.10)$ reduced held-out peak station exposure by 0.207 RULA points (95\% CI $[-0.434, -0.041]$), helping 65\% of crews and harming 20\%, with an estimated throughput change of $-3.5\%$ (CI $[-13.7\%, +7.3\%]$); the effect on time at RULA $\ge 5$ is directionally consistent but not distinguishable from zero. Smoothing alone gave no detectable benefit. The effect replicated across splits and precedence graphs and was largely retained after camera neutralization, but camera and operator group are confounded, exposure is posture-only Kinect RULA, and the line is simulated; the result is a proof of concept, not evidence of injury reduction. Future work: crossing operators over cameras, validating the exposure measure, and testing on a physical line.
+The pre-specified policy $M3(0.10)$ reduced held-out peak station exposure by 0.207 RULA points (95\% CI $[-0.434, -0.041]$), benefiting 65\% of 1,000 crews and harming 20\%, while workload smoothing showed no detectable benefit. A post-hoc posture-dose objective ($M4$) reduced time at RULA $\ge 5$ by 4.4 pp at about 4\% estimated throughput change (zero in the CI) and by 6.4 pp at about 7\% (zero excluded), a roughly one-for-one trade-off that held across ten splits and, in relative terms (17--23\%), across relaxed scoring assumptions. Because camera and operator group are confounded, exposure is posture-only Kinect RULA not validated against experts, and the line is simulated from laboratory trials, this is a proof of concept for the method, not evidence of injury reduction. Future work: crossing operators over cameras, expert validation of the exposure measure, pre-registering $M4$ on new data, and a physical pilot line.
 
 \begin{thebibliography}{10}
 \bibitem{scholl1999} A. Scholl, \emph{Balancing and Sequencing of Assembly Lines}. Physica-Verlag, 1999.

@@ -38,6 +38,9 @@ Manual assembly lines frequently subject human workers to severe, sustained non-
 5. **Camera confound is mitigated, not removed.** Camera-neutralized exposure: $-0.169$ (CI $[-0.375, -0.019]$). Within the 16-operator camera: $-0.280$ (CI $[-0.601, +0.001]$); within the 9-operator camera: $+0.089$ (inconclusive). Every operator used one camera, so camera and operator group cannot be separated in HA4M.
 6. **Inference.** The pigeonhole bootstrap was validated on the original additive DGP (94.4% coverage; naive 10.7%) and on an extended DGP calibrated to this study with operator interactions (96--99% coverage, i.e. conservative).
 
+7. **Post-hoc M4 (posture-dose) and the frontier** (10-split cross-fit, 3,000 crews, common random numbers; full table in `results/stage8_v4/final_method_table.csv` and paper Table 4): M4(0.05): time at RULA $\ge 5$ $-4.4$ pp [$-6.5$, $-2.4$], throughput $-4.0\%$ [$-9.4$, $+1.1$]; M4(0.10): $-6.4$ pp, throughput $-7.1\%$ [$-13.4$, $-1.0$]; roughly 1 pp per 1% throughput. A variance-aware cycle cap did not help (negative result).
+8. **Scoring robustness** (raw-skeleton re-scoring reproduces v3 exactly; `results/stage9_measurement/`): $\Delta E_{\max}$ stays negative with CI excluding 0 in 4 of 5 declared variants (mean-of-sides fails); relative reduction in time at RULA $\ge 5$ is 17--23% in all. Absolute levels are inflated by the muscle-use +1 assumption.
+
 **Main limitations:** posture-only Kinect RULA not validated against expert/marker-based ratings; ordinal-mean intensity, not dose; constructed line from single-operator lab trials; precedence learned from observed order; very small per-cell samples; v4 analyses are post-hoc. Gate G8' was failed before calibration and is treated as a documented conditional choice. The "42/42 audit" in `tests/audit_manuscript_numbers.py` checks that numbers appear in the text; value-level checks against the result files are in `tests/audit_v4_numbers.py`.
 
 ---
