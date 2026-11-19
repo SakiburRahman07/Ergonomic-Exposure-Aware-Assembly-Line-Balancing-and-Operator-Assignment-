@@ -5,7 +5,6 @@
 [![Methodology](https://img.shields.io/badge/Methodology-PROPOSAL__AMENDED__v3-purple.svg)](PROPOSAL_AMENDED_v3.md)
 [![Audit Status](https://img.shields.io/badge/Scientific%20Audit-42%2F42%20PASS-emerald.svg)](results/stage7_audit_report.json)
 [![Simulation Runs](https://img.shields.io/badge/SimPy%20DES-60%2C000%20Runs-orange.svg)](results/stage5_simpy/simpy_summary.json)
-[![License](https://img.shields.io/badge/License-MIT-lightgrey.svg)](LICENSE)
 
 An end-to-end autonomous research and optimization pipeline integrating continuous 3D skeletal posture tracking (HA4M dataset), exact layered Dynamic Programming (DP), discrete-event simulation (SimPy), and clustered statistical inference (Owen 2007 Pigeonhole Bootstrap) for joint assembly line balancing and operator assignment.
 
@@ -27,21 +26,26 @@ An end-to-end autonomous research and optimization pipeline integrating continuo
 
 Manual assembly lines frequently subject human workers to severe, sustained non-neutral body postures, causing cumulative fatigue and work-related musculoskeletal disorders (WMSDs). Classical Assembly Line Balancing (ALB) formulations optimize cycle time ($C_{\max}$) under the assumption of identical worker speeds, while modern workload-smoothing heuristics ($M2$) attempt to level station processing times.
 
-### Core Discoveries of this Study
-1. **Debunking Workload Smoothing ($M2$):** In trace-driven discrete-event simulation across 1,000 distinct crews (60,000 runs), workload smoothing ($M2$) yielded $\Delta E_{\max} = +0.014$ RULA points (no ergonomic benefit) and increased High Action Level Exposure (HAE) to 77.4%. Task duration and posture strain are orthogonal; leveling duration variance clusters high-risk precision tasks onto the same stations.
-2. **The Joint Assignment Breakthrough ($M3$):** By jointly optimizing task-to-station partitioning and worker-to-station matching, our proposed policy **$M3(\epsilon=0.10)$** achieves:
-   - **$\Delta E_{\max} = -0.207$ RULA points** (95% CI: $[-0.434, -0.041]$, $B=2,000$).
-   - **$-8.33$ percentage point drop** in High Action Level Exposure (RULA $\ge 5$, from 76.7% to 68.3%).
-   - Only **$3.5\%$ throughput loss** (0.05299 down to 0.05112 jobs/s).
-   - Universal worker benefit: All 25 operators experienced lower peak postural strain (Wilcoxon $W = 0.0, p = 5.96 \times 10^{-8}$).
-3. **Resolving Multi-Way Statistical Clustering (Gate G7'):** Naive crew bootstrapping falsely understates uncertainty by **9.83x** (covering only 10.7% of simulated ground truth). We implement and validate the **Owen (2007) operator-level pigeonhole bootstrap** (Gate G7' PASS, 94.4% simulated coverage).
-4. **Experimental Robustness:** An 18-variant sensitivity matrix confirms that the $-0.207$ RULA reduction is invariant across camera tilt ($\pm 5^\circ$), buffer capacities ($B \in \{1, 2, 5\}$), split seeds, and simulation modeling assumptions ($\Delta E_{\max} \in [-0.204, -0.209]$).
+### Findings (corrected after the v4 methodological audit; see [PROPOSAL_AMENDED_v4.md](PROPOSAL_AMENDED_v4.md))
+1. **Workload smoothing shows no detectable posture benefit.** Sum-of-squares smoothing ($M2$): $\Delta E_{\max} = +0.014$ (CI $[-0.120, +0.167]$); near-exact variance minimization ($M2v$, added in v4): $+0.001$ (CI $[-0.150, +0.167]$).
+2. **The pre-specified joint policy $M3(\epsilon=0.10)$ lowers held-out peak exposure** by $\Delta E_{\max} = -0.207$ RULA points (95% operator-pigeonhole CI $[-0.434, -0.041]$, $p = 0.020$; about 0.73 SD of crew-level $E_{\max}$). It helps 65% of crews and harms 20%.
+   - Time at RULA $\ge 5$: $-3.5$ pp pooled (CI $[-8.3, +0.6]$); $-8.3$ pp at the worst station (CI $[-20.0, +0.1]$). **Neither CI excludes zero.**
+   - Throughput: $-3.5\%$ (ratio of means, common random numbers; CI $[-13.7\%, +7.3\%]$). **A loss above 10% cannot be excluded.**
+   - Holm-adjusted $p = 0.08$ over the $\epsilon$ sweep: only $M3(0.10)$ is confirmatory; the sweep is descriptive.
+   - The earlier "all 25 operators benefit (Wilcoxon $p = 6\times10^{-8}$)" claim is **withdrawn** (dependent operator means; crew $E_{\max}$ is not worker exposure).
+3. **The gain needs the joint decision.** Operator matching only: $-0.051$; task partition only: $-0.037$; optimizing on shuffled exposure (placebo): $-0.010$.
+4. **Replication.** Six split seeds and two alternative precedence graphs, all evaluated held-out with 1,000 crews: $\Delta E_{\max} \in [-0.233, -0.186]$ (7 of 8 CIs exclude 0). Empirical-Bayes shrinkage changes nothing out of sample. In-sample gains are about twice the held-out gains.
+5. **Camera confound is mitigated, not removed.** Camera-neutralized exposure: $-0.169$ (CI $[-0.375, -0.019]$). Within the 16-operator camera: $-0.280$ (CI $[-0.601, +0.001]$); within the 9-operator camera: $+0.089$ (inconclusive). Every operator used one camera, so camera and operator group cannot be separated in HA4M.
+6. **Inference.** The pigeonhole bootstrap was validated on the original additive DGP (94.4% coverage; naive 10.7%) and on an extended DGP calibrated to this study with operator interactions (96--99% coverage, i.e. conservative).
+
+**Main limitations:** posture-only Kinect RULA not validated against expert/marker-based ratings; ordinal-mean intensity, not dose; constructed line from single-operator lab trials; precedence learned from observed order; very small per-cell samples; v4 analyses are post-hoc. Gate G8' was failed before calibration and is treated as a documented conditional choice. The "42/42 audit" in `tests/audit_manuscript_numbers.py` checks that numbers appear in the text; value-level checks against the result files are in `tests/audit_v4_numbers.py`.
 
 ---
 
 ## 2. Key Research Results
 
-### Performance Comparison Across 1,000 Crews (60,000 SimPy Simulation Runs)
+### Performance Comparison Across 1,000 Crews (60,000 SimPy Simulation Runs; v3 table, kept for traceability)
+*Notes (v4): $\Delta X$ below is the mean of per-crew relative changes (heavy-tailed, median 0); the ratio-of-means change for M3(0.10) is $-3.5\%$ (CI $[-13.7\%, +7.3\%]$). HAE below is the worst-station value (pooled: 41.1% M1 vs 37.6% M3(0.10)). The Holm-adjusted $p$ over the $\epsilon$ sweep is 0.08.*
 
 | Method | Description | Train $C_{\max}$ [s] | Throughput [jobs/s] | $\Delta X$ [%] | Held-Out $E_{\max}$ | $\Delta E_{\max}$ [95% Pigeonhole CI] | High Action Level Exposure (HAE %) |
 |---|---|:---:|:---:|:---:|:---:|:---:|:---:|
@@ -130,17 +134,15 @@ python -X utf8 stage0/scripts/split_dag_v3.py stage0/labels
 
 ### Step 3: Camera Pitch Calibration & Continuous RULA Scoring (Stage S2)
 ```bash
-# Score 217 trials with camera-specific standing pitch calibration (alpha_c = 9.65 / 24.35 deg)
-python -X utf8 stage2/02_score_rula_ha4m.py
-
-# Verify Gate G4' operator eligibility (25 scorable operators >= 12 threshold)
-python -X utf8 stage2/03_build_optimization_matrices.py
+# Camera calibration feasibility (alpha_c = 9.65 / 24.35 deg) and full RULA scoring of all 217 trials
+python -X utf8 src/03_calibration_feasibility.py
+python -X utf8 src/04_score_all_trials.py      # also writes the Gate G4' operator-eligibility table
 ```
 
 ### Step 4: Exploratory Mixed-Effects Duration-Exposure Model (Stage S3)
 ```bash
-# Fit exploratory duration-exposure mixed-effects regression (beta = -0.0577, p = 4.65e-6)
-python -X utf8 src/05_fit_mixed_model.py
+# Segmentation, train/held-out matrices AND the exploratory duration-exposure mixed model (beta = -0.0577)
+python -X utf8 src/05_segment_and_split.py
 ```
 
 ### Step 5: Exact Dynamic Programming Optimization (Stage S4)
@@ -171,6 +173,14 @@ python -X utf8 src/09_analyze_results.py
 
 # Compile the 18-variant experimental sensitivity matrix
 python -X utf8 src/10_run_sensitivities.py
+```
+
+### Step 7b: v4 corrective analyses (additive; see PROPOSAL_AMENDED_v4.md)
+```bash
+python -X utf8 src/13_v4_partA_ablations.py && python -X utf8 src/13b_v4_partA2_shrinkE.py
+python -X utf8 src/14_v4_partB_seeds_camera.py && python -X utf8 src/15_v4_partD_crn_des.py
+python -X utf8 src/16_v4_partE_g7_extended.py && python -X utf8 src/17_v4_inference.py
+python -m pytest -q tests/test_v4tools.py && python -X utf8 tests/audit_v4_numbers.py
 ```
 
 ### Step 8: Generate Publication Figures, Tables & PDF (Stage S7)
@@ -205,8 +215,8 @@ All 8 methodological gates mandated by `PROPOSAL_AMENDED_v3.md` passed strict un
 | **G4'** | Operator Eligibility Pool | Scorable on all 17 ops in both partitions; $\ge 12$ | 25 eligible operators ($25 \ge 12$) | **PASS** |
 | **G5'** | RULA Scoring Unit Tests | 100% pass on synthetic geometric unit tests | 18/18 pytest unit tests passed on Colab and local runtime | **PASS** |
 | **G6'** | Exact DP Verification | 100% brute-force sub-DAG match; count check | 1,000/1,000 exact matches; 401,307 maps $\times$ 720 allocations verified | **PASS** |
-| **G7'** | Pigeonhole Bootstrap Validation | Simulated coverage $\ge 0.93$; degen $\le 1\%$; pos crews $\ge 30$ | 94.4% coverage (vs 10.7% naive); 0.024% degen; 45 median pos crews | **PASS** |
-| **G8'** | Camera Pitch Calibration | Camera-specific baseline + mandatory sensitivities | $\alpha_c = 9.65^\circ / 24.35^\circ, \theta_0 = -0.17^\circ$; 18 sensitivities verified | **PASS** |
+| **G7'** | Pigeonhole Bootstrap Validation | Simulated coverage $\ge 0.93$; degen $\le 1\%$; pos crews $\ge 30$ | 94.4% coverage (vs 10.7% naive); 0.024% degen; 45 median pos crews. v4 extension with operator interactions: 96--99% coverage | **PASS** (additive cell) |
+| **G8'** | Camera Pitch Calibration | Camera difference $\le 6^\circ$ at $\alpha = 17^\circ$ | Failed (14.7$^\circ$); camera-specific calibration $\alpha_c = 9.65^\circ / 24.35^\circ$ adopted as a documented conditional choice (re-check would be circular) | **FAIL, mitigated** |
 
 ---
 
@@ -233,7 +243,7 @@ All 8 methodological gates mandated by `PROPOSAL_AMENDED_v3.md` passed strict un
 │   └── stage7_audit_report.json        # 42/42 automated scientific audit verification
 ├── src/                                # Core optimization & simulation modules
 │   ├── ergo/                           # Exact Numba DP solver & SimPy tandem DES engine
-│   ├── 05_fit_mixed_model.py           # Exploratory duration-exposure mixed model
+│   ├── 05_segment_and_split.py         # Matrices, held-out pools, exploratory mixed model
 │   ├── 06_optimize_crews.py            # Exact DP solver over 1,000 crews
 │   ├── 07_run_simpy.py                 # Multiprocess trace-driven SimPy simulator
 │   ├── 08_validate_bootstrap_g7.py     # Owen (2007) Pigeonhole bootstrap validation suite

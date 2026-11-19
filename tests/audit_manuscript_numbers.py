@@ -79,7 +79,7 @@ def run_scientific_audit():
     assert_in_text("-0.041", "Pigeonhole 95% CI upper bound")
     assert_in_text("76.7%", "M1 held-out HAE")
     assert_in_text("68.3%", "M3(0.10) held-out HAE")
-    assert_in_text("8.33%", "HAE reduction percentage points")
+    assert_in_text("8.3 pp", "Worst-station HAE reduction (reworded in v4; CI includes 0)")
     assert_in_text("9.83x", "Pigeonhole to naive CI width ratio")
     
     print("\n4. Auditing Gate G7' Diagnostics & Validation Grid:")
