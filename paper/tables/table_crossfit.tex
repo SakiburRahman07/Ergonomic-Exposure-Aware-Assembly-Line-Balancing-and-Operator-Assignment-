@@ -1,0 +1,16 @@
+\begin{table*}[t]
+\centering\small
+\caption{$M1$--$M4$ on held-out data (10 trial-level splits, 3,000 crews, common random numbers). Entries are differences from $M1$ with 95\% operator-level pigeonhole CIs; ``time at RULA$\ge5$'' is the pooled share over stations. $M4$ and the cross-fit were designed after the single-split results (post-hoc).}
+\label{tab:crossfit}
+\begin{tabular}{lccccccc}
+\toprule
+Model & $E_{\max}$ & $\Delta E_{\max}$ & $\Delta$ dose [s/job] & $\Delta$ time RULA$\ge5$ [pp] & Throughput [jobs/s] & $\Delta$ throughput & Helped / harmed \\
+\midrule
+$M1$ (min cycle time) & 5.077 & --- & --- & --- & 0.05682 & --- & --- \\
+$M2$ (smoothing) & 5.103 & +0.026 [-0.067, +0.131] & -1.15 [-2.89, +0.87] & +0.33 [-1.63, +2.39] & 0.05365 & -5.6\% [-12.5, +2.1] & 35\% / 43\% \\
+$M3(0.10)$ & 4.888 & -0.189 [-0.324, -0.079] & -2.00 [-4.30, +0.11] & -3.34 [-5.90, -0.96] & 0.05420 & -4.6\% [-11.0, +1.5] & 64\% / 20\% \\
+$M4(0.05)$ & 4.946 & -0.131 [-0.242, -0.034] & -2.84 [-4.71, -1.07] & -4.44 [-6.51, -2.44] & 0.05453 & -4.0\% [-9.4, +1.1] & 57\% / 23\% \\
+$M4(0.10)$ & 4.888 & -0.189 [-0.322, -0.075] & -4.22 [-6.39, -2.19] & -6.43 [-9.02, -4.05] & 0.05279 & -7.1\% [-13.4, -1.0] & 65\% / 22\% \\
+\bottomrule
+\end{tabular}
+\end{table*}

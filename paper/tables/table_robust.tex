@@ -1,0 +1,41 @@
+\begin{table}[t]
+\centering\small
+\caption{Held-out peak-exposure change $\Delta E_{\max}$ across analyses ($M3(0.10)$ versus $M1$ unless stated; 95\% operator-level pigeonhole CIs).}
+\label{tab:robust}
+\begin{tabularx}{\textwidth}{Xcc}
+\toprule
+Analysis & $\Delta E_{\max}$ & 95\% CI \\
+\midrule
+\multicolumn{3}{l}{\emph{Pre-specified single split}} \\
+\quad $M3(0.10)$, seed-0 split, 1,000 crews (simulated) & $-0.207$ & $[-0.434, -0.041]$ \\
+\multicolumn{3}{l}{\emph{Cross-fit}} \\
+\quad $M3(0.10)$, 10 splits, 3,000 crews & $-0.189$ & $[-0.324, -0.079]$ \\
+\multicolumn{3}{l}{\emph{Other splits (own eligibility, DAG, matrices)}} \\
+\quad Split seed 1 & $-0.189$ & $[-0.389, -0.041]$ \\
+\quad Split seed 2 & $-0.209$ & $[-0.405, -0.033]$ \\
+\quad Split seed 3 & $-0.213$ & $[-0.427, -0.041]$ \\
+\quad Split seed 4 & $-0.186$ & $[-0.391, -0.020]$ \\
+\quad Split seed 5 & $-0.190$ & $[-0.420, +0.004]$ \\
+\quad Train DAG at 99\% agreement & $-0.233$ & $[-0.481, -0.053]$ \\
+\quad Train DAG at 97\% agreement & $-0.212$ & $[-0.429, -0.039]$ \\
+\multicolumn{3}{l}{\emph{Baselines, ablations, placebo}} \\
+\quad $M2$ (sum of squares) vs $M1$ & $+0.014$ & $[-0.118, +0.152]$ \\
+\quad $M2v$ (variance) vs $M1$ & $+0.001$ & $[-0.150, +0.167]$ \\
+\quad Task partition only (operator-agnostic exposure) & $-0.037$ & $[-0.168, +0.080]$ \\
+\quad Operator matching only (fixed $M1$ partition) & $-0.051$ & $[-0.175, +0.038]$ \\
+\quad Shuffled-exposure placebo & $-0.010$ & $[-0.148, +0.125]$ \\
+\quad Empirical-Bayes shrunk exposure & $-0.207$ & $[-0.419, -0.038]$ \\
+\multicolumn{3}{l}{\emph{Camera confound}} \\
+\quad Camera-neutralised exposure & $-0.169$ & $[-0.375, -0.019]$ \\
+\quad Crews within camera 124702712 (16 operators) & $-0.280$ & $[-0.601, +0.001]$ \\
+\quad Crews within camera 99302712 (9 operators) & $+0.089$ & $[-0.171, +0.743]$ \\
+\multicolumn{3}{l}{\emph{Scoring variants}} \\
+\quad Original scoring (muscle-use +1, max of sides) & $-0.207$ & $[-0.432, -0.039]$ \\
+\quad Muscle-use term removed & $-0.153$ & $[-0.304, -0.038]$ \\
+\quad SDK neck offset ($10^\circ$) removed & $-0.305$ & $[-0.629, -0.075]$ \\
+\quad Mean of left/right instead of max & $-0.139$ & $[-0.365, +0.048]$ \\
+\quad Central 60\% of each segment only & $-0.228$ & $[-0.448, -0.049]$ \\
+\quad Muscle-use + neck offset removed, mean of sides & $-0.209$ & $[-0.391, -0.054]$ \\
+\bottomrule
+\end{tabularx}
+\end{table}

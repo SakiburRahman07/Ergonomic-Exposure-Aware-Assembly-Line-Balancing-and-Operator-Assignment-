@@ -1,0 +1,17 @@
+\begin{table}[t]
+\centering\small
+\caption{Robustness to scoring assumptions (all 217 trials re-scored from the raw skeletons; seed-0 split, 1,000 crews). The last column is the relative change in the pooled share of time at RULA $\ge 5$ under $M4(0.10)$ versus $M1$.}
+\label{tab:scoring}
+\begin{tabularx}{\textwidth}{Xcccc}
+\toprule
+Scoring variant & $M1$ time at RULA$\ge5$ & $\Delta E_{\max}$, $M3(0.10)$ & 95\% CI & $M4(0.10)$ relative \\
+\midrule
+Original scoring (muscle-use +1, max of sides) & 41.1\% & $-0.207$ & $[-0.432, -0.039]$ & $-17.1\%$ \\
+Muscle-use term removed & 7.6\% & $-0.153$ & $[-0.304, -0.038]$ & $-20.0\%$ \\
+SDK neck offset ($10^\circ$) removed & 35.2\% & $-0.305$ & $[-0.629, -0.075]$ & $-18.2\%$ \\
+Mean of left/right instead of max & 41.1\% & $-0.139$ & $[-0.365, +0.048]$ & $-17.6\%$ \\
+Central 60\% of each segment only & 40.5\% & $-0.228$ & $[-0.448, -0.049]$ & $-19.3\%$ \\
+Muscle-use + neck offset removed, mean of sides & 10.3\% & $-0.209$ & $[-0.391, -0.054]$ & $-22.6\%$ \\
+\bottomrule
+\end{tabularx}
+\end{table}

@@ -1,0 +1,16 @@
+\begin{table}[t]
+\centering\small
+\caption{Exact DP versus a memetic GA on the same search space and the $M3(0.10)$ problem (30 crews, training matrices).}
+\label{tab:ga}
+\begin{tabularx}{\columnwidth}{Xccc}
+\toprule
+ & Exact DP & GA $80\times60$ & GA $160\times120$ \\
+\midrule
+Cap-feasible allocation found & 100\% & 83\% & 97\% \\
+Reaches the exact optimum & 100\% & 40\% & 60\% \\
+Median gap among feasible runs [RULA] & 0 & 0.046 & 0.000 \\
+Mean gap among feasible runs [RULA] & 0 & 0.149 & 0.067 \\
+Median run time per crew & 62 ms & 1.0 s & 3.6 s \\
+\bottomrule
+\end{tabularx}
+\end{table}

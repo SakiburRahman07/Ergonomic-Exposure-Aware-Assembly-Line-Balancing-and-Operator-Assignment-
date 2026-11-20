@@ -1,3 +1,4 @@
+<!-- SUPERSEDED by IEOM_2026_SUBMISSION.tex (numbers there are generated from result files). Kept for history. -->
 # Ergonomic-Exposure-Aware Assembly Line Balancing and Operator Assignment Using 3D Skeletal Analysis and Discrete-Event Simulation
 
 **Authors:** Research Team  

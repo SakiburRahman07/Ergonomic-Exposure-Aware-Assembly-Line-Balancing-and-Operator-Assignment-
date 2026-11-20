@@ -1,0 +1,189 @@
+% IEOM Bangladesh 2026 submission (double-blind: no author information).
+% ALL results are macros (\N...) and tables generated from result files by  python src/28_make_paper_assets.py
+% Build: python src/28_make_paper_assets.py && pdflatex IEOM_2026_SUBMISSION.tex (twice) from the paper/ directory.
+\documentclass[10pt,letterpaper]{article}
+\usepackage[top=1.0in,bottom=1.0in,left=1.0in,right=1.0in,headheight=26pt]{geometry}
+\usepackage{mathptmx}
+\usepackage{amsmath,amsfonts}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{microtype}
+\usepackage{fancyhdr}
+\usepackage{caption}
+\usepackage[round]{natbib}
+\usepackage{hyperref}
+\hypersetup{colorlinks=true,linkcolor=black,citecolor=black,urlcolor=black}
+\setlength{\parindent}{0pt}\setlength{\parskip}{5pt}
+\captionsetup[table]{font={small,rm},labelfont=bf,labelsep=period,justification=centering,skip=4pt}
+\captionsetup[figure]{font={small,rm},labelfont=bf,labelsep=period,justification=centering,skip=4pt}
+\pagestyle{fancy}\fancyhf{}\renewcommand{\headrulewidth}{0pt}
+% NOTE: confirm the exact running header required by the organisers (the author-guideline page shows a stale 2020 header).
+\fancyhead[C]{\small 9th IEOM Bangladesh International Conference on Industrial Engineering and Operations Management\\ Dhaka, Bangladesh, December 26--27, 2026}
+\fancyfoot[C]{\small\thepage}
+\input{tables/numbers.tex}
+\newcommand{\Emax}{E_{\max}}
+
+\begin{document}
+\begin{center}
+{\fontsize{18}{22}\selectfont\textbf{Ergonomic-Exposure-Aware Assembly Line Balancing and Operator Assignment from 3D Skeletal Data: Exact Optimization with Held-Out Simulation Evaluation}}\\[8pt]
+{\fontsize{12}{15}\selectfont Anonymous submission for double-blind review}\\[8pt]
+{\fontsize{12}{15}\selectfont\textbf{Abstract}}
+\end{center}
+{\fontsize{10}{13}\selectfont
+Manual assembly lines expose operators to sustained non-neutral postures, yet classical line balancing ignores operator-specific posture. Using 217 trials of the public HA4M benchmark, we convert Kinect skeletons into per-operator, per-task duration and posture-only RULA exposure, learn the precedence graph from training trials, and solve balancing and operator assignment exactly by dynamic programming for 1,000 six-operator crews. Allocations are evaluated on held-out trials by trace-driven simulation, with inference that respects shared operators. The pre-specified policy $M3$, which minimizes peak station exposure under a 10\% cycle-time cap, lowers peak exposure by \NPrimAbs{} RULA points (95\% CI \NPrimCI); workload smoothing shows no benefit. A post-hoc posture-dose objective, $M4$, reduces the share of time at RULA $\ge 5$ by \NCFFourAHAEAbs{} to \NCFFourBHAEAbs{} percentage points (pp) at an estimated throughput loss of \NCFFourAThrAbs{} to \NCFFourBThrAbs{}, roughly one point of exposure per point of throughput. Results replicate across splits, precedence graphs and scoring assumptions. Camera group and operator are confounded and the exposure measure has not been validated against experts, so the findings are a proof of concept.}\par\vspace{4pt}
+{\fontsize{10}{13}\selectfont\textbf{Keywords:} assembly line balancing; ergonomics; RULA; exact dynamic programming; discrete-event simulation.}\par
+
+\section{Introduction}
+Manual assembly remains central to high-mix manufacturing, and repetitive non-neutral postures are a leading cause of work-related musculoskeletal disorders. Assembly line balancing (ALB) traditionally partitions tasks over ordered stations to minimize the cycle time under precedence constraints \citep{scholl1999,boysen2007}. Operator heterogeneity has been studied through worker-assignment variants \citep{miralles2008}, and ergonomic risk has been added through energy expenditure and risk indices \citep{otto2011,battini2016}, often combined with job rotation \citep{otto2017,mossa2016,asensiocuesta2012}. These models treat the ergonomic cost of a task as a tabulated constant. In practice the same task is performed with different postures by different operators, and markerless skeleton tracking can measure this directly \citep{diegomas2014,manghisi2017}.
+
+Industrial practice commonly relies on \emph{workload smoothing}, i.e., leveling station times, under the working assumption that equalizing work equalizes strain. Whether this reduces peak postural exposure has, to our knowledge, not been tested with measured, operator-specific exposure. A second difficulty concerns evaluation: when many synthetic crews are drawn from a small pool of operators, crews that share operators are dependent, and naive resampling of crews understates uncertainty severely.
+
+\textbf{Objectives and contributions.} (i) Build per-operator, per-task exposure matrices from skeleton data and use them inside an \emph{exact} joint task-partition and operator-assignment model. (ii) Compare four balancing models (Section~\ref{sec:models}), including a true variance-smoothing baseline, on held-out data. (iii) Provide statistically valid inference for crew-based designs. (iv) Report limitations explicitly: the camera and operator confound, the absence of expert validation of the posture scores, and the fact that part of the analysis was designed after the first results were known.
+
+\section{Literature Review}
+\textbf{Line balancing.} The simple assembly line balancing problem and its extensions are classified in \citet{boysen2007} and surveyed in \citet{becker2006} and \citet{battaia2013}; \citet{scholl1999} remains the standard monograph. Exact approaches enumerate order ideals of the precedence poset, which is what makes the present problem tractable at crew level.
+
+\textbf{Ergonomics in line balancing and rotation.} \citet{otto2011} embed ergonomic risk scores in balancing; \citet{battini2016} model energy expenditure in a multi-objective formulation; \citet{otto2017} survey balancing and job rotation for physical ergonomic risks. Rotation schedules that trade productivity against ergonomic load are modeled by \citet{mossa2016} and \citet{asensiocuesta2012}. Worker-assignment variants capture speed differences between workers \citep{miralles2008}, but not their postures.
+
+\textbf{Skeleton-based posture assessment.} RULA \citep{mcatamney1993} and REBA \citep{hignett2000} have been automated with Kinect sensors \citep{diegomas2014,manghisi2017}. Accuracy depends on pose and sensor placement \citep{plantard2015}. The HA4M benchmark \citep{cicirelli2022} offers synchronized skeleton and video data for a multi-step gear-train assembly performed by 41 subjects.
+
+\textbf{Inference under shared units.} Crews drawn from a common pool induce multi-way dependence \citep{cameron2011}. \citet{owen2007} proposed the pigeonhole bootstrap, which resamples the underlying units (here, operators) and propagates their multiplicities; the ordinary bootstrap \citep{efron1979} applied to crews ignores this dependence.
+
+\textbf{Gap.} We found no study that (a) uses measured, operator-specific skeleton exposure inside an exact balancing-and-assignment model, (b) tests workload smoothing against it on held-out data, and (c) accounts for the operator dependence of synthetic crews.
+
+\section{Methods}
+\subsection{Data}
+HA4M \citep{cicirelli2022} contains 217 trials in which 41 operators assemble an epicyclic gear train, recorded with Azure Kinect sensors (32-joint skeletons at 30 Hz, 642,268 labelled frames) in two laboratories. The assembly is labelled as 12 actions, which we split into $N=17$ operations (2a--2c, 3a--3c, 11a--11b). Every operator was recorded with a single camera setup. Frames without a usable skeleton (0.61\%) are never imputed; three frames with two skeletons under one body ID are treated as missing. Joints with confidence below 0.67 are masked, gaps of at most five frames are linearly interpolated, and contiguous runs are smoothed with a Savitzky--Golay filter \citep{savitzky1964} (window 9, order 2). An operation instance is \emph{scorable} if at least 50\% of its frames have both body sides scorable.
+
+\subsection{Posture exposure}
+Each frame is scored with posture-only RULA \citep{mcatamney1993}: upper arm, lower arm, wrist, neck and trunk angles are computed from joint positions, and unobservable terms are fixed (muscle use $+1$, force $0$, wrist twist $1$, legs $1$, shoulder raised $0$, arm unsupported). The frame score is the worse of the two sides. The exposure $E[w,a]$ of operator $a$ on operation $w$ is the instance-mean score; $h[w,a]$ is the mean fraction of time at RULA $\ge5$ (high action level). Because the muscle-use term is fixed to $+1$, the lowest action level cannot occur, and absolute exposure levels are inflated; Section~\ref{sec:scoring} quantifies this.
+
+\textbf{Camera calibration.} The camera pitch is estimated per camera from pre-operation standing frames ($\alpha_c = 9.65^\circ$ and $24.35^\circ$). The a-priori check that two cameras agree within $6^\circ$ at the documented $17^\circ$ pitch \emph{failed} ($14.7^\circ$ apart); we therefore treat the calibration as a documented, conditional choice. A lower-limb vertical reference not used for calibration gives a same-sign difference ($+10.65^\circ$), which corroborates but does not prove a technical origin: camera, laboratory and operator group are confounded.
+
+\textbf{Partition and crews.} Trials are split per operator (40\% held-out, at least one trial; 144 training and 73 held-out trials). An operator is \emph{eligible} if all 17 operations are scorable in both partitions (25 operators). Training trials alone define the mean durations $t[w,a]$, exposures $E[w,a]$ and the precedence graph; held-out trials alone are used for evaluation. We sample 1,000 distinct crews of six eligible operators.
+
+\subsection{Precedence graph}
+Operation orders in the training trials define the precedence poset: 22 Hasse edges and 75 order ideals, hence 401,307 feasible task-to-station maps and $401{,}307\times720=288{,}941{,}040$ allocations per crew. Three of 73 held-out trials violate at least one precedence pair. The graph is learned from observed order, not from a technological specification; sensitivity analyses use other splits and agreement thresholds.
+
+\subsection{Models}\label{sec:models}
+Let task set $S_m$ be assigned to station $m$ and operator $\pi(m)$ staff it. Station time, exposure and high-exposure dose are
+\begin{equation}
+T_m=\sum_{w\in S_m}t[w,\pi(m)],\quad E_m=\frac{\sum_{w\in S_m}t[w,\pi(m)]\,E[w,\pi(m)]}{T_m},\quad d_m=\sum_{w\in S_m}t[w,\pi(m)]\,h[w,\pi(m)].
+\end{equation}
+\begin{itemize}
+\item $M1$: $\min \max_m T_m$ (cycle time); ties by $\min\sum_m T_m^2$, then a fixed order. $C^*$ denotes its optimum.
+\item $M2$: $\min \sum_m T_m^2$ (workload smoothing as commonly implemented). Because total work varies with the operator, this is not the variance; we therefore add $M2v$: $\min\sum_m (T_m-\bar T)^2$.
+\item $M3(\epsilon)$ (pre-specified, $\epsilon=0.10$): $\min \max_m E_m$ subject to $\max_m T_m\le(1+\epsilon)C^*$.
+\item $M4(\epsilon)$ (post-hoc): $\min \sum_m\big[(E_m/E_1)^8 + d_m/(D_1/6)\big]$ subject to the same cap, where $E_1,D_1$ are the training peak exposure and total dose of the crew's $M1$ allocation (training data only). The power mean smooths the maximum over stations; the dose term penalizes total time at high exposure.
+\end{itemize}
+
+\subsection{Exact optimization}
+We solve each model by layered dynamic programming over states (order ideal, set of operators already used), with $|J(P)|=75$ ideals, 1,659 ideal transitions and $2^6$ operator subsets. Min-max objectives are solved by binary search over the finite set of candidate station values, additive objectives directly. Correctness was verified against brute-force enumeration on small instances and, at full size, against exhaustive enumeration of all 401,307 maps and 720 operator permutations for several crews (Section~\ref{sec:validation}). $M2v$ is solved by scanning a target level $\tau$ in $\sum_m(T_m-\tau)^2$ (exact for fixed $\tau$) and polishing; it matched full enumeration on all eight crews checked.
+
+\subsection{Evaluation and inference}
+\textbf{Held-out evaluation.} Posture metrics of an allocation are computed from the operators' held-out instances (analytically; they do not depend on queueing). Throughput is simulated in a six-station tandem line with buffers of two jobs and blocking after service; service times are drawn with replacement from the operator's held-out durations (200 warm-up and 2,000 measured jobs, ten replications) with common random numbers across all models.
+
+\textbf{Operator-level pigeonhole bootstrap.} Crews overlap in operators, so we resample operators with replacement ($B=2{,}000$) and weight each crew by the product of its members' multiplicities \citep{owen2007}. Differences are paired per crew; throughput effects are ratios of means; 95\% intervals are percentile intervals.
+
+\textbf{Pre-specification and multiplicity.} Only the contrast $M3(0.10)$ versus $M1$ on peak exposure was specified before results were known. The $\epsilon$-sweep is adjusted by Holm's method and treated as descriptive. $M4$, the repeated cross-fit (10 trial-level splits, 300 crews each), ablations, camera and scoring analyses are \emph{post-hoc}.
+
+\section{Data Analysis}
+Table~\ref{tab:tasks} summarizes the 17 operations (Fig.~\ref{fig:tasks}). Operation 9 (main shaft and screw driving) is the structural bottleneck (mean duration \NNineDur{} s). The highest mean exposures occur in the short fastening and positioning operations (\NTopRulaOps{}; maximum mean RULA \NMaxRula{}). Exposure is not proportional to duration. An exploratory mixed model of log duration on within-operation-centered exposure (operation fixed effects, operator random intercept; 2,243 training instances) gives $\beta=-0.058$ ($p=4.7\times10^{-6}$, ICC $=0.44$): slower instances tend to have lower mean RULA. This is observational, may partly reflect segmentation (longer segments include more neutral frames) and is not evidence of fatigue.
+
+Per-crew peak-exposure differences are dominated by crew-specific combinations rather than additive operator traits: a linear fit of the per-crew effect on crew membership gives an operator SD of \NGSevenXSa{} against a residual SD of \NGSevenXSr{} RULA points.
+
+\input{tables/table_tasks.tex}
+\begin{figure}[t]\centering\includegraphics[width=0.95\columnwidth]{figures/fig1_skeleton_rula_timeseries.pdf}
+\caption{Duration and RULA action-level composition of the 17 operations (training partition, original scoring).}\label{fig:tasks}\end{figure}
+
+\section{Results}
+\subsection{Pre-specified comparison and workload smoothing}
+On the seed-0 split with 1,000 crews, $M3(0.10)$ lowers held-out peak exposure by \NPrimAbs{} RULA points (95\% CI \NPrimCI, $p=$ \NPrimP; about \NEffSD{} SD of crew-level peak exposure). Peak exposure falls in \NPrimHelped{} of crews, rises in \NPrimHarmed{} and is unchanged in \NPrimUnch. Across the $\epsilon$-sweep the point estimates are \NMthreeZeroEst{} ($\epsilon=0$), \NMthreeFiveEst{} (0.05), \NPrimEst{} (0.10) and \NMthreeTwentyEst{} (0.20); the Holm-adjusted $p$ for $\epsilon\in\{0.05,0.10,0.20\}$ is \NHolmP{}, so only $\epsilon=0.10$, specified in advance, is a confirmatory test. The share of time at RULA $\ge5$ falls by \NHAEPooledSSAbs{} pp pooled over stations (CI \NHAEPooledSSCI) and \NHAEWorstSSAbs{} pp at the worst station (CI \NHAEWorstSSCI); neither interval excludes zero. The simulated throughput change is \NThrSSEst{} (CI \NThrSSCI), so a throughput loss above 10\% cannot be excluded.
+
+Workload smoothing shows no detectable benefit: $M2$ changes peak exposure by \NMtwoSumTEst{} (CI \NMtwoSumTCI) and the exact variance minimizer $M2v$ by \NMtwoVarEst{} (CI \NMtwoVarCI); relative to $M2v$, $M3(0.10)$ changes peak exposure by \NMthreeVsVarEst{} (CI \NMthreeVsVarCI). Neither smoothing objective contains posture, so this is expected, but it contradicts the assumption that leveling work levels strain.
+
+\subsection{What produces the gain}
+Changing only the task partition with operator-agnostic exposure yields \NTaskOnlyEst{} (CI \NTaskOnlyCI), and re-matching operators on a fixed $M1$ partition yields \NOpOnlyEst{} (CI \NOpOnlyCI); optimizing on exposure matrices shuffled across operators yields \NPlaceboEst{} (CI \NPlaceboCI), so the gain is not an artifact of optimizing over noisy cell means. Relative to the two single-lever policies, the joint policy changes peak exposure by \NMthreeVsTaskEst{} ($p=$ \NPTaskVs) and \NMthreeVsOpEst{} ($p=$ \NPOpVs), which is suggestive but not conclusive. The in-sample (training) gain is \NTrainGain{} against \NHeldGain{} held-out: optimizing over small cell samples is optimistic, and empirical-Bayes shrinkage of the exposure matrix does not change the held-out result (difference \NShrunkVsRawEst, CI \NShrunkVsRawCI).
+
+\subsection{Posture-dose objective and the exposure--throughput trade-off (post-hoc)}
+Table~\ref{tab:crossfit} and Fig.~\ref{fig:frontier} compare $M1$--$M4$ over ten repeated splits. $M4(0.05)$ lowers the share of time at RULA $\ge5$ by \NCFFourAHAEAbs{} pp (CI \NCFFourAHAECI) and dose by \NCFFourADoseAbs{} s per job (CI \NCFFourADoseCI) at a throughput change of \NCFFourAThrEst{} (CI \NCFFourAThrCI, includes zero); $M4(0.10)$ lowers them by \NCFFourBHAEAbs{} pp and \NCFFourBDoseAbs{} s at a throughput change of \NCFFourBThrEst{} (CI \NCFFourBThrCI). With no slack, $M4(0.00)$ changes the share of time at RULA $\ge5$ by \NZeroHAEEst{} pp (CI \NZeroHAECI) and throughput by \NZeroThrEst{} (CI \NZeroThrCI). Exposure therefore falls by roughly one percentage point per percent of throughput, with no free reduction beyond a small zero-slack gain. $M3$ is preferable when peak exposure is the target and $M4$ when time at high exposure is. Replacing the cycle-time cap by a variance-aware proxy (station mean plus one SD) did not help: the variance-aware baseline had a throughput change of \NMoneEffThrEst{} (CI \NMoneEffThrCI) and $M4$ under that cap cost \NFourEffThrEst{}.
+
+\input{tables/table_crossfit.tex}
+\begin{figure}[t]\centering\includegraphics[width=0.78\columnwidth]{figures/fig5_frontier.pdf}
+\caption{Exposure--throughput trade-off relative to $M1$ (cross-fit, 3,000 crews; bars are 95\% pigeonhole CIs).}\label{fig:frontier}\end{figure}
+
+\subsection{Replication and the camera confound}
+Table~\ref{tab:robust} and Fig.~\ref{fig:forest} list the effect across analyses. Re-deriving eligibility, the precedence graph, the matrices and the held-out evaluation for five other split seeds and two agreement thresholds, each with 1,000 crews, gives $\Delta\Emax$ between \NRepMax{} and \NRepMin{}; \NRepExcl{} of \NRepN{} intervals exclude zero (the largest upper bound is \NRepWorstUpper). After subtracting each camera group's mean operator effect from training and held-out exposure (which also removes any genuine group difference), the effect is \NCamNeutEst{} (CI \NCamNeutCI), i.e., \NCamShare{} of the primary estimate. Restricting crews to one camera gives \NCamLargeEst{} (CI \NCamLargeCI, \NCamLargeHelped{} of crews improved; \NCamLargePool{} operators) for the larger group and \NCamSmallEst{} (CI \NCamSmallCI) for the group of \NCamSmallPool{} operators, which is uninformative. A pure camera artifact is therefore unlikely but cannot be excluded.
+
+\input{tables/table_robust.tex}
+\begin{figure}[t]\centering\includegraphics[width=0.85\columnwidth]{figures/fig6_forest.pdf}
+\caption{Peak-exposure change $\Delta\Emax$ across analyses (dark: 95\% CI excludes zero).}\label{fig:forest}\end{figure}
+
+\section{Statistical Analysis}
+\textbf{Why operator-level resampling.} On the primary contrast, the pigeonhole interval is \NNaiveRatio{} times wider than the naive crew bootstrap (naive CI \NNaiveCI), which treats 1,000 overlapping crews as independent. In a simulation with known truth (25 operators, additive operator effects), the pigeonhole interval covered \NGSevenCov{} of the true values versus \NGSevenNaive{} for the naive bootstrap (degenerate replicates \NGSevenDegen).
+
+\textbf{Non-additive effects.} The original validation assumed additive operator effects, whereas the real crew effect is a min-max optimum. We re-ran the validation with variances calibrated to the observed per-crew effects and added pairwise operator-by-operator terms carrying 0, 50 and 100\% of the residual variance: the pigeonhole coverage was \NGSevenXMin{}--\NGSevenXMax{} (\NGSevenXDouble{} with the operator SD doubled) and the naive bootstrap covered \NGSevenXNaiveMin{}--\NGSevenXNaiveMax. The interval is thus conservative in these settings; coverage for other non-additive structures is untested.
+
+\textbf{Other checks.} Dropping any single operator keeps the effect between \NLOOmin{} and \NLOOmax. Effects are reported as differences with intervals, not as significance statements, and the fraction of crews helped and harmed is given alongside.
+
+\section{Validation}\label{sec:validation}
+\subsection{Computational verification}
+The DP matched exhaustive enumeration of all 289 million allocations on the crews checked, and every stored allocation (1,000 crews $\times$ seven methods) satisfied precedence, station occupancy, operator distinctness, the cycle-time caps and monotonicity in $\epsilon$. Re-scoring all 217 trials from the raw skeletons reproduced the stored instance table exactly, and a clean-room re-run of every stage from raw data reproduced all result files; one simulation batch committed earlier differed from the current code only by random draws (means agreed to six digits) and was regenerated. Unit tests cover the RULA tables, gravity correction, preprocessing and queue recursion.
+
+\subsection{Robustness to scoring assumptions}\label{sec:scoring}
+We re-scored all trials changing one assumption at a time, with variants and a success criterion declared before running (Table~\ref{tab:scoring}). The criterion (negative effect with a CI excluding zero) is met in \NScoreMet{} of \NScoreOf{} declared variants; with the mean of the two sides the estimate is \NScoreMeanEst{} (CI \NScoreMeanCI). The fixed muscle-use term inflates absolute exposure: the share of time at RULA $\ge5$ under $M1$ is \NScoreBaseShare{} with it and \NScoreMuZeroShare{} without it, but the relative reduction under $M4(0.10)$ is stable at \NScoreRelMin{}--\NScoreRelMax. Absolute percentages should therefore not be interpreted; differences between models can.
+
+\input{tables/table_scoring.tex}
+
+\subsection{Exact DP versus a genetic algorithm}
+We benchmarked the DP against a memetic genetic algorithm with feasibility-first selection, balanced seeding, precedence-safe mutation and hill-climbing, searching the same space on 30 crews (Table~\ref{tab:ga}). The GA never beat the DP, as it must not. At the standard budget it found a cap-feasible allocation in \NGAStdFeas{} of crews and the exact optimum in \NGAStdOpt; at twice the budget \NGASclFeas{} and \NGASclOpt. The DP is \NGAStdSpeed{}--\NGASclSpeed{} times faster and always exact. The result is specific to this GA and problem size.
+
+\input{tables/table_ga.tex}
+
+\subsection{Operator rotation}
+Rotation is often recommended to spread exposure. We simulated rotation on 300 crews with common random numbers and measured elapsed time (2,000 jobs take \NRotHrsMin{}--\NRotHrsMax{} simulated hours, so job-count periods are not 8-hour shifts). Naive cyclic rotation of workers through stations whose task sets were optimized for other operators changes throughput by \NRotNaiveThrEst{} (CI \NRotNaiveThrCI) relative to static $M3$, but a fixed mismatched assignment without any rotation changes throughput by \NRotMisThrEst{} (CI \NRotMisThrCI): the loss is an operator--station mismatch effect, not a rotation effect. A rotation restricted to permutations within a throughput cap has little freedom: at a 10\% cap, \NRotIdOnly{} of crews admit only the original arrangement. Even with a 50\% cap, rotation changes peak worker exposure by \NRotErgoPeakEst{} (CI \NRotErgoPeakCI) at a throughput change of \NRotErgoThrEst{} (CI \NRotErgoThrCI), i.e., no detectable benefit over static $M3$ in these data (Table~\ref{tab:rotation}).
+
+\input{tables/table_rotation.tex}
+
+\subsection{Validity of the exposure measure}
+The posture scores have not been compared with expert ratings. We prepared a seeded, stratified sample of 100 frames (50 instances, 30 operators, both cameras), a blind rating sheet and an analysis with pre-declared acceptance criteria; it awaits two human raters and no result is reported here. All conclusions are conditional on the validity of skeleton-based, posture-only RULA.
+
+\section{Discussion and Limitations}
+Within these data, joint task and operator assignment reduces modeled peak exposure and time at high exposure, whereas workload smoothing does not, and the benefit requires changing both decisions. The trade-off with throughput is approximately proportional; whether it is worthwhile depends on the value of exposure reduction, which this study cannot price.
+
+\textbf{Limitations.} (1) \emph{Measurement:} Kinect-based, posture-only RULA with fixed unobservable terms, not validated against experts or marker-based capture; averaging an ordinal score gives a time-averaged intensity, not a dose, and a 0.2-point shift has no established clinical meaning. (2) \emph{Confounding:} each operator used one of two camera setups recorded in two laboratories, so camera, laboratory and operator group are confounded; mitigations are partial and the smaller group shows no benefit. (3) \emph{Constructed line:} postures recorded while one operator performs the whole assembly are recombined across operators and stations, and precedence is learned from observed order. (4) \emph{Small samples:} training cells have a median of three instances and held-out pools one to two, which limits the held-out simulation. (5) \emph{Post-hoc analyses:} only the primary contrast was pre-specified. (6) \emph{Scope:} a laboratory benchmark of one product; no injury outcome is measured.
+
+\section{Conclusion}
+A model that couples measured per-operator exposure with exact optimization lowers held-out peak exposure by \NPrimAbs{} RULA points (95\% CI \NPrimCI) for the pre-specified policy, whereas workload smoothing, in two formulations, does not. A post-hoc posture-dose objective reduces the share of time at high exposure by \NCFFourAHAEAbs{} to \NCFFourBHAEAbs{} pp at an estimated throughput loss of \NCFFourAThrAbs{} to \NCFFourBThrAbs{}, a roughly one-for-one trade-off that persisted across ten splits, two precedence graphs and relaxed scoring assumptions. Because of the camera and operator confound, the lack of expert validation and the simulated line, this is a proof of concept, not evidence of injury reduction. Future work: operators crossed over cameras, expert or marker-based validation, pre-registration of $M4$ on new data and a physical pilot line.
+
+\section*{AI-use statement}
+Large-language-model assistants were used during this project to write analysis code, run and re-run analyses, and draft text; this includes Anthropic's Claude Code. All numerical results in this paper are generated by scripts from the data and result files, and were reproduced in a clean-room re-run. The authors are responsible for the content. [\emph{Authors: confirm that this statement matches your actual tool use before submission.}]
+
+\section*{Data and code availability}
+The data are the public HA4M benchmark. Code and result files will be made available upon acceptance (withheld for double-blind review).
+
+\begin{thebibliography}{99}
+\small
+\bibitem[{Asensio-Cuesta et~al.(2012)}]{asensiocuesta2012} Asensio-Cuesta, S., Diego-Mas, J.A., Cremades-Oliver, L.V. and Gonz{\'a}lez-Cruz, M.C. (2012). A method to design job rotation schedules to prevent work-related musculoskeletal disorders in repetitive work. \emph{International Journal of Production Research}, 50(24), 7467--7478.
+\bibitem[{Battaïa and Dolgui(2013)}]{battaia2013} Batta{\"\i}a, O. and Dolgui, A. (2013). A taxonomy of line balancing problems and their solution approaches. \emph{International Journal of Production Economics}, 142(2), 259--277.
+\bibitem[{Battini et~al.(2016)}]{battini2016} Battini, D., Delorme, X., Dolgui, A., Persona, A. and Sgarbossa, F. (2016). Ergonomics in assembly line balancing based on energy expenditure: a multi-objective model. \emph{International Journal of Production Research}, 54(3), 824--845.
+\bibitem[{Becker and Scholl(2006)}]{becker2006} Becker, C. and Scholl, A. (2006). A survey on problems and methods in generalized assembly line balancing. \emph{European Journal of Operational Research}, 168(3), 694--715.
+\bibitem[{Boysen et~al.(2007)}]{boysen2007} Boysen, N., Fliedner, M. and Scholl, A. (2007). A classification of assembly line balancing problems. \emph{European Journal of Operational Research}, 183(2), 674--693.
+\bibitem[{Cameron et~al.(2011)}]{cameron2011} Cameron, A.C., Gelbach, J.B. and Miller, D.L. (2011). Robust inference with multiway clustering. \emph{Journal of Business \& Economic Statistics}, 29(2), 238--249.
+\bibitem[{Cicirelli et~al.(2022)}]{cicirelli2022} Cicirelli, G., Marani, R., Romeo, L., Dom{\'\i}nguez, M.G., Heras, J., Perri, A.G. and D'Orazio, T. (2022). The HA4M dataset: Multi-modal monitoring of an assembly task for human action recognition in manufacturing. \emph{Scientific Data}, 9, 745.
+\bibitem[{Diego-Mas and Alcaide-Marzal(2014)}]{diegomas2014} Diego-Mas, J.A. and Alcaide-Marzal, J. (2014). Using Kinect sensor in observational methods for assessing postures at work. \emph{Applied Ergonomics}, 45(4), 976--985.
+\bibitem[{Efron(1979)}]{efron1979} Efron, B. (1979). Bootstrap methods: another look at the jackknife. \emph{The Annals of Statistics}, 7(1), 1--26.
+\bibitem[{Hignett and McAtamney(2000)}]{hignett2000} Hignett, S. and McAtamney, L. (2000). Rapid entire body assessment (REBA). \emph{Applied Ergonomics}, 31(2), 201--205.
+\bibitem[{Manghisi et~al.(2017)}]{manghisi2017} Manghisi, V.M., Uva, A.E., Fiorentino, M., Bevilacqua, V., Trotta, G.F. and Monno, G. (2017). Real time RULA assessment using Kinect v2 sensor. \emph{Applied Ergonomics}, 65, 481--491.
+\bibitem[{McAtamney and Corlett(1993)}]{mcatamney1993} McAtamney, L. and Corlett, E.N. (1993). RULA: a survey method for the investigation of work-related upper limb disorders. \emph{Applied Ergonomics}, 24(2), 91--99.
+\bibitem[{Miralles et~al.(2008)}]{miralles2008} Miralles, C., Garc{\'\i}a-Sabater, J.P., Andr{\'e}s, C. and Cardós, M. (2008). Branch and bound procedures for solving the assembly line worker assignment and balancing problem: application to sheltered work centres for disabled. \emph{Discrete Applied Mathematics}, 156(3), 352--367.
+\bibitem[{Mossa et~al.(2016)}]{mossa2016} Mossa, G., Boenzi, F., Digiesi, S., Mummolo, G. and Romano, V.A. (2016). Productivity and ergonomic risk in human based production systems: a job-rotation scheduling model. \emph{International Journal of Production Economics}, 171, 471--477.
+\bibitem[{Otto and Battaïa(2017)}]{otto2017} Otto, A. and Batta{\"\i}a, O. (2017). Reducing physical ergonomic risks at assembly lines by line balancing and job rotation: a survey. \emph{Computers \& Industrial Engineering}, 111, 467--480.
+\bibitem[{Otto and Scholl(2011)}]{otto2011} Otto, A. and Scholl, A. (2011). Incorporating ergonomic risks into assembly line balancing. \emph{European Journal of Operational Research}, 212(2), 277--286.
+\bibitem[{Owen(2007)}]{owen2007} Owen, A.B. (2007). The pigeonhole bootstrap. \emph{The Annals of Applied Statistics}, 1(2), 386--411.
+\bibitem[{Plantard et~al.(2015)}]{plantard2015} Plantard, P., Auvinet, E., Le Pierres, A.-S. and Multon, F. (2015). Pose estimation with a Kinect for ergonomic studies: evaluation of the accuracy using a virtual mannequin. \emph{Sensors}, 15(1), 1785--1803.
+\bibitem[{Savitzky and Golay(1964)}]{savitzky1964} Savitzky, A. and Golay, M.J.E. (1964). Smoothing and differentiation of data by simplified least squares procedures. \emph{Analytical Chemistry}, 36(8), 1627--1639.
+\bibitem[{Scholl(1999)}]{scholl1999} Scholl, A. (1999). \emph{Balancing and Sequencing of Assembly Lines}, 2nd edn. Physica-Verlag, Heidelberg.
+\end{thebibliography}
+\end{document}
