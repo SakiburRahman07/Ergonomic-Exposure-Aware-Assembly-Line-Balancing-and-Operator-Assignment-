@@ -23,7 +23,7 @@ IEOM Bangladesh 2026 Technical Conference Paper}
 \maketitle
 
 \begin{abstract}
-Manual assembly lines frequently subject workers to sustained non-neutral body postures, contributing to cumulative musculoskeletal fatigue and injury risks. Conventional assembly line balancing formulations minimize cycle time or level total station processing times without addressing worker-specific posture exposures. This research establishes an empirical, data-driven optimization and simulation pipeline combining 3D skeletal kinematic analysis from the HA4M dataset (217 trials, 642,268 frames) with exact dynamic programming and discrete-event simulation. Using a deterministic 60/40 train/held-out split with zero leakage, we extract the assembly precedence directed acyclic graph (22 Hasse edges, 75 order ideals, 401,307 feasible station mappings). We evaluate deterministic cycle-time minimization ($M1$), workload smoothing ($M2$), and joint posture-aware balancing and assignment ($M3(\epsilon)$) across 1,000 distinct 6-operator crews sampled from 25 eligible operators. In 60,000 trace-driven SimPy simulation replications with finite buffers, the proposed policy $M3(\epsilon=0.10)$ achieves a statistically significant peak posture exposure reduction of $\Delta E_{\max} = -0.207$ RULA points (95\% Owen pigeonhole bootstrap CI: $[-0.434, -0.041]$, $B=2,000$), reducing high-action-level exposure by 8.33\% with only a 3.5\% throughput reduction. Conversely, workload smoothing alone ($M2$) produces no posture benefit ($\Delta E_{\max} = +0.014$, 95\% CI: $[-0.120, +0.167]$). An 18-variant experimental sensitivity matrix confirms robustness across camera calibrations, buffer capacities, and simulation models.
+Manual assembly lines frequently subject workers to sustained non-neutral body postures, contributing to cumulative musculoskeletal fatigue and injury risks. Conventional assembly line balancing formulations minimize cycle time or level total station processing times without addressing worker-specific posture exposures. This research establishes an empirical, data-driven optimization and simulation pipeline combining 3D skeletal kinematic analysis from the HA4M dataset (217 trials, 642,268 frames) with exact dynamic programming and discrete-event simulation. Using a deterministic 60/40 train/held-out split with zero leakage, we extract the assembly precedence directed acyclic graph (22 Hasse edges, 75 order ideals, 401,307 feasible station mappings). We evaluate deterministic cycle-time minimization ($M1$), workload smoothing ($M2$), and joint posture-aware balancing and assignment ($M3(\epsilon)$) across 1,000 distinct 6-operator crews sampled from 25 eligible operators. The pre-specified policy $M3(\epsilon=0.10)$ lowers held-out peak station exposure by $\Delta E_{\max} = -0.207$ RULA points (95\% operator-level pigeonhole bootstrap CI $[-0.434, -0.041]$; 1,000 crews), improving 65\% of crews and worsening 20\%; workload smoothing shows no detectable benefit ($+0.014$; exact variance minimization $+0.001$). Ablations show that the gain needs the joint decision (operator matching only $-0.051$, task partition only $-0.037$, shuffled-exposure placebo $-0.010$). A posture-dose objective $M4$ and a 10-split cross-fit (3,000 crews) were designed afterwards and are post-hoc: $M4(0.05)$ lowers the share of time at RULA $\ge 5$ by 4.4 pp (CI $[-6.5, -2.4]$) at a simulated throughput change of $-4.0\%$ (CI $[-9.4\%, +1.1\%]$), and $M4(0.10)$ by 6.4 pp at $-7.1\%$ (CI $[-13.4\%, -1.0\%]$), roughly 1 pp per 1\% of throughput. Re-scoring all trials from raw skeletons under relaxed assumptions keeps $\Delta E_{\max}$ negative with CI excluding zero in four of five declared variants and a 17--23\% relative reduction in time at RULA $\ge 5$. Camera and operator group are confounded in HA4M, and the exposure measure (posture-only Kinect RULA) is not validated against expert ratings.
 \end{abstract}
 
 \section{Introduction}
@@ -41,7 +41,7 @@ We utilize the public HA4M dataset comprising 217 recorded trials across 41 huma
 In accordance with Gate G1', ambiguous frames and unrecorded intervals are assigned missing indicators (\texttt{NaN}) rather than synthetic neutral substitutions. Joint keypoints are filtered at confidence $c \ge 0.67$. Operations are deemed scorable when $\ge 50\%$ of frames contain valid bilateral joints. Exactly 25 operators have scorable recordings across all 17 tasks in both partitions, satisfying Gate G4' ($25 \ge 12$).
 
 \subsection{Camera Pitch Calibration (Gate G8')}
-Camera pitch induces geometric tilt in monocular pose trajectories. Pre-operation standing calibration frames established rotation angles ($\alpha_c = 9.65^\circ$ for camera \texttt{000099302712}; $\alpha_c = 24.35^\circ$ for camera \texttt{000124702712}; common anchor $\theta_0 = -0.17^\circ$), verified against lower-limb verticality ($+10.65^\circ$).
+Camera pitch induces geometric tilt in monocular pose trajectories. Pre-operation standing calibration frames established rotation angles ($\alpha_c = 9.65^\circ$ for camera \texttt{000099302712}; $\alpha_c = 24.35^\circ$ for camera \texttt{000124702712}; common anchor $\theta_0 = -0.17^\circ$), corroborated by a lower-limb vertical reference ($+10.65^\circ$, same sign). Because every operator used one camera, camera and operator group are confounded; the original Gate G8' check ($\le 6^\circ$) was failed before calibration, so calibration is a documented conditional choice, not a pass.
 
 \subsection{RULA Scoring and Precedence DAG}
 Each video frame is scored using Rapid Upper Limb Assessment (RULA) mapping upper arm, lower arm, wrist, neck, trunk, and leg postures to grand scores 1--7 (Gate G5', 18 unit tests passed). Frame exposures are categorized into Action Levels (AL1--AL4). The primary metric is mean exposure $E[w,a]$.
@@ -62,11 +62,12 @@ Let $M=6$ stations and $K=6$ assigned workers from a crew $c \subset \mathcal{A}
 T_m &= \sum_{w \in S_m} t[w, \pi(m)] \\
 E_m &= \frac{\sum_{w \in S_m} t[w, \pi(m)] E[w, \pi(m)]}{T_m}
 \end{align}
-Three models are optimized:
+Four models are optimized ($M4$ was added post-hoc):
 \begin{itemize}
     \item \textbf{M1 (Min Cycle Time):} $\min C_{\max} = \max_m T_m$.
     \item \textbf{M2 (Workload Smoothing):} $\min \sum_{m=1}^6 T_m^2$.
     \item \textbf{M3($\epsilon$) (Ergo Balancing):} $\min E_{\max} = \max_m E_m$ subject to $C_{\max} \le (1+\epsilon) C_{\max}^*(M1)$.
+    \item \textbf{M4($\epsilon$) (Posture-Dose, post-hoc):} $\min \sum_m [(E_m/E_1)^8 + d_m/(D_1/6)]$ with $d_m=\sum_{w\in S_m} t\,h$ (seconds at RULA $\ge 5$), subject to the same cap; $E_1,D_1$ are the training peak exposure and dose of the crew's $M1$ allocation.
 \end{itemize}
 
 \subsection{Exact Layered Dynamic Programming}
@@ -77,16 +78,16 @@ Theoretical lower bounds reveal that bottleneck task duration ($\text{LB1} = 11.
 \begin{figure*}[t]
 \centering
 \includegraphics[width=0.95\textwidth]{figures/fig2_pareto_cmax_emax.pdf}
-\caption{(A) Exact DP Pareto trade-off between cycle time $C_{\max}$ and peak station exposure $E_{\max}$. (B) Discrete-event simulation performance: held-out throughput vs peak exposure, showing an 8.33\% HAE reduction under $M3(0.10)$.}
+\caption{(A) Exact DP Pareto trade-off between cycle time $C_{\max}$ and peak station exposure $E_{\max}$. (B) Discrete-event simulation performance: held-out throughput vs peak exposure, (worst-station HAE falls 76.7\% to 68.3\% under $M3(0.10)$; the 95\% CI includes zero).}
 \label{fig:fig2}
 \end{figure*}
 
 \section{Simulation and Clustered Statistical Inference}
 \subsection{Trace-Driven Discrete-Event Simulation}
-A 6-station tandem queueing model with finite decoupling buffers ($B=2$ baseline, $B \in \{1, 5\}$ sensitivities) is executed in SimPy. Each crew is simulated for 10 replications using empirical held-out task durations (60,000 total runs).
+A 6-station tandem queueing model with finite decoupling buffers ($B=2$ baseline, $B \in \{1, 5\}$ sensitivities) is executed in SimPy. Each crew is simulated for 10 replications (200 warm-up and 2,000 measured jobs) using empirical held-out task durations (60,000 total runs). Posture metrics do not depend on queueing and are computed analytically (within 0.006 RULA of the simulation); the simulation supplies throughput and WIP, with common random numbers across methods and buffer sizes.
 
 \subsection{Owen Pigeonhole Bootstrap (Gate G7')}
-Crews sampled from 25 eligible operators share workers, inducing multi-way covariance. Naive resampling of crews severely under-covers. We implement the Owen (2007) operator-level pigeonhole bootstrap ($B=2,000$). Gate G7' simulation validation ($1,000$ synthetic datasets) confirmed 94.4\% coverage (vs 10.7\% for naive crew bootstrap), 0.024\% degenerate replicates, and a median of 45 positively weighted crews.
+Crews sampled from 25 eligible operators share workers, inducing multi-way covariance. Naive resampling of crews severely under-covers. We implement the Owen (2007) operator-level pigeonhole bootstrap ($B=2,000$). Gate G7' simulation validation ($1,000$ synthetic datasets) confirmed 94.4\% coverage (vs 10.7\% for naive crew bootstrap), 0.024\% degenerate replicates, and a median of 45 positively weighted crews. An extended validation with variances calibrated to the observed crew effects and pairwise operator interactions gave 96--99\% coverage (conservative); naive crew bootstrap covered 12--20\%.
 
 \begin{figure*}[t]
 \centering
@@ -99,9 +100,10 @@ Crews sampled from 25 eligible operators share workers, inducing multi-way covar
 \subsection{Method Comparison}
 Table~\ref{tab:comparison} presents the primary findings across 1,000 crews:
 \begin{itemize}
-    \item \textbf{Workload Smoothing Inefficacy:} M2 increases held-out $E_{\max}$ to 5.150 ($\Delta E = +0.014$, 95\% CI: $[-0.120, +0.167]$) and increases HAE to 77.4\%.
-    \item \textbf{Proposed Policy M3(0.10):} Yields a statistically significant peak exposure reduction $\Delta E_{\max} = -0.207$ RULA points (95\% CI: $[-0.434, -0.041]$). High Action Level Exposure decreases by $-8.33$ percentage points (76.7\% to 68.3\%) with only a 3.5\% throughput reduction (0.05299 to 0.05112 jobs/s).
-    \item \textbf{Supplementary Operator Test:} Wilcoxon signed-rank test across all 25 operators shows consistent exposure reduction ($W = 0.0, p = 5.96 \times 10^{-8}$; paired t-test: $t = -21.57, p = 3.20 \times 10^{-17}$).
+    \item \textbf{No benefit from smoothing:} $M2$ gives $\Delta E = +0.014$ (95\% CI $[-0.120, +0.167]$); near-exact variance minimization $M2v$ gives $+0.001$ ($[-0.150, +0.167]$).
+    \item \textbf{Pre-specified policy M3(0.10):} $\Delta E_{\max} = -0.207$ (95\% CI $[-0.434, -0.041]$, $p=0.020$). Exposure falls in 65\% of crews, rises in 20\%. Time at RULA $\ge 5$: $-3.5$ pp pooled (CI $[-8.3,+0.6]$), $-8.3$ pp at the worst station (76.7\% to 68.3\%; CI $[-20.0,+0.1]$). Throughput: $-3.5\%$ (ratio of means; CI $[-13.7\%, +7.3\%]$).
+    \item \textbf{Multiplicity:} Holm-adjusted $p = 0.08$ for each of $\epsilon \in \{0.05, 0.10, 0.20\}$; the sweep is descriptive.
+    \item \textbf{Withdrawn:} the operator-level Wilcoxon/paired-$t$ test (dependent operator means; crew $E_{\max}$ is not worker exposure) is not reported.
 \end{itemize}
 
 \begin{table*}[t]
@@ -126,26 +128,71 @@ M3($\epsilon=0.20$) & 15.36 & 0.04876 & -4.29\% & 4.853 & -0.283 [-0.532, -0.074
 \begin{figure}[t]
 \centering
 \includegraphics[width=\columnwidth]{figures/fig4_sensitivity_forest.pdf}
-\caption{Forest plot of $\Delta E_{\max}$ across 18 experimental sensitivity variants, demonstrating stability across model perturbations.}
+\caption{Forest plot of $\Delta E_{\max}$ across 18 sensitivity variants from the original analysis. Variants that change only the queueing model cannot alter $E_{\max}$ by construction, and the DAG/split rows are in-sample; see Section~\ref{sec:v4} for held-out replication.}
 \label{fig:fig4}
 \end{figure}
 
-\subsection{Sensitivity Analysis}
-As depicted in Figure~\ref{fig:fig4}, the ergonomic advantage of $M3(0.10)$ is invariant across:
+\subsection{Replication, Ablations and Robustness}
+\label{sec:v4}
+All rows below are held-out, 1,000 crews, operator pigeonhole 95\% CI. Sensitivities that change only buffers, overheads or sampling cannot alter $E_{\max}$ and are omitted.
 \begin{itemize}
-    \item Buffer capacities ($B=1, 5$): $\Delta E_{\max} = -0.207$.
-    \item Precedence consensus thresholds (97\%, 99\%, All-217): $\Delta E \in [-0.331, -0.406]$ in DP training.
-    \item Camera tilt perturbations ($\alpha=17^\circ, \theta_0 \pm 5^\circ$): $\Delta E_{\max} \in [-0.204, -0.209]$.
-    \item Modeling variations (whole-trial sampling, winsorization, overheads): $\Delta E_{\max} \in [-0.205, -0.207]$.
+    \item Six split seeds (own eligibility, DAG, matrices): $\Delta E_{\max} \in [-0.213, -0.186]$; 99\%/97\% train DAGs: $-0.233$/$-0.212$; seven of eight intervals exclude zero. In-sample gains are about twice as large ($-0.33$ to $-0.40$).
+    \item Empirical-Bayes shrinkage of exposure: $-0.207$ (difference from unshrunk $0.000$, CI $[-0.104,+0.110]$).
+    \item Ablations: task partition only $-0.037$ $[-0.168,+0.080]$; operator matching only $-0.051$ $[-0.175,+0.038]$; shuffled-exposure placebo $-0.010$ $[-0.148,+0.125]$; joint $-0.207$.
+    \item Camera: neutralized exposure $-0.169$ $[-0.375,-0.019]$; within-camera crews $-0.280$ $[-0.601,+0.001]$ (16 operators) and $+0.089$ $[-0.171,+0.743]$ (9 operators).
+    \item Throughput under common random numbers is identical for $B=1,2,5$: $-3.52\%$ $[-13.67\%, +7.26\%]$ for $M3(0.10)$.
 \end{itemize}
 
-\section{Discussion and Limitations}
-Workload smoothing fails ergonomically because postural strain is not proportional to task duration. Leveling station durations frequently clusters short, high-strain precision tasks onto single stations. Joint ergo-assignment ($M3$) actively disperses kinematically intense operations to operators with favorable posture profiles.
+\subsection{Posture-Dose Objective M4 and the Exposure--Throughput Frontier (post-hoc)}
+Cross-fit over 10 trial-level splits (3,000 crews, common random numbers); $\Delta$ vs $M1$ with operator-pigeonhole 95\% CIs.
+\begin{table*}[t]
+\centering
+\caption{M1--M4 comparison. Time at RULA $\ge 5$ is the pooled share over stations.}
+\label{tab:m4}
+\small
+\begin{tabular}{lccccccc}
+\toprule
+\textbf{Method} & \textbf{$E_{\max}$} & \textbf{$\Delta E_{\max}$} & \textbf{$\Delta$ dose [s]} & \textbf{$\Delta$ time RULA$\ge5$ [pp]} & \textbf{$\Delta$ throughput} & \textbf{Helped/harmed} \\
+\midrule
+M1 & 5.077 & --- & --- & --- & --- & --- \\
+M2 & 5.103 & +0.026 [-0.067, +0.131] & -1.15 [-2.89, +0.87] & +0.33 [-1.63, +2.39] & -5.6\% [-12.5, +2.1] & 35/43\% \\
+M3(0.10) & 4.888 & -0.189 [-0.324, -0.079] & -2.00 [-4.31, +0.11] & -3.34 [-5.90, -0.96] & -4.6\% [-11.0, +1.5] & 64/20\% \\
+M4(0.05) & 4.946 & -0.131 [-0.242, -0.034] & -2.84 [-4.71, -1.08] & -4.44 [-6.51, -2.44] & -4.0\% [-9.4, +1.1] & 57/23\% \\
+M4(0.10) & 4.888 & -0.189 [-0.322, -0.075] & -4.22 [-6.39, -2.19] & -6.43 [-9.02, -4.05] & -7.1\% [-13.4, -1.0] & 65/22\% \\
+\bottomrule
+\end{tabular}
+\end{table*}
+Zero slack gives a small gain (time at RULA $\ge 5$ $-1.8$ pp, CI $[-3.3,-0.6]$; throughput $-1.8\%$, CI $[-5.3,+1.1]$); beyond that exposure falls by roughly 1 pp per 1\% of throughput. A variance-aware cycle cap (mean + 1 SD) did not help (baseline throughput $-3.6\%$, CI $[-9.2,+2.3]$; $M4$ cost more), which we attribute to the 1--2 held-out instances per operator and task.
 
-\textbf{Limitations:} (1) The assembly line is a constructed discrete-event simulation based on laboratory benchmark data rather than a factory floor. (2) The synthetic bootstrap validation model assumes additive operator random effects. (3) Monocular standing pitch calibration does not eliminate multi-axis rotational confounding. (4) The mixed-effects duration-exposure relationship ($\beta = -0.0577, p = 4.65 \times 10^{-6}$) is observational and non-causal.
+\subsection{Robustness to Scoring Assumptions}
+Re-scoring all 217 trials from raw skeletons with the original settings reproduces the stored table exactly. Variants and the success criterion were declared before running (1,000 crews).
+\begin{table}[t]
+\centering
+\caption{Scoring-assumption robustness.}
+\label{tab:scoring}
+\scriptsize
+\begin{tabular}{p{2.4cm}ccc}
+\toprule
+\textbf{Variant} & \textbf{$M1$ time RULA$\ge5$} & \textbf{$\Delta E_{\max}$ $M3(0.10)$} & \textbf{$M4(0.10)$ rel.} \\
+\midrule
+Original & 41.1\% & -0.207 [-0.432,-0.039] & -17.1\% \\
+No muscle-use term & 7.6\% & -0.153 [-0.304,-0.038] & -20.0\% \\
+Neck offset removed & 35.2\% & -0.305 [-0.629,-0.075] & -18.2\% \\
+Mean of sides & 41.1\% & -0.139 [-0.365,+0.048] & -17.6\% \\
+Central 60\% only & 40.5\% & -0.228 [-0.448,-0.049] & -19.3\% \\
+All three fixes & 10.3\% & -0.209 [-0.391,-0.054] & -22.6\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+The criterion is met in four of five declared variants (mean-of-sides: estimate negative, CI includes zero). The fixed muscle-use +1 term makes the lowest action level impossible and inflates absolute shares; relative reductions are stable at 17--23\%.
+
+\section{Discussion and Limitations}
+Neither sum-of-squares smoothing nor near-exact variance minimization changed peak exposure, as expected since neither objective contains posture. A possible mechanism---that duration balancing co-locates several short high-strain precision tasks while joint balancing separates them---was not tested. The ablations indicate that the benefit requires changing the task partition and the operator assignment together.
+
+\textbf{Limitations:} (1) The line is a simulation built from laboratory trials in which one operator performs the whole assembly; precedence is learned from observed order. (2) Pigeonhole validity is empirical (additive and pairwise-interaction cases calibrated to this study), not proven in general. (3) Every operator used one of two cameras, so camera and operator group are confounded; the smaller camera group (9 operators) shows no benefit. (4) Exposure is posture-only Kinect RULA with fixed unobservable terms, not validated against expert or marker-based ratings; a 0.207-point shift of an ordinal mean has no established clinical meaning. (5) Cells rest on a median of 3 training and 1--2 held-out instances. (6) Only the $M3(0.10)$ versus $M1$ contrast was pre-specified; $M4$, the cross-fit and all other analyses are post-hoc. (6b) The muscle-use +1 assumption inflates absolute exposure shares; only differences and relative reductions are interpretable. (7) The duration-exposure association ($\beta = -0.0577$) is observational and may partly reflect segmentation dilution.
 
 \section{Conclusion}
-This study presented a rigorous data-driven methodology for joint assembly line balancing and operator assignment under continuous posture exposure constraints. Combining 3D skeletal tracking, exact dynamic programming, and discrete-event simulation across 1,000 crews, the proposed policy $M3(0.10)$ achieved a statistically verified peak posture reduction of $\Delta E_{\max} = -0.207$ RULA points and an 8.33\% reduction in High Action Level Exposure for a minor 3.5\% throughput reduction. Workload smoothing alone yielded no posture improvement. The Owen (2007) pigeonhole bootstrap resolved multi-way team clustering, providing a sound statistical foundation for future human-centric manufacturing systems.
+The pre-specified policy $M3(0.10)$ reduced held-out peak station exposure by 0.207 RULA points (95\% CI $[-0.434, -0.041]$), benefiting 65\% of 1,000 crews and harming 20\%, while workload smoothing showed no detectable benefit. A post-hoc posture-dose objective ($M4$) reduced time at RULA $\ge 5$ by 4.4 pp at about 4\% estimated throughput change (zero in the CI) and by 6.4 pp at about 7\% (zero excluded), a roughly one-for-one trade-off that held across ten splits and, in relative terms (17--23\%), across relaxed scoring assumptions. Because camera and operator group are confounded, exposure is posture-only Kinect RULA not validated against experts, and the line is simulated from laboratory trials, this is a proof of concept for the method, not evidence of injury reduction. Future work: crossing operators over cameras, expert validation of the exposure measure, pre-registering $M4$ on new data, and a physical pilot line.
 
 \begin{thebibliography}{10}
 \bibitem{scholl1999} A. Scholl, \emph{Balancing and Sequencing of Assembly Lines}. Physica-Verlag, 1999.
