@@ -13,6 +13,7 @@ scratch/
 brain/
 academic-research-skills/
 temp_skills/
+humanizer/
 
 # Python Bytecode & Cache
 __pycache__/
