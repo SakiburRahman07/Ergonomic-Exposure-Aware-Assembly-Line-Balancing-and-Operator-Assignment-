@@ -1,0 +1,13 @@
+{
+  "n_benchmark_crews": 50,
+  "mean_dp_runtime_ms": 130.07182600000306,
+  "median_dp_runtime_ms": 128.75220000023546,
+  "mean_ga_runtime_ms": 1319.278190000023,
+  "median_ga_runtime_ms": 1309.7866499997508,
+  "mean_speedup_dp_over_ga": 10.790000000000003,
+  "median_speedup_dp_over_ga": 10.45,
+  "ga_failure_to_reach_global_optimum_rate_pct": 96.0,
+  "mean_ga_optimality_gap_rula": Infinity,
+  "max_ga_optimality_gap_rula": Infinity,
+  "dp_global_optimality_guarantee_pct": 100.0
+}

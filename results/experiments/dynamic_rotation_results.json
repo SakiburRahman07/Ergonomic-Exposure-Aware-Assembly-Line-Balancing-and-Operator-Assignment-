@@ -1,0 +1,30 @@
+{
+  "n_crews": 100,
+  "n_replications": 10,
+  "total_shift_simulations": 1000,
+  "shift_hours": 8.0,
+  "rotation_periods": 4,
+  "jobs_per_shift": 2000,
+  "m1_baseline": {
+    "mean_throughput": 0.0494207252941889,
+    "mean_peak_shift_exposure": 5.0971705264144145,
+    "mean_shift_hae_pct": 40.22149046579312
+  },
+  "m3_static": {
+    "mean_throughput": 0.046474409278376864,
+    "rel_throughput_change_pct": -3.2880309868228266,
+    "mean_peak_shift_exposure": 4.8816583069060675,
+    "delta_peak_exposure": -0.21551221950834645,
+    "mean_shift_hae_pct": 37.84686394657595,
+    "delta_shift_hae_pct": -2.374626519217166
+  },
+  "m3_dynamic_rotation": {
+    "mean_throughput": 0.033103823264852436,
+    "rel_throughput_change_pct": -27.461277532242544,
+    "mean_peak_shift_exposure": 5.060188370302884,
+    "delta_peak_exposure": -0.036982156111530946,
+    "mean_shift_hae_pct": 40.88853152146182,
+    "delta_shift_hae_pct": 0.667041055668706,
+    "amplification_factor_vs_static": 0.17160120291971975
+  }
+}
