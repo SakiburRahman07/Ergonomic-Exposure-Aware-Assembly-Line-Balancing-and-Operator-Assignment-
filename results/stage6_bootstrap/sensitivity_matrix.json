@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-11-19T14:12:33",
+  "timestamp": "2026-11-20T20:47:26",
   "n_sensitivities": 18,
   "dag_sensitivities": {
     "primary_train_seed0_100": {
@@ -100,8 +100,8 @@
     {
       "dimension": "Buffer Capacity",
       "variant": "B = 1 (Tandem minimal buffer)",
-      "m1_throughput": 0.049355468478942933,
-      "m3_throughput": 0.046431363394986776,
+      "m1_throughput": 0.04935683964982715,
+      "m3_throughput": 0.04643191027835568,
       "delta_throughput_pct": -5.94,
       "m1_e_max": 5.136,
       "m3_e_max": 4.929,
@@ -111,8 +111,8 @@
     {
       "dimension": "Buffer Capacity",
       "variant": "B = 5 (Large decoupling buffer)",
-      "m1_throughput": 0.04943997593082897,
-      "m3_throughput": 0.04650929904986949,
+      "m1_throughput": 0.04944023709514024,
+      "m3_throughput": 0.046510077425771436,
       "delta_throughput_pct": -5.93,
       "m1_e_max": 5.136,
       "m3_e_max": 4.929,

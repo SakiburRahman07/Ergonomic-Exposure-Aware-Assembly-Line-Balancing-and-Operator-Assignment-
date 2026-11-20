@@ -1,4 +1,5 @@
 """v5 M4 composite objective + CRN throughput on every cross-fit split."""
+import os as _os; _os.makedirs('results/stage8_v4', exist_ok=True)  # clean-checkout safety (v4 audit)
 import importlib.util, sys, time
 import numpy as np, pandas as pd
 from concurrent.futures import ProcessPoolExecutor

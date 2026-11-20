@@ -3,6 +3,7 @@ v3 used different seeds per method (rep_seed contained m_idx) and a B-sensitivit
 Here: for every (crew, replication) one uniform matrix U[job, operation] is drawn and shared by all methods and all B;
 operation w performed by operator a at job j uses held-out instance floor(U[j,w]*n_inst[a,w]).
 Output: results/stage8_v4/partD_crn_throughput.parquet"""
+import os as _os; _os.makedirs('results/stage8_v4', exist_ok=True)  # clean-checkout safety (v4 audit)
 import importlib.util, json, sys, time
 import numpy as np, pandas as pd
 from concurrent.futures import ProcessPoolExecutor

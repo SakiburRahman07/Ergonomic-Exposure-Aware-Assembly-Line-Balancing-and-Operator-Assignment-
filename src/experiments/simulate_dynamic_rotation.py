@@ -1,7 +1,10 @@
-"""Multi-Period Dynamic Operator Rotation Simulation over an 8-Hour Shift.
+"""*** SUPERSEDED by rotation_study_v2.py: its 'rotation' keeps task sets optimised for the original operators, so the throughput loss is an operator-station mismatch effect (fixed mismatched assignments lose as much), '8-hour shift' = 2,000 jobs = ~12-20 h, peak-exposure results were omitted, and no uncertainty was reported. Do not cite its conclusions. ***
+
+Multi-Period Dynamic Operator Rotation Simulation over an 8-Hour Shift.
 Evaluates static M1, static M3(0.10), and dynamic ergonomic rotation M3_rot.
 Quantifies the amplification of ergonomic benefits over shift horizons.
 """
+import os as _os; _os.makedirs('results/experiments', exist_ok=True)  # clean-checkout safety (verification audit)
 import json
 import os
 import sys

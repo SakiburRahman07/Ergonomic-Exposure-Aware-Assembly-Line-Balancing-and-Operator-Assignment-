@@ -181,6 +181,20 @@ def main():
     op_names = ["1", "2a", "2b", "2c", "3a", "3b", "3c", "4", "5", "6", "7", "8", "9", "10", "11a", "11b", "12"]
     
     os.makedirs("results/stage5_simpy/checkpoints", exist_ok=True)
+
+    # Checkpoint provenance guard (verification audit): a checkpoint written by a different code/input version must not be
+    # silently reused (a stale batch 0 survived this resume logic in the committed v3 results).
+    import hashlib
+    _h = hashlib.sha256()
+    for _f in (__file__, alloc_path, "results/stage3_segments/heldout_evaluation_pools.json"):
+        with open(_f, "rb") as _fh: _h.update(_fh.read())
+    _fp_path = "results/stage5_simpy/checkpoints/_fingerprint.txt"
+    _fp = _h.hexdigest()
+    if not (os.path.exists(_fp_path) and open(_fp_path).read().strip() == _fp):
+        for _old in glob.glob("results/stage5_simpy/checkpoints/batch_*.parquet"):
+            os.remove(_old)
+        open(_fp_path, "w").write(_fp)
+        print("  Checkpoint fingerprint missing/changed -> cleared stale checkpoints.")
     
     n_crews = 1000
     batch_size = 50

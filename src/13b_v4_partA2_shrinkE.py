@@ -1,6 +1,7 @@
 """v4 Part A2: empirical-Bayes shrinkage of the EXPOSURE matrix only (durations/cycle-time cap stay raw, so the
 throughput-side constraint is identical to v3 and the comparison is at matched cycle-time slack).
 Appends method 'M3_0.10_shrunkE' (and eps 0.05/0.20) to partA_per_crew.parquet."""
+import os as _os; _os.makedirs('results/stage8_v4', exist_ok=True)  # clean-checkout safety (v4 audit)
 import json, sys
 import numpy as np, pandas as pd
 sys.path.insert(0, '.')

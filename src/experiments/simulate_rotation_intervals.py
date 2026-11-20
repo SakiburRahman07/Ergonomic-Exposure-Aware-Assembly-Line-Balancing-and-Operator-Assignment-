@@ -1,4 +1,6 @@
-"""Multi-Interval Dynamic Operator Rotation Simulation over an 8-Hour Shift.
+"""*** SUPERSEDED by rotation_study_v2.py (same design flaws as simulate_dynamic_rotation.py; '1/2/4-hour' labels are job counts). Do not cite its conclusions. ***
+
+Multi-Interval Dynamic Operator Rotation Simulation over an 8-Hour Shift.
 Evaluates:
 - Static M1 Baseline (No rotation)
 - Static M3(0.10) (No rotation, static ergonomic balancing)
@@ -8,6 +10,7 @@ Evaluates:
 
 Quantifies throughput penalty, peak worker exposure, and shift-level HAE across rotation frequencies.
 """
+import os as _os; _os.makedirs('results/experiments', exist_ok=True)  # clean-checkout safety (verification audit)
 import json
 import os
 import sys

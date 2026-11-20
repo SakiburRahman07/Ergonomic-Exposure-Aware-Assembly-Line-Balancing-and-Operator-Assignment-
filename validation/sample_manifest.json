@@ -1,0 +1,16 @@
+{
+ "seed": 2026,
+ "n_instances": 50,
+ "n_items": 100,
+ "strata": {
+  "000099302712|random": 24,
+  "000099302712|worst": 24,
+  "000124702712|random": 26,
+  "000124702712|worst": 26
+ },
+ "tertiles_of_skeleton_rula": [
+  3.9549,
+  4.747099999999999
+ ],
+ "operators": 30
+}

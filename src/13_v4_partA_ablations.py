@@ -3,6 +3,7 @@
 operator-matching-only, shuffled-E placebo, (3) empirical-Bayes shrinkage of the train matrices, (4) camera-neutralised exposure.
 Every variant is evaluated on the SAME held-out data with the analytic (noise-free) equivalent of the DES posture metrics.
 Output: results/stage8_v4/partA_per_crew.parquet"""
+import os as _os; _os.makedirs('results/stage8_v4', exist_ok=True)  # clean-checkout safety (v4 audit)
 import json, sys, time
 import numpy as np, pandas as pd
 sys.path.insert(0, '.')

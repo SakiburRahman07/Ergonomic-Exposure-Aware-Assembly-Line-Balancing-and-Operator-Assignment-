@@ -1,0 +1,23 @@
+{
+  "n_crews": 30,
+  "problem": "M3(0.10): min E_max s.t. C_max <= 1.10*C_max(M1), train matrices, primary DAG",
+  "dp_median_ms": 62.1251000011398,
+  "memetic_std_80x60": {
+    "feasible_rate_pct": 83.33333333333334,
+    "optimum_rate_pct": 40.0,
+    "mean_gap_among_feasible": 0.14927342994332926,
+    "median_gap_among_feasible": 0.04643131013094415,
+    "max_gap_among_feasible": 0.5499999999999998,
+    "median_ms": 1006.4922999990813,
+    "dp_speedup_median": 16.21306098960129
+  },
+  "memetic_scaled_160x120": {
+    "feasible_rate_pct": 96.66666666666667,
+    "optimum_rate_pct": 60.0,
+    "mean_gap_among_feasible": 0.06693279805942977,
+    "median_gap_among_feasible": 0.0,
+    "max_gap_among_feasible": 0.4900000000000002,
+    "median_ms": 3622.372550005821,
+    "dp_speedup_median": 59.17730533950393
+  }
+}

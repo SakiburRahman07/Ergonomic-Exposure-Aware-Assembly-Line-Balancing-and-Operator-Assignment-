@@ -1,7 +1,7 @@
 dimension,variant,m1_throughput,m3_throughput,delta_throughput_pct,m1_e_max,m3_e_max,delta_e_max,robustness
 Baseline,"Primary Design (Seed 0, B=2, alpha_c, conf>=0.67)",0.05299,0.05112,-3.53,5.136,4.929,-0.207,Baseline Reference
-Buffer Capacity,B = 1 (Tandem minimal buffer),0.049355468478942933,0.046431363394986776,-5.94,5.136,4.929,-0.207,Delta E invariant; WIP reduced to 8.09
-Buffer Capacity,B = 5 (Large decoupling buffer),0.04943997593082897,0.04650929904986949,-5.93,5.136,4.929,-0.207,Delta E invariant; WIP increased to 19.59
+Buffer Capacity,B = 1 (Tandem minimal buffer),0.04935683964982715,0.04643191027835568,-5.94,5.136,4.929,-0.207,Delta E invariant; WIP reduced to 8.09
+Buffer Capacity,B = 5 (Large decoupling buffer),0.04944023709514024,0.046510077425771436,-5.93,5.136,4.929,-0.207,Delta E invariant; WIP increased to 19.59
 Precedence DAG,"Threshold 99% (27 ideals, 22,425 maps)",0.0518,0.0502,-3.09,5.050729365909128,4.686957682578146,-0.36377168333098225,Consistent exposure reduction (-0.364 train DP)
 Precedence DAG,"Threshold 97% (21 ideals, 8,827 maps)",0.0512,0.0498,-2.73,5.0293019974251765,4.698283531873722,-0.3310184655514547,Consistent exposure reduction (-0.331 train DP)
 Precedence DAG,All-217 Trials Combined (22 edges),0.0532,0.0514,-3.38,5.057630004756354,4.65186969854888,-0.40576030620747433,Consistent exposure reduction (-0.406 train DP)

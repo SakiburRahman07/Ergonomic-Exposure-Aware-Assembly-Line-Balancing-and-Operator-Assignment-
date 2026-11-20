@@ -237,29 +237,29 @@ def main():
             "M3_0.00": {
                 "c_max_mean": float(df_m3_00["c_max"].mean()),
                 "e_max_mean": float(df_m3_00["e_max"].mean()),
-                "delta_e_vs_M1": float((df_m3_00["e_max"] - df_m1["e_max"]).mean())
+                "delta_e_vs_M1": float((df_m3_00["e_max"].to_numpy() - df_m1["e_max"].to_numpy()).mean())
             },
             "M3_0.05": {
                 "c_max_mean": float(df_m3_05["c_max"].mean()),
                 "e_max_mean": float(df_m3_05["e_max"].mean()),
-                "delta_e_vs_M1": float((df_m3_05["e_max"] - df_m1["e_max"]).mean())
+                "delta_e_vs_M1": float((df_m3_05["e_max"].to_numpy() - df_m1["e_max"].to_numpy()).mean())
             },
             "M3_0.10": {
                 "c_max_mean": float(df_m3_10["c_max"].mean()),
                 "c_max_median": float(df_m3_10["c_max"].median()),
                 "e_max_mean": float(df_m3_10["e_max"].mean()),
                 "e_max_median": float(df_m3_10["e_max"].median()),
-                "delta_e_vs_M1": float((df_m3_10["e_max"] - df_m1["e_max"]).mean())
+                "delta_e_vs_M1": float((df_m3_10["e_max"].to_numpy() - df_m1["e_max"].to_numpy()).mean())
             },
             "M3_0.20": {
                 "c_max_mean": float(df_m3_20["c_max"].mean()),
                 "e_max_mean": float(df_m3_20["e_max"].mean()),
-                "delta_e_vs_M1": float((df_m3_20["e_max"] - df_m1["e_max"]).mean())
+                "delta_e_vs_M1": float((df_m3_20["e_max"].to_numpy() - df_m1["e_max"].to_numpy()).mean())
             },
             "M3_inf": {
                 "c_max_mean": float(df_m3_inf["c_max"].mean()),
                 "e_max_mean": float(df_m3_inf["e_max"].mean()),
-                "delta_e_vs_M1": float((df_m3_inf["e_max"] - df_m1["e_max"]).mean())
+                "delta_e_vs_M1": float((df_m3_inf["e_max"].to_numpy() - df_m1["e_max"].to_numpy()).mean())
             }
         }
     }

@@ -1,3 +1,4 @@
+import os as _os; _os.makedirs('results/stage9_measurement', exist_ok=True)  # clean-checkout safety (v4 audit)
 import importlib.util, json, sys, time
 import numpy as np, pandas as pd
 from concurrent.futures import ProcessPoolExecutor

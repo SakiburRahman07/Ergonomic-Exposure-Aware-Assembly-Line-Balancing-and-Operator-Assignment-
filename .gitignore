@@ -40,3 +40,6 @@ data/*.zip
 Thumbs.db
 .vscode/
 .idea/
+
+# Expert-validation pack: rater images show study participants - never commit them
+validation/rating_pack/images/

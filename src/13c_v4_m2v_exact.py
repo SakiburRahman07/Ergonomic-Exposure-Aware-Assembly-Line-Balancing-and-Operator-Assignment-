@@ -1,4 +1,5 @@
 """Recompute M2_variance for all 1,000 crews with the audited (near-exact) solver and replace the rows in partA_per_crew.parquet."""
+import os as _os; _os.makedirs('results/stage8_v4', exist_ok=True)  # clean-checkout safety (v4 audit)
 import json, sys
 import numpy as np, pandas as pd
 from concurrent.futures import ProcessPoolExecutor

@@ -1,6 +1,9 @@
-"""Algorithmic Benchmark: Exact Dynamic Programming vs. Genetic Algorithm (GA) Baseline.
+"""*** SUPERSEDED by benchmark_ga_vs_dp_v2.py: this GA (random init, penalty fitness, no local search) found no cap-feasible solution in 18/30 crews, so 'GA fails 96.7%/83.3%' reflects a weak baseline, not GAs in general; JSON contains non-standard Infinity values. Do not cite its conclusions. ***
+
+Algorithmic Benchmark: Exact Dynamic Programming vs. Genetic Algorithm (GA) Baseline.
 Compares solution quality, optimality gaps, and runtime across 50 representative crews.
 """
+import os as _os; _os.makedirs('results/experiments', exist_ok=True)  # clean-checkout safety (verification audit)
 import json
 import os
 import sys

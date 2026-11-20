@@ -1,4 +1,5 @@
 """v5: variance-aware (throughput-aware) cycle cap and zero-slack M4. See PROPOSAL_AMENDED_v5_PREDECLARATION.md."""
+import os as _os; _os.makedirs('results/stage8_v4', exist_ok=True)  # clean-checkout safety (v4 audit)
 import sys, time
 import numpy as np, pandas as pd
 from concurrent.futures import ProcessPoolExecutor

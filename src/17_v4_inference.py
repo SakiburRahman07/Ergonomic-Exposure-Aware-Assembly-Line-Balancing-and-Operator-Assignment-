@@ -1,5 +1,6 @@
 """v4 inference over Parts A-D with operator-level pigeonhole bootstrap, Holm adjustment within declared families,
 ratio-of-means throughput, proportion of crews helped/harmed. Output: results/stage8_v4/v4_inference.json"""
+import os as _os; _os.makedirs('results/stage8_v4', exist_ok=True)  # clean-checkout safety (v4 audit)
 import json, sys
 import numpy as np, pandas as pd
 sys.path.insert(0, '.')

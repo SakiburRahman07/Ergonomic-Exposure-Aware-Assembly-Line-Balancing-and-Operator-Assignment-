@@ -1,4 +1,5 @@
 """Add M2 (sum-of-squares smoothing) to the cross-fit run (same crews, same CRN uniforms as 19_v5_m4.py) -> results/stage8_v4/v5_m2.parquet"""
+import os as _os; _os.makedirs('results/stage8_v4', exist_ok=True)  # clean-checkout safety (v4 audit)
 import importlib.util, sys, time
 import numpy as np, pandas as pd
 from concurrent.futures import ProcessPoolExecutor

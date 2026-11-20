@@ -3,6 +3,7 @@ B: HELD-OUT evaluation under alternative split seeds 0-5 and alternative train D
    (v3 reported these as in-sample 'train DP' numbers next to held-out numbers; they are not comparable.)
 C: within-camera crews (all six operators from the same camera) -> removes the camera/operator confound from the ranking.
 Output: results/stage8_v4/partB_seeds.parquet, partC_within_camera.parquet"""
+import os as _os; _os.makedirs('results/stage8_v4', exist_ok=True)  # clean-checkout safety (v4 audit)
 import itertools, sys, time
 import numpy as np, pandas as pd
 sys.path.insert(0, '.')

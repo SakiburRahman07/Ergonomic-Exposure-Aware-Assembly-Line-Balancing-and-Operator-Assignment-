@@ -4,6 +4,7 @@ v3's G7' used only additive operator effects. The real per-crew outcome is a non
 pairwise operator-by-operator terms b_{oo'} (crew composition interaction) taking a share f of the non-additive residual variance.
 Estimators compared: pigeonhole percentile CI (v3), Hajek-projection (first-order U-statistic) t-interval with n-1 df, naive crew bootstrap.
 Output: results/stage8_v4/g7_extended.json"""
+import os as _os; _os.makedirs('results/stage8_v4', exist_ok=True)  # clean-checkout safety (v4 audit)
 import itertools, json, sys, time
 import numpy as np, pandas as pd
 from concurrent.futures import ProcessPoolExecutor

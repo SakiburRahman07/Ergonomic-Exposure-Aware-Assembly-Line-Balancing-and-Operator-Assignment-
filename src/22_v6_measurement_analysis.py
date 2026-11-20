@@ -1,4 +1,5 @@
 """v6: re-run M1 / M3(0.10) / M4(0.05) / M4(0.10) on the 1,000 v3 crews under each scoring variant (held-out evaluation)."""
+import os as _os; _os.makedirs('results/stage9_measurement', exist_ok=True)  # clean-checkout safety (v4 audit)
 import importlib.util, json, sys, time
 import numpy as np, pandas as pd
 from concurrent.futures import ProcessPoolExecutor

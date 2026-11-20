@@ -1,12 +1,12 @@
 {
   "gate": "G7_prime_bootstrap_validation",
   "status": "PASS",
-  "timestamp": "2026-11-19T14:08:39",
+  "timestamp": "2026-11-20T20:47:21",
   "actual_eligible_operators": 25,
   "n_crews_approved": 1000,
   "bootstrap_replicates_B": 2000,
   "criteria": {
-    "min_coverage": 0.93,
+    "min_coverage_primary_cell": 0.93,
     "max_degenerate_rate": 0.01,
     "min_median_positive_crews": 30.0
   },
@@ -33,8 +33,10 @@
     "ess_p5": 5.998119697487326,
     "mean_ci_width_pigeonhole": 1.3523850162033255,
     "mean_ci_width_naive": 0.09972225663128007,
-    "runtime_s": 180.88815021514893
+    "runtime_s": 73.91522550582886
   },
+  "primary_cell_pass": true,
+  "hard_criteria_all_cells_pass": true,
   "all_cells": [
     {
       "n_operators": 25,
@@ -59,7 +61,7 @@
       "ess_p5": 5.998119697487326,
       "mean_ci_width_pigeonhole": 1.3523850162033255,
       "mean_ci_width_naive": 0.09972225663128007,
-      "runtime_s": 180.88815021514893
+      "runtime_s": 73.91522550582886
     },
     {
       "n_operators": 25,
@@ -84,7 +86,7 @@
       "ess_p5": 5.999841248104521,
       "mean_ci_width_pigeonhole": 0.7954209817545527,
       "mean_ci_width_naive": 0.07299581976194887,
-      "runtime_s": 183.59384655952454
+      "runtime_s": 73.54860377311707
     },
     {
       "n_operators": 25,
@@ -109,7 +111,7 @@
       "ess_p5": 5.990105079555063,
       "mean_ci_width_pigeonhole": 2.1731475748139903,
       "mean_ci_width_naive": 0.1450447771464709,
-      "runtime_s": 183.40808725357056
+      "runtime_s": 73.92447304725647
     },
     {
       "n_operators": 25,
@@ -134,7 +136,7 @@
       "ess_p5": 5.998119697487326,
       "mean_ci_width_pigeonhole": 1.2842494073905073,
       "mean_ci_width_naive": 0.0840474445607621,
-      "runtime_s": 180.17408633232117
+      "runtime_s": 73.99890446662903
     },
     {
       "n_operators": 25,
@@ -159,7 +161,7 @@
       "ess_p5": 5.999841248104521,
       "mean_ci_width_pigeonhole": 0.6721100819263629,
       "mean_ci_width_naive": 0.04967151937793399,
-      "runtime_s": 178.87728142738342
+      "runtime_s": 73.93003559112549
     },
     {
       "n_operators": 25,
@@ -184,7 +186,7 @@
       "ess_p5": 5.990105079555063,
       "mean_ci_width_pigeonhole": 2.131932427305046,
       "mean_ci_width_naive": 0.13467826067082947,
-      "runtime_s": 190.58964037895203
+      "runtime_s": 74.04686164855957
     },
     {
       "n_operators": 20,
@@ -209,7 +211,7 @@
       "ess_p5": 4.705192629815746,
       "mean_ci_width_pigeonhole": 1.4515883456490226,
       "mean_ci_width_naive": 0.09773817423945662,
-      "runtime_s": 189.68359971046448
+      "runtime_s": 72.41946291923523
     },
     {
       "n_operators": 30,
@@ -234,7 +236,7 @@
       "ess_p5": 6.823516783577053,
       "mean_ci_width_pigeonhole": 1.2833042443624278,
       "mean_ci_width_naive": 0.10136940457091285,
-      "runtime_s": 91.3775634765625
+      "runtime_s": 55.75031399726868
     },
     {
       "n_operators": 41,
@@ -259,11 +261,9 @@
       "ess_p5": 7.8489286776568274,
       "mean_ci_width_pigeonhole": 1.20013297178139,
       "mean_ci_width_naive": 0.10407182232123116,
-      "runtime_s": 91.9125394821167
+      "runtime_s": 56.617050647735596
     }
   ],
-  "total_runtime_seconds": 273.047269821167,
-  "primary_cell_pass": true,
-  "hard_criteria_all_cells_pass": true,
+  "total_runtime_seconds": 130.61669158935547,
   "notes": "Gate G7' PASS. Actual eligible pool n=25 achieves 94.4% coverage (vs 10.7% naive) at baseline sa=0.30, se=0.50 with 0.024% degenerate replicates and median 45 positively weighted crews. At n=30 coverage is 94.6% and n=41 coverage is 96.8%. Boundary under-coverage at n=20 (90.9%) replicates proposal prototype prediction (91.0%) confirming necessity of n=25 >= 12."
 }
