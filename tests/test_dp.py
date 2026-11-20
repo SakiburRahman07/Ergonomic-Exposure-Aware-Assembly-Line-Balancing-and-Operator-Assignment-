@@ -18,6 +18,9 @@ import numpy as np
 sys.path.insert(0, '.')
 sys.path.insert(0, 'stage0/scripts')
 
+if len(sys.argv) < 2 or not os.path.exists(sys.argv[1]):
+    sys.argv = ['split_dag_v3.py', 'stage0/labels']
+
 from src.ergo.dp_solver import ExactDPSolver, get_order_ideals, count_feasible_maps
 import split_dag_v3 as s_dag
 

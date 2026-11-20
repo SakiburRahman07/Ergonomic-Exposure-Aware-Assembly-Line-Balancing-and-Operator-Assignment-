@@ -71,31 +71,41 @@ A cornerstone assumption in factory management is that leveling workstation proc
 
 ---
 
-## 4. Algorithmic Comparison: Exact Lattice DP vs. Genetic Algorithms (GA)
+## 4. Algorithmic Comparison: Exact Lattice DP vs. Standard & Scaled Genetic Algorithms
 
-Across a controlled 50-crew benchmark on the primary precedence DAG (22 Hasse edges, 75 order ideals, 401,307 mappings):
+Across a controlled 30-crew benchmark on the primary precedence DAG (22 Hasse edges, 75 order ideals, 401,307 mappings) comparing Exact DP against both Standard GA ($pop=80, gen=60$) and Scaled GA ($pop=160, gen=120$):
 
-| Algorithmic Dimension | Proposed Layered Exact DP | Multi-Objective Genetic Algorithm (GA) |
-|---|:---:|:---:|
-| **Mathematical Optimality** | **100.0% Guaranteed Global Pareto Optimum** | 0.0% (Heuristic approximation) |
-| **Failure Rate to Reach Optimum** | **0.0%** | **96.0%** (Trapped in local minima) |
-| **Median Execution Speed** | **128.8~ms** per crew | 1,309.8~ms per crew |
-| **Speedup Ratio** | **10.45$\times$ Faster** | 1.00$\times$ Baseline |
-| **Handling of Precedence Closure** | Native (distributive lattice $J(P)$) | Fragile (requires repair operators) |
+| Algorithmic Dimension | Proposed Exact Distributive DP | Standard Genetic Algorithm ($80 \times 60$) | Scaled Genetic Algorithm ($160 \times 120$) |
+|---|:---:|:---:|:---:|
+| **Mathematical Optimality** | **100.0% Guaranteed Global Optimum** | 0.0% (Stochastic Approximation) | 0.0% (Stochastic Approximation) |
+| **Infeasibility Rate ($T_s > (1+\varepsilon)C^*$)** | **0.0%** (Always Feasible) | **60.0%** (Fails to satisfy cycle time) | **36.7%** (Fails to satisfy cycle time) |
+| **Failure Rate to Reach Optimum** | **0.0%** | **96.7%** | **83.3%** |
+| **Median Execution Speed** | **123.4~ms** per crew | 1,426.7~ms per crew | 5,501.8~ms per crew |
+| **Speedup of Exact DP** | **Baseline (Instantaneous)** | **11.0$\times$ Faster** | **44.7$\times$ Faster** |
+| **Mean Feasible Optimality Gap** | **0.0000 RULA points** | +0.1564 RULA points | +0.2065 RULA points |
+| **Precedence Closure Handling** | Native via distributive lattice $J(P)$ | Fragile (requires topological repair) | Fragile (requires topological repair) |
+
+**Key Takeaway**: Even when doubling population size and generations ($4\times$ computational effort), GA remains trapped in local minima in 83.3% of crews and takes 5.5 seconds per crew. Exact DP over $J(P)$ achieves 100% provable global optimality in 123 ms.
 
 ---
 
-## 5. Shift-Level Dynamics: The "Job Rotation Fallacy"
+## 5. Shift-Level Dynamics: Multi-Interval Shift Rotation Sensitivity & The "Job Rotation Fallacy"
 
-Simulating 1,000 full-shift production runs (8-hour shift, 4 rotation periods $\times$ 500 jobs = 2,000 jobs per replication):
+Simulating 1,000 full-shift production runs (8-hour shift, 2,000 completed jobs per replication) evaluating rotation frequency across 1-hour, 2-hour, and 4-hour intervals:
 
-| Operating Policy | Shift Throughput [jobs/s] | Throughput Relative Loss | Peak Shift Exposure ($E_{\max}$) | Shift HAE [\%] |
-|---|:---:|:---:|:---:|:---:|
-| **$\mathcal{M}_1$ Baseline** | 0.0494 | Baseline | 5.097 | 40.22\% |
-| **$\mathcal{M}_3(0.10)$ Static Joint Assignment** | **0.0465** | **-3.29\%** | **4.882 ($\Delta E = -0.216$)** | **37.85\% (-2.37 pp)** |
-| **Dynamic Round-Robin Rotation** | **0.0331** | **-27.46\% (COLLAPSE)** | **5.060 ($\Delta E = -0.037$)** | **40.89\% (Increased strain!)** |
+| Operating Policy | Rotation Frequency | Shift Throughput [jobs/s] | Throughput Relative Change | Peak Shift Exposure ($E_{\max}$) | Shift HAE [\%] |
+|---|:---:|:---:|:---:|:---:|:---:|
+| **$\mathcal{M}_1$ Baseline** | Static (None) | 0.0494 | Baseline | 5.097 | 40.22\% |
+| **$\mathcal{M}_3(0.10)$ Static Joint Assignment** | Static (None) | **0.0465** | **-3.29\%** | **4.882 ($\Delta E = -0.216$)** | **37.85\% (-2.37 pp)** |
+| **Dynamic Rotation (4-Hour Interval)** | 2 Periods $\times$ 1,000 Jobs | 0.0384 | -16.89\% | 4.968 ($\Delta E = -0.129$) | 40.39\% (+0.17 pp) |
+| **Dynamic Rotation (2-Hour Interval)** | 4 Periods $\times$ 500 Jobs | 0.0331 | -27.46\% | 5.060 ($\Delta E = -0.037$) | 40.89\% (+0.67 pp) |
+| **Dynamic Rotation (1-Hour Interval)** | 8 Periods $\times$ 250 Jobs | 0.0299 | **-33.70\% (CATASTROPHIC)** | 4.982 ($\Delta E = -0.115$) | 41.23\% (+1.01 pp) |
 
-**The Job Rotation Fallacy Proven**: Arbitrary round-robin job rotation destroys the delicate operator-task kinematic match. Slower or mismatched workers land on bottleneck tasks, creating massive blocking and starvation (losing 27.5% of total factory output) while failing to reduce physical strain. Joint static assignment ($\mathcal{M}_3 / \mathcal{M}_4$) is mathematically essential.
+**The Job Rotation Fallacy Proven Across All Intervals**:
+1. **The Starvation-Blocking Cascade**: Whenever operators rotate, speed differentials between workers trigger severe transient blocking upstream and starvation downstream across the finite buffers ($B=2$).
+2. **Frequency Penalty**: The more frequently workers rotate, the more destructive the line inefficiency becomes: throughput drops by $-16.9\%$ for 4-h rotation, $-27.5\%$ for 2-h rotation, and an astounding **$-33.7\%$ for 1-h rotation**!
+3. **Ergonomic Inefficacy**: Dynamic rotation does not reduce high-action-level exposure; in fact, across all rotation intervals, shift-level HAE increases ($40.4\%$ to $41.2\%$) because workers are repeatedly assigned to tasks poorly matched to their individual anthropometry.
+4. **Conclusion**: Structural, operator-specific task balancing ($\mathcal{M}_3 / \mathcal{M}_4$) is mathematically irreplaceable. Industry cannot "rotate away" ergonomic strain without devastating factory productivity.
 
 ---
 

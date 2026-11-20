@@ -1,0 +1,45 @@
+{
+  "n_crews": 100,
+  "n_replications": 10,
+  "total_shift_simulations": 1000,
+  "shift_hours": 8.0,
+  "m1_baseline": {
+    "mean_throughput": 0.0494207252941889,
+    "mean_peak_exposure": 5.0971705264144145,
+    "mean_hae_pct": 40.22149046579312
+  },
+  "m3_static": {
+    "mean_throughput": 0.046474409278376864,
+    "rel_throughput_change_pct": -3.2880309868228266,
+    "mean_peak_exposure": 4.8816583069060675,
+    "delta_peak_exposure": -0.21551221950834648,
+    "mean_hae_pct": 37.84686394657596
+  },
+  "rotation_1h": {
+    "interval_hours": 1.0,
+    "periods": 8,
+    "mean_throughput": 0.02989424051771798,
+    "rel_throughput_change_pct": -33.7037000286088,
+    "mean_peak_exposure": 4.982334408038016,
+    "delta_peak_exposure": -0.11483611837639811,
+    "mean_hae_pct": 41.23257861003772
+  },
+  "rotation_2h": {
+    "interval_hours": 2.0,
+    "periods": 4,
+    "mean_throughput": 0.03310468312677194,
+    "rel_throughput_change_pct": -27.457107575565374,
+    "mean_peak_exposure": 5.06020679827944,
+    "delta_peak_exposure": -0.03696372813497514,
+    "mean_hae_pct": 40.88999388681037
+  },
+  "rotation_4h": {
+    "interval_hours": 4.0,
+    "periods": 2,
+    "mean_throughput": 0.038434194746125944,
+    "rel_throughput_change_pct": -16.88777141520492,
+    "mean_peak_exposure": 4.968152240944905,
+    "delta_peak_exposure": -0.12901828546950941,
+    "mean_hae_pct": 40.390974157109326
+  }
+}

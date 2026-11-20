@@ -202,9 +202,15 @@ def main():
     results = []
     dp_times = []
     ga_times = []
+    ga_scaled_times = []
     m3_gaps = []
+    m3_scaled_gaps = []
     
-    for idx, c in enumerate(crews):
+    # Benchmark across 30 representative crews for comprehensive scaling comparison
+    benchmark_crews = crews[:30]
+    print(f"Benchmarking {len(benchmark_crews)} distinct crews across DP, Standard GA (80x60), and Scaled GA (160x120)...")
+
+    for idx, c in enumerate(benchmark_crews):
         t_crew = t_train[list(c), :]
         e_crew = e_train[list(c), :]
         
@@ -217,55 +223,73 @@ def main():
         c_max_dp = res["M1"]["c_max"]
         e_max_dp = res["M3_0.10"]["e_max"]
         
-        # 2. Genetic Algorithm
-        ga = GeneticAlgorithmALBP(C0, t_train, e_train, c, n_stations=6, pop_size=80, generations=60, seed=42 + idx)
+        # 2. Standard Genetic Algorithm (pop=80, generations=60)
+        ga_std = GeneticAlgorithmALBP(C0, t_train, e_train, c, n_stations=6, pop_size=80, generations=60, seed=42 + idx)
         t0 = time.perf_counter()
-        ga_c_max, ga_e_max = ga.solve(c_max_dp, eps=0.10)
+        ga_c_max, ga_e_max = ga_std.solve(c_max_dp, eps=0.10)
         t_ga = (time.perf_counter() - t0) * 1000.0 # ms
         ga_times.append(t_ga)
-        
-        # Optimality gap
         gap_e = ga_e_max - e_max_dp
         m3_gaps.append(gap_e)
+
+        # 3. Scaled Genetic Algorithm (pop=160, generations=120)
+        ga_scl = GeneticAlgorithmALBP(C0, t_train, e_train, c, n_stations=6, pop_size=160, generations=120, seed=1042 + idx)
+        t0 = time.perf_counter()
+        ga_scl_c_max, ga_scl_e_max = ga_scl.solve(c_max_dp, eps=0.10)
+        t_ga_scl = (time.perf_counter() - t0) * 1000.0 # ms
+        ga_scaled_times.append(t_ga_scl)
+        gap_scl = ga_scl_e_max - e_max_dp
+        m3_scaled_gaps.append(gap_scl)
         
         results.append({
             "crew_sample_id": idx,
             "crew_indices": list(c),
             "dp_runtime_ms": round(t_dp, 2),
             "ga_runtime_ms": round(t_ga, 2),
-            "speedup_dp_vs_ga": round(t_ga / max(t_dp, 1e-3), 1),
+            "ga_scaled_runtime_ms": round(t_ga_scl, 2),
+            "speedup_dp_vs_ga_std": round(t_ga / max(t_dp, 1e-3), 1),
+            "speedup_dp_vs_ga_scaled": round(t_ga_scl / max(t_dp, 1e-3), 1),
             "dp_c_max": round(c_max_dp, 3),
             "ga_c_max": round(ga_c_max, 3),
+            "ga_scaled_c_max": round(ga_scl_c_max, 3),
             "dp_e_max": round(e_max_dp, 3),
             "ga_e_max": round(ga_e_max, 3),
-            "optimality_gap_rula": round(gap_e, 4),
-            "ga_reached_optimum": bool(gap_e <= 1e-4)
+            "ga_scaled_e_max": round(ga_scl_e_max, 3),
+            "optimality_gap_rula_std": round(gap_e, 4),
+            "optimality_gap_rula_scaled": round(gap_scl, 4),
+            "ga_std_reached_optimum": bool(gap_e <= 1e-4),
+            "ga_scaled_reached_optimum": bool(gap_scl <= 1e-4)
         })
         
-        if (idx + 1) % 10 == 0 or idx == len(crews) - 1:
-            print(f"  Processed {idx + 1}/{len(crews)} crews: DP median {np.median(dp_times):.1f}ms, GA median {np.median(ga_times):.1f}ms (Speedup: {np.median(ga_times)/np.median(dp_times):.1f}x), GA Opt Gap: {np.mean(m3_gaps):.4f}")
+        if (idx + 1) % 5 == 0 or idx == len(benchmark_crews) - 1:
+            print(f"  Processed {idx + 1}/{len(benchmark_crews)} crews: DP median {np.median(dp_times):.1f}ms | GA-Std {np.median(ga_times):.1f}ms (Gap: {np.mean(m3_gaps):.4f}) | GA-Scaled {np.median(ga_scaled_times):.1f}ms (Gap: {np.mean(m3_scaled_gaps):.4f})")
             
     df = pd.DataFrame(results)
     df.to_parquet("results/experiments/ga_benchmark_results.parquet", index=False)
     
     summary = {
-        "n_benchmark_crews": len(crews),
+        "n_benchmark_crews": len(benchmark_crews),
         "mean_dp_runtime_ms": float(np.mean(dp_times)),
         "median_dp_runtime_ms": float(np.median(dp_times)),
-        "mean_ga_runtime_ms": float(np.mean(ga_times)),
-        "median_ga_runtime_ms": float(np.median(ga_times)),
-        "mean_speedup_dp_over_ga": float(np.mean(df["speedup_dp_vs_ga"])),
-        "median_speedup_dp_over_ga": float(np.median(df["speedup_dp_vs_ga"])),
-        "ga_failure_to_reach_global_optimum_rate_pct": float(100.0 * np.mean(df["optimality_gap_rula"] > 1e-4)),
-        "mean_ga_optimality_gap_rula": float(np.mean(df["optimality_gap_rula"])),
-        "max_ga_optimality_gap_rula": float(np.max(df["optimality_gap_rula"])),
+        "mean_ga_std_runtime_ms": float(np.mean(ga_times)),
+        "median_ga_std_runtime_ms": float(np.median(ga_times)),
+        "mean_ga_scaled_runtime_ms": float(np.mean(ga_scaled_times)),
+        "median_ga_scaled_runtime_ms": float(np.median(ga_scaled_times)),
+        "median_speedup_dp_over_ga_std": float(np.median(df["speedup_dp_vs_ga_std"])),
+        "median_speedup_dp_over_ga_scaled": float(np.median(df["speedup_dp_vs_ga_scaled"])),
+        "ga_std_failure_rate_pct": float(100.0 * np.mean(df["optimality_gap_rula_std"] > 1e-4)),
+        "ga_scaled_failure_rate_pct": float(100.0 * np.mean(df["optimality_gap_rula_scaled"] > 1e-4)),
+        "mean_ga_std_optimality_gap_rula": float(np.mean(df["optimality_gap_rula_std"])),
+        "mean_ga_scaled_optimality_gap_rula": float(np.mean(df["optimality_gap_rula_scaled"])),
+        "max_ga_std_optimality_gap_rula": float(np.max(df["optimality_gap_rula_std"])),
+        "max_ga_scaled_optimality_gap_rula": float(np.max(df["optimality_gap_rula_scaled"])),
         "dp_global_optimality_guarantee_pct": 100.0
     }
     
     with open("results/experiments/ga_benchmark_results.json", "w") as f:
         json.dump(summary, f, indent=2)
         
-    print("\nBenchmark Summary:")
+    print("\nBenchmark Summary (Exact DP vs Standard GA vs Scaled GA):")
     print(json.dumps(summary, indent=2))
 
 if __name__ == "__main__":
