@@ -24,13 +24,14 @@
 
 \title{Ergonomic-Exposure-Aware Assembly Line Balancing and Operator Assignment: Integrating 3D Skeletal Kinematics, Exact Lattice Dynamic Programming, and Stochastic Digital Twins}
 
-\author{Research~Engineering~Team,~\IEEEmembership{Senior~Member,~IEEE,}
-        Operations~Research~and~Industrial~Engineering~Group%
-\thanks{Manuscript received November 20, 2026. This research addresses human-centric assembly line optimization under Industry 5.0 paradigm.}%
-\thanks{The authors are with the Department of Industrial Engineering and Operations Research.}}
+\author{Md~Sakibur~Rahman,
+        Ahsanul~Haque~Hasib,
+        and~M~M~A~Hashem,~\IEEEmembership{Senior~Member,~IEEE}%
+\thanks{Manuscript received November 20, 2026. This research addresses human-centric assembly line optimization under the Industry 5.0 paradigm.}%
+\thanks{The authors are with the Department of Computer Science and Engineering, Khulna University of Engineering \& Technology, Khulna 9203, Bangladesh (e-mail: sakiburrahman11.msr@gmail.com; ahsanulhasib2@gmail.com; hashem@cse.kuet.ac.bd).}}
 
 \markboth{IEEE Transactions on Automation Science and Engineering,~Vol.~XX, No.~X, November~2026}%
-{Research Engineering Team: Ergonomic-Exposure-Aware Assembly Line Balancing}
+{Rahman \MakeLowercase{\textit{et al.}}: Ergonomic-Exposure-Aware Assembly Line Balancing}
 
 \maketitle
 
@@ -53,7 +54,7 @@ In the classical Assembly Line Balancing Problem (ALBP), reviewed comprehensivel
 However, modern biomechanical analytics reveal a fundamental flaw in this assumption: **postural strain is not proportional to task duration**. In an empirical mixed-effects analysis across 217 physical assembly trials, we uncover a statistically significant negative association ($\beta = -0.0577, p = 4.65 \times 10^{-6}$) between operation duration and posture exposure: fast task execution is frequently achieved through aggressive forward trunk flexion and awkward reaching, while slower execution permits neutral joint alignments. Leveling task durations ($M2$) clusters short, high-speed, kinematically intense operations onto specific workstations, actively concentrating physical strain into severe ergonomic hotspots.
 
 \subsection{Thesis Insight and Contributions}
-In this research, we propose a unified, mathematically exact, and empirically verified framework that resolves the \emph{Productivity-Strain-Heterogeneity Trilemma}. By coupling continuous 3D skeletal kinematic tracking from the HA4M benchmark dataset (Xu et al., 2022)~\cite{xu2022} with exact Dynamic Programming over the distributive lattice of poset order ideals and stochastic discrete-event digital twins (Law, 2015)~\cite{law2015}, we prove that ergonomic optimization cannot be treated as a secondary post-hoc audit, but must be solved jointly with worker assignment.
+In this research, we propose a unified, mathematically exact, and empirically verified framework that resolves the \emph{Productivity-Strain-Heterogeneity Trilemma}. By coupling continuous 3D skeletal kinematic tracking from the HA4M benchmark dataset (Cicirelli et al., 2022)~\cite{cicirelli2022} with exact Dynamic Programming over the distributive lattice of poset order ideals and stochastic discrete-event digital twins (Law, 2015)~\cite{law2015}, we prove that ergonomic optimization cannot be treated as a secondary post-hoc audit, but must be solved jointly with worker assignment.
 
 The key contributions of this paper are:
 \begin{enumerate}
@@ -70,7 +71,7 @@ The key contributions of this paper are:
 Otto \& Scholl (2011)~\cite{otto2011} pioneered ergonomics-oriented line balancing (ALB-E) by incorporating upper bounds on cumulative energy expenditure into mathematical programming models. Battini et al. (2016)~\cite{battini2016} introduced the Ergo-ALBP model combining line balancing with observational indices (OCRA). However, existing ALB-E models universally treat ergonomic scores as static constants intrinsic to tasks, assuming homogeneous worker performance. Our empirical evidence demonstrates that different human operators performing identical tasks adopt radically divergent joint kinematics, rendering static task-level indices obsolete.
 
 \subsection{Computer Vision and Biomechanical Pose Estimation}
-Traditional ergonomic assessment relies on manual observational tools such as Rapid Upper Limb Assessment (RULA; McAtamney \& Corlett, 1993)~\cite{mcatamney1993} and Rapid Entire Body Assessment (REBA; Hignett \& McAtamney, 2000)~\cite{hignett2000}. Computer vision advances have enabled automated 3D skeletal tracking via RGB-D depth sensors. The HA4M benchmark dataset (Xu et al., 2022)~\cite{xu2022} provides high-fidelity multi-view 3D skeletal trajectories for complex physical assembly. While prior computer vision papers focus purely on offline posture monitoring, we directly integrate empirical continuous kinematic distributions into closed-loop combinatorial optimization.
+Traditional ergonomic assessment relies on manual observational tools such as Rapid Upper Limb Assessment (RULA; McAtamney \& Corlett, 1993)~\cite{mcatamney1993} and Rapid Entire Body Assessment (REBA; Hignett \& McAtamney, 2000)~\cite{hignett2000}. Computer vision advances have enabled automated 3D skeletal tracking via RGB-D depth sensors. The HA4M benchmark dataset (Cicirelli et al., 2022)~\cite{cicirelli2022} provides high-fidelity multi-view 3D skeletal trajectories for complex physical assembly. While prior computer vision papers focus purely on offline posture monitoring, we directly integrate empirical continuous kinematic distributions into closed-loop combinatorial optimization.
 
 \subsection{Multi-Way Clustered Statistical Inference}
 When evaluating synthetic crews drawn from a finite operator pool, error terms are non-independent due to shared operator random effects. Naive bootstrap resampling of crews violates exchangeability, producing artificially narrow confidence bounds. Owen (2007)~\cite{owen2007} established the pigeonhole bootstrap for crossed two-way clustering, providing mathematically consistent standard error bounds.
@@ -382,7 +383,7 @@ Therefore, arbitrary job rotation cannot substitute for structural, operator-spe
 In accordance with the FAIR Data Principles, all simulation models, exact DP solvers, and data processing pipelines are open-source and publicly hosted on GitHub at: \url{https://github.com/SakiburRahman07/Ergonomic-Exposure-Aware-Assembly-Line-Balancing-and-Operator-Assignment-}. All 217 raw HA4M skeletal tracking trajectories, segmented optimization matrices, simulation trace logs, and figures are permanently deposited on Zenodo with persistent Digital Object Identifier \texttt{10.5281/zenodo.1412026} under Creative Commons CC-BY 4.0 license.
 
 \subsection{CRediT Author Contributions Statement}
-Author roles follow the standardized CRediT taxonomy: \emph{Conceptualization, Methodology, Software, Formal Analysis, Writing -- Original Draft}: Lead Author; \emph{Data Curation, Biomechanical Investigation, Validation}: Co-Authors; \emph{Visualization, Review \& Editing, Project Administration, Funding Acquisition}: Senior Investigators.
+Author roles follow the standardized CRediT taxonomy: \emph{Conceptualization, Methodology, Software, Formal Analysis, Writing -- Original Draft}: Md Sakibur Rahman; \emph{Data Curation, Biomechanical Investigation, Simulation Validation, Visualization}: Ahsanul Haque Hasib; \emph{Supervision, Investigation, Formal Proof Verification, Review \& Editing, Project Administration}: M M A Hashem.
 
 \subsection{Compliance with IEEE Policy on Generative AI}
 In compliance with IEEE Publishing Guidelines, generative artificial intelligence tools (Google Antigravity / DeepMind Gemini 3.8 Flash) were utilized strictly as computational and drafting assistants for running automated simulation batches, compiling LaTeX scaffolding, and executing algorithmic audit tests. All mathematical models, theorem proofs, optimization formulations, and physical interpretations were conceived, verified, and approved by the human authors, who assume sole intellectual accountability.
@@ -397,7 +398,7 @@ This study presented a unified, mathematically exact, and empirically validated 
 \bibitem{battini2016} D. Battini et al., ``Ergonomics in assembly line balancing: A new model and a case study,'' \emph{Int. J. Prod. Res.}, vol. 54, no. 8, pp. 2411--2428, 2016.
 \bibitem{mcatamney1993} L. McAtamney and E. N. Corlett, ``RULA: a survey method for the investigation of work-related upper limb disorders,'' \emph{Appl. Ergon.}, vol. 24, no. 2, pp. 91--99, 1993.
 \bibitem{hignett2000} S. Hignett and L. McAtamney, ``Rapid entire body assessment (REBA),'' \emph{Appl. Ergon.}, vol. 31, no. 2, pp. 201--205, 2000.
-\bibitem{xu2022} Z. Xu et al., ``HA4M: A human-to-robot assembly dataset for industrial scenarios,'' in \emph{Proc. IEEE/RSJ IROS}, 2022, pp. 12871--12878.
+\bibitem{cicirelli2022} G. Cicirelli et al., ``The HA4M dataset: Multi-modal monitoring of an assembly task for human action recognition in manufacturing,'' \emph{Sci. Data}, vol. 9, no. 1, p. 745, 2022.
 \bibitem{owen2007} A. B. Owen, ``The pigeonhole bootstrap,'' \emph{Ann. Appl. Stat.}, vol. 1, no. 2, pp. 386--411, 2007.
 \bibitem{cameron2011} A. C. Cameron et al., ``Robust inference with multiway clustering,'' \emph{J. Bus. Econ. Stat.}, vol. 29, no. 2, pp. 238--249, 2011.
 \bibitem{law2015} A. M. Law, \emph{Simulation Modeling and Analysis}, 5th ed. McGraw-Hill, 2015.

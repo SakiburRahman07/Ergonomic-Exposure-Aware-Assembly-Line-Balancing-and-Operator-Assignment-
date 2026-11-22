@@ -8,15 +8,11 @@
 
 # Ergonomic-Exposure-Aware Assembly Line Balancing and Operator Assignment: Integrating 3D Skeletal Kinematics, Exact Lattice Dynamic Programming, and Stochastic Digital Twins
 
-**Sakibur Rahman**, **Co-Author One**, and **Co-Author Two**  
-Department of Industrial and Production Engineering  
-Dhaka, Bangladesh  
-sakibur.rahman@ieom-research.org  
-
-**Research Advisory Group**  
-A. Leon Linton Department of Mechanical, Robotics and Industrial Engineering  
-Lawrence Technological University, Southfield, MI 48075, USA  
-advisory@ltu.edu  
+**Md Sakibur Rahman**, **Ahsanul Haque Hasib**, and **M M A Hashem**  
+Department of Computer Science and Engineering  
+Khulna University of Engineering & Technology  
+Khulna 9203, Bangladesh  
+sakiburrahman11.msr@gmail.com, ahsanulhasib2@gmail.com, hashem@cse.kuet.ac.bd  
 
 </div>
 
@@ -256,6 +252,8 @@ Shetty, D., Ali, A. and Cummings, R., A model to assess lean thinking manufactur
 ---
 
 ## Biographies
-**Sakibur Rahman** is an industrial engineering researcher specializing in combinatorial optimization, stochastic discrete-event simulation, and human factors engineering. His research integrates markerless 3D pose tracking, exact dynamic programming over poset lattices, and digital twin simulation to design ergonomically safe and operationally productive manufacturing systems.
+**Md Sakibur Rahman** is a researcher in the Department of Computer Science and Engineering at Khulna University of Engineering & Technology (KUET), Khulna, Bangladesh. His research interests include combinatorial optimization, dynamic programming over partially ordered sets, 3D computer vision, and human factors in manufacturing engineering.
 
-**Research Advisory Group** at Lawrence Technological University conducts applied and fundamental research in manufacturing systems design, discrete-event simulation, lean operations, and industrial ergonomics. The group collaborates actively with industrial partners in automotive, aerospace, and advanced manufacturing sectors on worker safety, line balancing, and digital twin implementations.
+**Ahsanul Haque Hasib** is a researcher in the Department of Computer Science and Engineering at Khulna University of Engineering & Technology (KUET), Khulna, Bangladesh. His research focuses on stochastic discrete-event simulation, machine learning applications in industrial automation, algorithm engineering, and digital twin systems.
+
+**M M A Hashem** is a Professor in the Department of Computer Science and Engineering at Khulna University of Engineering & Technology (KUET), Khulna, Bangladesh. He earned his Ph.D. in Computer Science and Engineering. His research areas include intelligent systems, soft computing, machine learning, optimization, and human-centric computational modeling. He has authored numerous publications in leading peer-reviewed journals and international conference proceedings and has supervised extensive graduate and undergraduate research.
