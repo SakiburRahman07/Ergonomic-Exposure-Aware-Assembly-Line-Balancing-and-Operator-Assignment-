@@ -14,6 +14,12 @@ brain/
 academic-research-skills/
 temp_skills/
 humanizer/
+temp_repos/
+cs-paper-figure-skill/
+codex-paper-figure-skill/
+Auto-claude-code-research-in-sleep/
+latex-document-skill/
+Research-Paper-Writing-Skills/
 
 # Python Bytecode & Cache
 __pycache__/
