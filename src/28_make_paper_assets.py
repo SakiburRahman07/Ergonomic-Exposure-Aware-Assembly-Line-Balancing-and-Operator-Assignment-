@@ -143,7 +143,7 @@ hi_r = ops.sort_values('train_mean_rula', ascending=False).head(3).operation_nam
 # ---------------------------------------------------------------- cross-fit table
 order = [('M1', '$M1$ (min cycle time)'), ('M2', '$M2$ (smoothing)'), ('M3_0.10', '$M3(0.10)$'), ('M4_0.05', '$M4(0.05)$'), ('M4_0.10', '$M4(0.10)$')]
 with open('paper/tables/table_crossfit.tex', 'w', encoding='utf8') as fh:
-    fh.write("\\begin{table*}[t]\n\\centering\\small\n\\caption{$M1$--$M4$ on held-out data (10 trial-level splits, 3,000 crews, common random numbers). Entries are differences from $M1$ with 95\\% operator-level pigeonhole CIs; ``time at RULA$\\ge5$'' is the pooled share over stations. $M4$ and the cross-fit were designed after the single-split results (post-hoc).}\n\\label{tab:crossfit}\n")
+    fh.write("\\begin{table*}[t]\n\\centering\\small\n\\caption{$M1$--$M4$ on held-out data (10 trial-level splits, 3,000 crews, common random numbers). Entries are differences from $M1$ with 95\\% operator-level pigeonhole CIs; ``time at RULA$\\ge5$'' is the pooled share over stations. $M4$ and the cross-fit were designed after the single-split results (post-hoc).}\n\\label{tab:crossfit}\n\\resizebox{\\textwidth}{!}{\n")
     fh.write("\\begin{tabular}{lccccccc}\n\\toprule\nModel & $E_{\\max}$ & $\\Delta E_{\\max}$ & $\\Delta$ dose [s/job] & $\\Delta$ time RULA$\\ge5$ [pp] & Throughput [jobs/s] & $\\Delta$ throughput & Helped / harmed \\\\\n\\midrule\n")
     for k, lab in order:
         r = ft.loc[k]
@@ -152,7 +152,7 @@ with open('paper/tables/table_crossfit.tex', 'w', encoding='utf8') as fh:
             thr = r.d_thr.replace('%', '\\%'); hlp = r.helped.replace('%', '\\%')
             dd = parse(r.d_dose); hh = parse(r.d_HAE_pooled)
             fh.write(f"{lab} & {r.E_max:.3f} & {r.d_E_max} & {dd[0]:+.2f} [{dd[1]:+.2f}, {dd[2]:+.2f}] & {hh[0]:+.2f} [{hh[1]:+.2f}, {hh[2]:+.2f}] & {r.thr:.5f} & {thr} & {hlp} \\\\\n")
-    fh.write("\\bottomrule\n\\end{tabular}\n\\end{table*}\n")
+    fh.write("\\bottomrule\n\\end{tabular}\n}\n\\end{table*}\n")
 
 # ---------------------------------------------------------------- GA and rotation tables
 with open('paper/tables/table_ga.tex', 'w', encoding='utf8') as fh:
