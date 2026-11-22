@@ -85,8 +85,11 @@ def make_figure_1():
     
     plt.tight_layout()
     os.makedirs("results/stage7_figures", exist_ok=True)
+    os.makedirs("paper/figures", exist_ok=True)
     plt.savefig("results/stage7_figures/fig1_skeleton_rula_timeseries.png")
     plt.savefig("results/stage7_figures/fig1_skeleton_rula_timeseries.pdf")
+    plt.savefig("paper/figures/fig1_skeleton_rula_timeseries.png")
+    plt.savefig("paper/figures/fig1_skeleton_rula_timeseries.pdf")
     plt.close()
     print("  -> Saved fig1_skeleton_rula_timeseries (.png and .pdf)")
 
@@ -256,8 +259,12 @@ def make_figure_3():
              bbox=dict(boxstyle="round,pad=0.4", fc="#ffffcc", ec="#e6ab02", lw=1))
              
     plt.tight_layout()
+    os.makedirs("results/stage7_figures", exist_ok=True)
+    os.makedirs("paper/figures", exist_ok=True)
     plt.savefig("results/stage7_figures/fig3_paired_differences_ci.png")
     plt.savefig("results/stage7_figures/fig3_paired_differences_ci.pdf")
+    plt.savefig("paper/figures/fig3_paired_differences_ci.png")
+    plt.savefig("paper/figures/fig3_paired_differences_ci.pdf")
     plt.close()
     print("  -> Saved fig3_paired_differences_ci (.png and .pdf)")
 

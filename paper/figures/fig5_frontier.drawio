@@ -1,0 +1,67 @@
+<mxGraphModel dx="1422" dy="794" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" background="#ffffff" math="0" shadow="0">
+  <root>
+    <mxCell id="0" />
+    <mxCell id="1" parent="0" />
+
+    <!-- Title and Region Boundaries -->
+    <mxCell id="region_desirable" value="&lt;b&gt;DESIRABLE REGION&lt;/b&gt;&lt;br&gt;Postural Risk Reduction with Minimal Output Loss" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F0FDF4;strokeColor=#86EFAC;strokeWidth=1;fontSize=11;fontColor=#166534;align=center;verticalAlign=bottom;" vertex="1" parent="1">
+      <mxGeometry x="80" y="240" width="340" height="200" as="geometry" />
+    </mxCell>
+    
+    <mxCell id="region_harmful" value="&lt;b&gt;HARMFUL REGION&lt;/b&gt;&lt;br&gt;Increased Ergonomic Risk &amp;amp; Reduced Throughput" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF2F2;strokeColor=#FECACA;strokeWidth=1;fontSize=11;fontColor=#991B1B;align=center;verticalAlign=top;" vertex="1" parent="1">
+      <mxGeometry x="80" y="80" width="340" height="140" as="geometry" />
+    </mxCell>
+
+    <!-- Axes -->
+    <mxCell id="axis_x" value="" style="endArrow=classic;html=1;strokeColor=#000000;strokeWidth=2;" edge="1" parent="1">
+      <mxGeometry relative="1" as="geometry">
+        <mxPoint x="440" y="230" as="sourcePoint" />
+        <mxPoint x="780" y="230" as="targetPoint" />
+      </mxGeometry>
+    </mxCell>
+    <mxCell id="axis_y" value="" style="endArrow=classic;html=1;strokeColor=#000000;strokeWidth=2;" edge="1" parent="1">
+      <mxGeometry relative="1" as="geometry">
+        <mxPoint x="500" y="460" as="sourcePoint" />
+        <mxPoint x="500" y="60" as="targetPoint" />
+      </mxGeometry>
+    </mxCell>
+
+    <mxCell id="lbl_x" value="&lt;b&gt;Change in Simulated Line Throughput vs M1 [%]&lt;/b&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=11;fontColor=#000000;" vertex="1" parent="1">
+      <mxGeometry x="460" y="240" width="300" height="30" as="geometry" />
+    </mxCell>
+    <mxCell id="lbl_y" value="&lt;b&gt;Change in High Posture Time (RULA &amp;ge; 5) vs M1 [percentage points]&lt;/b&gt;" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;fontSize=11;fontColor=#000000;rotation=-90;" vertex="1" parent="1">
+      <mxGeometry x="170" y="210" width="380" height="30" as="geometry" />
+    </mxCell>
+
+    <!-- Points -->
+    <mxCell id="pt_m1" value="&lt;b&gt;M1 (Baseline)&lt;/b&gt;&lt;br&gt;(0, 0)" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#111827;strokeColor=#000000;fontColor=#FFFFFF;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+      <mxGeometry x="480" y="210" width="90" height="35" as="geometry" />
+    </mxCell>
+    
+    <mxCell id="pt_m2" value="&lt;b&gt;M2 (Workload Smoothing)&lt;/b&gt;&lt;br&gt;&amp;Delta;Thr: -5.6% | &amp;Delta;HAE: +0.33 pp&lt;br&gt;&lt;i&gt;Zero Ergonomic Relief&lt;/i&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3F4F6;strokeColor=#6B7280;fontColor=#374151;fontSize=10;" vertex="1" parent="1">
+      <mxGeometry x="220" y="110" width="180" height="50" as="geometry" />
+    </mxCell>
+
+    <mxCell id="pt_m3" value="&lt;b&gt;M3(0.10) (Peak Min)&lt;/b&gt;&lt;br&gt;&amp;Delta;Thr: -4.6% | &amp;Delta;HAE: -3.34 pp" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#D97706;fontColor=#92400E;fontSize=10;" vertex="1" parent="1">
+      <mxGeometry x="240" y="290" width="170" height="40" as="geometry" />
+    </mxCell>
+
+    <mxCell id="pt_m4a" value="&lt;b&gt;M4(0.05) (Composite)&lt;/b&gt;&lt;br&gt;&amp;Delta;Thr: -4.0% | &amp;Delta;HAE: -4.44 pp" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ECFDF5;strokeColor=#059669;fontColor=#065F46;fontSize=10;" vertex="1" parent="1">
+      <mxGeometry x="270" y="340" width="170" height="40" as="geometry" />
+    </mxCell>
+
+    <mxCell id="pt_m4b" value="&lt;b&gt;M4(0.10) (Optimal Frontier)&lt;/b&gt;&lt;br&gt;&amp;Delta;Thr: -7.1% | &amp;Delta;HAE: -6.43 pp&lt;br&gt;&lt;b&gt;-4.22 s Dose | 65% Crews Protected&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F3E8FF;strokeColor=#7C3AED;fontColor=#5B21B6;fontSize=10;fontStyle=1;" vertex="1" parent="1">
+      <mxGeometry x="120" y="380" width="200" height="50" as="geometry" />
+    </mxCell>
+
+    <!-- Trade-off Curve -->
+    <mxCell id="curve_pareto" value="" style="curved=1;endArrow=classic;html=1;strokeColor=#059669;strokeWidth=2.5;dashed=1;" edge="1" parent="1" source="pt_m1" target="pt_m4b">
+      <mxGeometry relative="1" as="geometry">
+        <Array as="points">
+          <mxPoint x="420" y="270" />
+          <mxPoint x="340" y="330" />
+        </Array>
+      </mxGeometry>
+    </mxCell>
+  </root>
+</mxGraphModel>

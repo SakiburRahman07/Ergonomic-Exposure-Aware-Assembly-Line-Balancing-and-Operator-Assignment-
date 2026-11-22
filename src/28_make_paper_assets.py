@@ -170,33 +170,85 @@ with open('paper/tables/table_rotation.tex', 'w', encoding='utf8') as fh:
     fh.write("\\bottomrule\n\\end{tabularx}\n\\end{table}\n")
 
 # ---------------------------------------------------------------- figures
-plt.rcParams.update({'font.family': 'serif', 'font.size': 9, 'figure.dpi': 200})
+plt.rcParams.update({'font.family': 'serif', 'font.size': 9.5, 'figure.dpi': 300, 'mathtext.fontset': 'stix'})
 pts = []
-for k, l in (('M2', 'M2'), ('M3_0.10', 'M3(0.10)'), ('M4_0.05', 'M4(0.05)'), ('M4_0.10', 'M4(0.10)')):
+for k, l in (('M2', 'M2 (Smoothing)'), ('M3_0.10', 'M3(0.10) (Peak Min)'), ('M4_0.05', 'M4(0.05) (Composite)'), ('M4_0.10', 'M4(0.10) (Optimal)')):
     r = ft.loc[k]; t = parse(r.d_thr); h = parse(r.d_HAE_pooled); pts.append((l, t, h))
 pts.insert(1, ('M4(0.00)', [100 * z['thr']['est'], 100 * z['thr']['lo'], 100 * z['thr']['hi']], [100 * z['HAE_pooled']['est'], 100 * z['HAE_pooled']['lo'], 100 * z['HAE_pooled']['hi']]))
-fig, ax = plt.subplots(figsize=(5.4, 3.8), dpi=300); col = {'M2': '#6b7280', 'M4(0.00)': '#2563eb', 'M3(0.10)': '#d97706', 'M4(0.05)': '#059669', 'M4(0.10)': '#7c3aed'}
-ax.scatter([0], [0], color='#111827', marker='s', s=40, zorder=5, label='M1 (Baseline)')
+
+# Figure 5: Pareto Frontier
+fig, ax = plt.subplots(figsize=(6.2, 4.4), dpi=300)
+col = {'M2 (Smoothing)': '#64748b', 'M4(0.00)': '#2563eb', 'M3(0.10) (Peak Min)': '#d97706', 'M4(0.05) (Composite)': '#059669', 'M4(0.10) (Optimal)': '#7c3aed'}
+
+# Background region shading
+ax.axhspan(-11, 0, xmin=0, xmax=0.82, color='#f0fdf4', alpha=0.5, zorder=0)
+ax.text(-14.2, -9.8, "Desirable: Posture Exposure Reduced", color='#166534', fontsize=8, fontweight='bold', alpha=0.8)
+ax.axhspan(0, 4, xmin=0, xmax=0.82, color='#fef2f2', alpha=0.5, zorder=0)
+ax.text(-14.2, 2.8, "Harmful: Posture Strain Increased", color='#991b1b', fontsize=8, fontweight='bold', alpha=0.8)
+
+# Pareto curve connecting M1 -> M4(0.00) -> M4(0.05) -> M4(0.10) -> M3(0.10)
+pareto_x = [0.0, pts[1][1][0], pts[3][1][0], pts[4][1][0], pts[2][1][0]]
+pareto_y = [0.0, pts[1][2][0], pts[3][2][0], pts[4][2][0], pts[2][2][0]]
+ax.plot(pareto_x, pareto_y, '--', color='#10b981', lw=1.8, alpha=0.85, zorder=2, label='Pareto Trade-off Frontier')
+
+ax.scatter([0], [0], color='#111827', marker='s', s=55, zorder=5, label='M1 Baseline Origin')
 for l, t, h in pts:
-    ax.errorbar(t[0], h[0], xerr=[[t[0] - t[1]], [t[2] - t[0]]], yerr=[[h[0] - h[1]], [h[2] - h[0]]], fmt='o', color=col[l], capsize=2.5, lw=1.2, label=l)
-ax.axhline(0, color='k', lw=.6, linestyle=':'); ax.axvline(0, color='k', lw=.6, linestyle=':')
-ax.set_xlabel('Change in simulated throughput vs $M1$ [%]', fontweight='bold')
-ax.set_ylabel('Change in time at RULA$\\geq$5 vs $M1$ [pp]', fontweight='bold')
-ax.legend(frameon=True, framealpha=0.9, fontsize=8, loc='lower left')
-ax.grid(alpha=.25, linestyle='--')
+    ax.errorbar(t[0], h[0], xerr=[[t[0] - t[1]], [t[2] - t[0]]], yerr=[[h[0] - h[1]], [h[2] - h[0]]],
+                fmt='o', color=col[l], capsize=3.0, lw=1.4, markersize=6.5, zorder=4, label=l)
+
+# Callout annotations
+ax.annotate("M2 Workload Smoothing:\nZero Posture Gain (+0.33 pp)\n-5.6% Throughput Loss",
+            xy=(pts[0][1][0], pts[0][2][0]), xytext=(-13.8, 1.2),
+            arrowprops=dict(arrowstyle="->", color='#64748b', lw=1.2),
+            fontsize=7.8, color='#334155', fontweight='bold',
+            bbox=dict(boxstyle="round,pad=0.25", fc='#f8fafc', ec='#94a3b8', lw=0.9))
+
+ax.annotate("Proposed M4(0.10):\n-6.43 pp High Posture (-17.1% rel.)\n-4.22 s Exposure Dose (p < 0.001)",
+            xy=(pts[4][1][0], pts[4][2][0]), xytext=(-13.8, -7.2),
+            arrowprops=dict(arrowstyle="->", color='#7c3aed', lw=1.2),
+            fontsize=7.8, color='#5b21b6', fontweight='bold',
+            bbox=dict(boxstyle="round,pad=0.25", fc='#faf5ff', ec='#a855f7', lw=0.9))
+
+ax.axhline(0, color='k', lw=.7, linestyle=':')
+ax.axvline(0, color='k', lw=.7, linestyle=':')
+ax.set_xlim(-15.0, 3.5)
+ax.set_ylim(-10.5, 3.5)
+ax.set_xlabel('Change in Simulated Throughput vs $M1$ [%]', fontweight='bold', fontsize=9.5)
+ax.set_ylabel('Change in Time at RULA $\\geq$ 5 vs $M1$ [pp]', fontweight='bold', fontsize=9.5)
+ax.legend(frameon=True, framealpha=0.92, fontsize=7.8, loc='lower right')
+ax.grid(alpha=.2, linestyle='--')
 plt.tight_layout()
 plt.savefig('paper/figures/fig5_frontier.pdf')
 plt.savefig('paper/figures/fig5_frontier.png', dpi=300)
 plt.close()
-fig, ax = plt.subplots(figsize=(6.2, 6.8)); y = 0; yt = []; yl = []; groups = {}
+
+# Figure 6: Forest Plot
+fig, ax = plt.subplots(figsize=(6.4, 7.2), dpi=300)
+y = 0; yt = []; yl = []; groups = {}
 for g, lab_, e, lo, hi in R: groups.setdefault(g, []).append((lab_, e, lo, hi))
 for g, items in groups.items():
-    ax.text(-0.66, y, g, fontsize=8, fontweight='bold', va='center'); y -= 1
+    ax.text(-0.68, y, g, fontsize=8.5, fontweight='bold', color='#1e3a8a', va='center')
+    y -= 1
     for lab_, e, lo, hi in items:
-        ax.errorbar(e, y, xerr=[[e - lo], [hi - e]], fmt='o', ms=3, color='#1f4e79' if hi < 0 else '#999999', capsize=1.5, lw=1); yt.append(y); yl.append(re.sub(r'\$|\\', '', lab_.replace('$10^\\circ$', '10 deg'))[:52]); y -= 1
-    y -= .4
-ax.axvline(0, color='k', lw=.7); ax.set_yticks(yt); ax.set_yticklabels(yl, fontsize=6.5); ax.set_xlim(-0.7, 0.8); ax.set_xlabel('$\\Delta E_{\\max}$ vs $M1$ (RULA points; negative = lower exposure)')
-ax.grid(axis='x', alpha=.25); plt.tight_layout(); plt.savefig('paper/figures/fig6_forest.pdf'); plt.savefig('paper/figures/fig6_forest.png', dpi=300); plt.close()
+        is_sig = (hi < 0)
+        c_mark = '#1e3a8a' if is_sig else '#94a3b8'
+        ax.errorbar(e, y, xerr=[[e - lo], [hi - e]], fmt='o', ms=3.8, color=c_mark, capsize=2.0, lw=1.2, zorder=3)
+        yt.append(y)
+        clean_lbl = re.sub(r'\$|\\', '', lab_.replace('$10^\\circ$', '10 deg'))[:52]
+        yl.append(clean_lbl)
+        y -= 1
+    y -= .35
+
+ax.axvline(0, color='#dc2626', lw=1.0, linestyle='--', zorder=2)
+ax.set_yticks(yt)
+ax.set_yticklabels(yl, fontsize=6.8)
+ax.set_xlim(-0.72, 0.82)
+ax.set_xlabel('$\\Delta E_{\\max}$ vs $M1$ [RULA points] (Negative = Lower Posture Exposure)', fontweight='bold', fontsize=9.5)
+ax.grid(axis='x', alpha=.25, linestyle='--')
+plt.tight_layout()
+plt.savefig('paper/figures/fig6_forest.pdf')
+plt.savefig('paper/figures/fig6_forest.png', dpi=300)
+plt.close()
 
 # ---------------------------------------------------------------- macros
 for k, v in ABS.items(): num(k, v)
