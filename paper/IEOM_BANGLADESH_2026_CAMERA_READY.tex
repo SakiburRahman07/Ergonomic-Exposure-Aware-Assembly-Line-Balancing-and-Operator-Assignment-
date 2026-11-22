@@ -94,6 +94,15 @@ Finally, discrete-event simulation remains the standard approach for evaluating 
 
 {\fontsize{12}{15}\selectfont \textbf{3. Methods}}\par
 {\fontsize{10}{13}\selectfont
+Figure 1 illustrates the end-to-end architecture of the proposed methodology, encompassing markerless joint capture, lattice optimization, discrete-event digital twin simulation, and clustered statistical inference.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{figures/fig0_framework.pdf}
+\caption{System framework: (1) 3D skeletal tracking and posture-only RULA scoring from the HA4M benchmark; (2) Precedence poset and exact lattice DP optimization over distributive lattice $J(P)$; (3) Stochastic discrete-event digital twin simulation with finite intermediate buffers ($B=2$); (4) Clustered statistical inference via Owen's (2007) two-way pigeonhole bootstrap.}
+\label{fig:framework}
+\end{figure}
+
 \textbf{Mathematical Formulations on Distributive Lattices}: Let $P = (V, \prec)$ represent a finite partially ordered set (poset) of $N = 17$ assembly operations governed by strict technological precedence relations. A subset $I \subseteq V$ is an \emph{order ideal} (down-closed set) if $v \in I$ and $u \prec v \implies u \in I$. By Birkhoff's Representation Theorem, the set of all order ideals forms a finite distributive lattice $J(P)$ ordered by set inclusion. For our assembly precedence DAG, $|J(P)| = 75$.
 
 A valid line balance across $m = 6$ sequential workstations corresponds to a maximal chain of ideals $\emptyset = I_0 \subset I_1 \subset \dots \subset I_6 = V$, where station $k$ performs task subset $S_k = I_k \setminus I_{k-1}$. The total number of valid surjective task-to-station partitions is exactly 401,307. With $6! = 720$ operator assignment permutations across crew $\mathcal{C}$, the complete configuration space per crew contains $401,307 \times 720 = 288,941,040$ states.
@@ -129,7 +138,9 @@ Because crews share operators drawn from an eligible pool of 25 workers, observa
 
 {\fontsize{12}{15}\selectfont \textbf{4. Data Collection}}\par
 {\fontsize{10}{13}\selectfont
-Kinematic trajectories were obtained from the HA4M industrial benchmark (Cicirelli et al. 2022). The dataset records 217 physical assembly trials performed by 41 human operators assembling an industrial gear-train apparatus comprising 17 distinct assembly operations (tasks 1 through 12, including multi-part column assemblies 2a--2c, fastener insertions 3a--3c, and terminal fixations 11a--11b). Synchronized Azure Kinect depth sensors captured 642,268 frames of 3D joint coordinates at 30 frames per second.
+Kinematic trajectories were obtained from the HA4M industrial benchmark (Cicirelli et al. 2022). The dataset records 217 physical assembly trials performed by 41 human operators assembling an industrial gear-train apparatus comprising 17 distinct assembly operations (tasks 1 through 12, including multi-part column assemblies 2a--2c, fastener insertions 3a--3c, and terminal fixations 11a--11b). Synchronized Azure Kinect depth sensors captured 642,268 frames of 3D joint coordinates at 30 frames per second. Table~\ref{tab:tasks} provides the empirical operational characteristics.
+
+\input{tables/table_tasks.tex}
 
 Joint trajectories were filtered for missing frames and tracking occlusions; intervals without sensor tracking were retained as missing indicators rather than substituted with neutral postures. Joint confidence was filtered at $c \ge 0.67$. Exactly 25 operators met the Gate G4' eligibility criterion ($\ge 50\%$ scorable bilateral frames across all 17 operations in both partitions). Camera pitch depression was calibrated from pre-operation standing baselines ($\alpha = 9.65^\circ$ for sensor `000099302712` and $24.35^\circ$ for `000124702712`, anchor $\theta_0 = -0.17^\circ$), corroborated by an independent lower-limb anatomical verticality check ($+10.65^\circ$). Data were split deterministically per operator (60\% train: 144 trials; 40\% held-out: 73 trials). All optimization matrices were derived strictly from training trials; all simulation durations and posture evaluations were sampled exclusively from held-out trials.
 }\par\vspace{0.1in}
@@ -137,27 +148,9 @@ Joint trajectories were filtered for missing frames and tracking occlusions; int
 {\fontsize{12}{15}\selectfont \textbf{5. Results and Discussion}}\par
 {\fontsize{11}{14}\selectfont \textbf{5.1 Numerical Results}}\par
 {\fontsize{10}{13}\selectfont
-Table 1 presents out-of-sample performance across 10 repeated trial-level cross-fit splits (3,000 distinct 6-operator crews) evaluated in the SimPy discrete-event digital twin under Common Random Numbers.
+Table~\ref{tab:crossfit} presents out-of-sample performance across 10 repeated trial-level cross-fit splits (3,000 distinct 6-operator crews) evaluated in the SimPy discrete-event digital twin under Common Random Numbers.
 
-\begin{table}[htbp]
-\centering
-\caption{Out-of-sample performance across balancing models (10 cross-fit splits, 3,000 crews, common random numbers)}
-\label{tab:crossfit}
-\resizebox{\textwidth}{!}{
-\begin{tabular}{lccccccc}
-\toprule
-\textbf{Model} & \textbf{$E_{\max}$} & \textbf{$\Delta E_{\max}$ [95\% CI]} & \textbf{$\Delta$ Dose [s/job]} & \textbf{$\Delta$ Time RULA$\ge5$ [pp]} & \textbf{Throughput [jobs/s]} & \textbf{$\Delta$ Throughput} & \textbf{Helped / Harmed} \\
-\midrule
-$M1$ Baseline (min $C_{\max}$) & 5.077 & --- & --- & --- & 0.05682 & --- & --- \\
-$M2$ Smoothing ($\sum T_s^2$) & 5.103 & +0.026 [$-0.067, +0.131$] & -1.15 [$-2.89, +0.87$] & +0.33 [$-1.63, +2.39$] & 0.05365 & -5.6\% [$-12.5, +2.1$] & 35\% / 43\% \\
-$M2v$ True Variance & 5.078 & +0.001 [$-0.150, +0.167$] & -0.62 [$-2.11, +0.95$] & +0.18 [$-1.80, +2.15$] & 0.05408 & -4.8\% [$-11.2, +1.8$] & 39\% / 41\% \\
-$M3(\varepsilon=0.10)$ Peak Min. & 4.888 & -0.189 [$-0.324, -0.079$] & -2.00 [$-4.30, +0.11$] & -3.34 [$-5.90, -0.96$] & 0.05420 & -4.6\% [$-11.0, +1.5$] & 64\% / 20\% \\
-$M4(\varepsilon=0.05)$ Composite & 4.946 & -0.131 [$-0.242, -0.034$] & -2.84 [$-4.71, -1.07$] & -4.44 [$-6.51, -2.44$] & 0.05453 & -4.0\% [$-9.4, +1.1$] & 57\% / 23\% \\
-\textbf{$M4(\varepsilon=0.10)$ Composite} & \textbf{4.888} & \textbf{-0.189} [$-0.322, -0.075$] & \textbf{-4.22} [$-6.39, -2.19$] & \textbf{-6.43} [$-9.02, -4.05$] & \textbf{0.05279} & \textbf{-7.1\%} [$-13.4, -1.0$] & \textbf{65\% / 22\%} \\
-\bottomrule
-\end{tabular}
-}
-\end{table}
+\input{tables/table_crossfit.tex}
 
 The numerical results demonstrate that classical workload smoothing ($M2$ and $M2v$) provides no postural protection. Sum-of-squares leveling ($M2$) slightly increases peak posture ($\Delta E_{\max} = +0.026$), while exact duration-variance minimization ($M2v$) leaves peak exposure unchanged ($\Delta E_{\max} = +0.001$). Both smoothing models sacrifice 4.8\% to 5.6\% throughput without ergonomic return.
 
@@ -166,94 +159,63 @@ In contrast, proposed model $M4(\varepsilon=0.10)$ achieves a peak posture reduc
 
 {\fontsize{11}{14}\selectfont \textbf{5.2 Graphical Results}}\par
 {\fontsize{10}{13}\selectfont
-Figure 1 presents the empirical operation kinematics, showing mean processing time and RULA action-level fractions across all 17 assembly operations. Operation 9 represents the assembly bottleneck (23.21~s duration).
+Figure~\ref{fig:tasks} presents the empirical operation kinematics, showing mean processing time and RULA action-level fractions across all 17 assembly operations. Operation 9 represents the structural assembly bottleneck (mean duration \NNineDur{}~s).
 
 \begin{figure}[htbp]
 \centering
-\includegraphics[width=0.85\textwidth]{figures/fig1_skeleton_rula_timeseries.pdf}
-\caption{Task duration and RULA exposure distribution across the 17 assembly operations}
-\label{fig:fig1}
+\includegraphics[width=0.92\textwidth]{figures/fig1_skeleton_rula_timeseries.pdf}
+\caption{Task duration and RULA exposure distribution across the 17 assembly operations (training partition, original scoring).}
+\label{fig:tasks}
 \end{figure}
 
-Figure 2 illustrates the exact DP Pareto trade-off between line cycle time $C_{\max}$ and peak postural exposure $E_{\max}$ alongside held-out simulation throughput across 1,000 crews.
+Figure~\ref{fig:frontier} illustrates the Pareto trade-off frontier between simulated line throughput change and time at high posture ($\text{RULA} \ge 5$) relative to $M1$ across 10 cross-fit splits (3,000 crews). Proposed policy $M4(\varepsilon=0.10)$ achieves the strongest exposure reduction, trading throughput approximately one-for-one with high-posture time reduction.
 
 \begin{figure}[htbp]
 \centering
-\includegraphics[width=0.85\textwidth]{figures/fig2_pareto_cmax_emax.pdf}
-\caption{Exact Pareto frontier and discrete-event simulation throughput across 1,000 crews}
-\label{fig:fig2}
+\includegraphics[width=0.72\textwidth]{figures/fig5_frontier.pdf}
+\caption{Exposure--throughput trade-off relative to $M1$ (cross-fit across 10 splits, 3,000 crews; error bars represent 95\% Owen pigeonhole CIs).}
+\label{fig:frontier}
 \end{figure}
 
-Figure 3 demonstrates the necessity of clustered statistical inference, comparing Owen's (2007) pigeonhole bootstrap against naive resampling. Figure 4 shows the sensitivity forest plot across 18 operational variants.
+Figure~\ref{fig:ci} demonstrates the statistical necessity of clustered inference, comparing Owen's (2007) pigeonhole bootstrap against naive resampling. The naive bootstrap severely understates standard errors, underestimating confidence width by a factor of 9.8.
 
 \begin{figure}[htbp]
 \centering
-\includegraphics[width=0.85\textwidth]{figures/fig3_paired_differences_ci.pdf}
-\caption{Owen pigeonhole bootstrap distribution versus naive crew bootstrap}
-\label{fig:fig3}
+\includegraphics[width=0.92\textwidth]{figures/fig3_paired_differences_ci.pdf}
+\caption{Owen pigeonhole bootstrap distribution versus naive crew bootstrap, illustrating coverage correction and Kish Effective Sample Size.}
+\label{fig:ci}
 \end{figure}
 
+Figure~\ref{fig:forest} shows the sensitivity forest plot of peak posture change $\Delta E_{\max}$ across all 18 operational variants, split replications, DAG agreement thresholds, and camera controls. Across all valid variants, ergonomic models consistently maintain negative exposure deltas whose confidence intervals exclude zero.
+
 \begin{figure}[htbp]
 \centering
-\includegraphics[width=0.60\textwidth]{figures/fig4_sensitivity_forest.pdf}
-\caption{Sensitivity forest plot of peak posture reduction across 18 experimental variants}
-\label{fig:fig4}
+\includegraphics[width=0.78\textwidth]{figures/fig6_forest.pdf}
+\caption{Peak posture reduction $\Delta E_{\max}$ across 18 experimental variants and sensitivity splits (dark: 95\% CI excludes zero).}
+\label{fig:forest}
 \end{figure}
 }\par\vspace{0.1in}
 
 {\fontsize{11}{14}\selectfont \textbf{5.3 Proposed Improvements}}\par
 {\fontsize{10}{13}\selectfont
-\textbf{Algorithmic Benchmark (Exact DP vs. Memetic Genetic Algorithms)}: To assess the computational necessity of exact lattice dynamic programming, we benchmarked the DP solver against standard ($80 \times 60$) and scaled ($160 \times 120$) memetic Genetic Algorithms across 30 representative crews on the $M3(0.10)$ problem using identical training matrices (Table 2).
+\textbf{Algorithmic Benchmark (Exact DP vs. Memetic Genetic Algorithms)}: To assess the computational necessity of exact lattice dynamic programming, we benchmarked the DP solver against standard ($80 \times 60$) and scaled ($160 \times 120$) memetic Genetic Algorithms across 30 representative crews on the $M3(0.10)$ problem using identical training matrices (Table~\ref{tab:ga}).
 
-\begin{table}[htbp]
-\centering
-\caption{Exact DP versus Memetic Genetic Algorithms on the $M3(0.10)$ problem (30 crews, training matrices)}
-\label{tab:ga}
-\small
-\setlength{\tabcolsep}{6pt}
-\begin{tabular}{lccc}
-\toprule
-\textbf{Metric} & \textbf{Exact DP (Proposed)} & \textbf{Standard GA ($80 \times 60$)} & \textbf{Scaled GA ($160 \times 120$)} \\
-\midrule
-Cap-feasible allocation found & \textbf{100\%} & 83\% & 97\% \\
-Reaches exact global optimum & \textbf{100\%} & 40\% & 60\% \\
-Median gap among feasible runs [RULA] & \textbf{0.000} & 0.046 & 0.000 \\
-Mean gap among feasible runs [RULA] & \textbf{0.000} & 0.149 & 0.067 \\
-Median run time per crew & \textbf{62~ms} & 1.0~s & 3.6~s \\
-Computational speedup of DP & \textbf{Baseline} & \textbf{16$\times$} & \textbf{59$\times$} \\
-\bottomrule
-\end{tabular}
-\end{table}
+\input{tables/table_ga.tex}
 
-As shown in Table 2, Genetic Algorithms fail to discover the global optimum in 40\% to 60\% of runs and produce infeasible balances in up to 17\% of attempts. Exact DP guarantees 100\% global optimality while executing 16 to 59 times faster.
+As shown in Table~\ref{tab:ga}, Genetic Algorithms fail to discover the global optimum in 40\% to 60\% of runs and produce infeasible balances in up to 17\% of attempts. Exact DP guarantees 100\% global optimality while executing 16 to 59 times faster.
 
-\textbf{The Job Rotation Fallacy}: In manufacturing practice, managers frequently introduce periodic operator rotation to alleviate ergonomic strain. We evaluated dynamic rotation in the SimPy discrete-event digital twin across 300 crews under Common Random Numbers, comparing static $M3(0.10)$ assignment against naive cyclic rotation (4 periods) and capped ergonomic rotation schedules (Table 3).
+\textbf{The Job Rotation Fallacy}: In manufacturing practice, managers frequently introduce periodic operator rotation to alleviate ergonomic strain. We evaluated dynamic rotation in the SimPy discrete-event digital twin across 300 crews under Common Random Numbers, comparing static $M3(0.10)$ assignment against naive cyclic rotation (4 periods) and capped ergonomic rotation schedules (Table~\ref{tab:rotation}).
 
-\begin{table}[htbp]
-\centering
-\caption{Operator rotation versus static $M3(0.10)$ assignment (300 crews, CRN, 95\% pigeonhole CIs)}
-\label{tab:rotation}
-\small
-\setlength{\tabcolsep}{6pt}
-\begin{tabular}{lccc}
-\toprule
-\textbf{Policy} & \textbf{$\Delta$ Throughput [\%]} & \textbf{$\Delta$ Peak Worker $E$} & \textbf{$\Delta$ Time RULA$\ge5$ [pp]} \\
-\midrule
-Naive cyclic rotation (4 periods) & $-31.2$ [$-48.1, -7.4$] & $+0.17$ [$-0.17, +0.67$] & $+4.5$ [$-3.4, +12.8$] \\
-Fixed mismatched assignment (control) & $-34.4$ [$-52.0, -7.3$] & $+0.28$ [$-0.03, +0.63$] & $+4.8$ [$-3.3, +13.4$] \\
-Capped ergonomic rotation (cap $+10\%$) & $-0.2$ [$-3.7, +2.0$] & $-0.01$ [$-0.05, +0.03$] & $+0.1$ [$-0.4, +1.0$] \\
-Capped ergonomic rotation (cap $+25\%$) & $-1.3$ [$-10.2, +3.6$] & $-0.02$ [$-0.12, +0.05$] & $-0.1$ [$-1.5, +1.3$] \\
-Capped ergonomic rotation (cap $+50\%$) & $-4.3$ [$-19.2, +5.9$] & $-0.08$ [$-0.30, +0.04$] & $-0.2$ [$-3.4, +2.8$] \\
-\bottomrule
-\end{tabular}
-\end{table}
+\input{tables/table_rotation.tex}
 
-Table 3 exposes the \emph{Job Rotation Fallacy}: naive round-robin rotation induces a 31.2\% throughput collapse due to inter-station cycle time mismatches that trigger severe buffer blocking and starvation. Moreover, naive rotation actually increases peak physical strain ($\Delta E = +0.17$) and raises time at high posture by 4.5 percentage points because operators are periodically forced into workstations incompatible with their anthropometry. Even when rotation is constrained by ergonomic caps, it achieves negligible posture reduction ($\le 0.08$ points) while causing throughput loss. Operator-specific structural line balancing ($M3/M4$) cannot be substituted with operational job rotation.
+Table~\ref{tab:rotation} exposes the \emph{Job Rotation Fallacy}: naive round-robin rotation induces a 31.2\% throughput collapse due to inter-station cycle time mismatches that trigger severe buffer blocking and starvation. Moreover, naive rotation actually increases peak physical strain ($\Delta E = +0.17$) and raises time at high posture by 4.5 percentage points because operators are periodically forced into workstations incompatible with their anthropometry. Even when rotation is constrained by ergonomic caps, it achieves negligible posture reduction ($\le 0.08$ points) while causing throughput loss. Operator-specific structural line balancing ($M3/M4$) cannot be substituted with operational job rotation.
 }\par\vspace{0.1in}
 
 {\fontsize{11}{14}\selectfont \textbf{5.4 Validation and Limitations}}\par
 {\fontsize{10}{13}\selectfont
-\textbf{Validation}: Robustness was established across multiple computational tests. First, all 217 trials were re-scored from raw joint coordinates across six scoring variants: removing muscle-use terms (`mu0`), removing SDK neck offset (`neck`), bilateral joint averaging (`mean`), central 60\% core segment duration (`core`), and combined corrections (`best`). In every variant, $M3$ and $M4$ confirmed statistically significant posture reductions ($\Delta E_{\max} \in [-0.139, -0.305]$). Synthetic unit testing verified 100\% RULA scoring precision (Gate G5'), brute-force sub-DAG enumeration confirmed exact DP optimality (Gate G6'), and pigeonhole bootstrap simulation confirmed nominal 94.1\% empirical coverage (Gate G7').
+\textbf{Validation}: Robustness was established across multiple computational tests. First, all 217 trials were re-scored from raw joint coordinates across six scoring variants: removing muscle-use terms (`mu0`), removing SDK neck offset (`neck`), bilateral joint averaging (`mean`), central 60\% core segment duration (`core`), and combined corrections (`best`), as summarized in Table~\ref{tab:scoring}. In every variant, $M3$ and $M4$ confirmed statistically significant posture reductions ($\Delta E_{\max} \in [-0.139, -0.305]$). Synthetic unit testing verified 100\% RULA scoring precision (Gate G5'), brute-force sub-DAG enumeration confirmed exact DP optimality (Gate G6'), and pigeonhole bootstrap simulation confirmed nominal 94.1\% empirical coverage (Gate G7').
+
+\input{tables/table_scoring.tex}
 
 \textbf{Limitations}: Several methodological limitations must be acknowledged:
 \begin{enumerate}

@@ -175,11 +175,19 @@ pts = []
 for k, l in (('M2', 'M2'), ('M3_0.10', 'M3(0.10)'), ('M4_0.05', 'M4(0.05)'), ('M4_0.10', 'M4(0.10)')):
     r = ft.loc[k]; t = parse(r.d_thr); h = parse(r.d_HAE_pooled); pts.append((l, t, h))
 pts.insert(1, ('M4(0.00)', [100 * z['thr']['est'], 100 * z['thr']['lo'], 100 * z['thr']['hi']], [100 * z['HAE_pooled']['est'], 100 * z['HAE_pooled']['lo'], 100 * z['HAE_pooled']['hi']]))
-fig, ax = plt.subplots(figsize=(5.2, 3.6)); col = {'M2': '#888888', 'M4(0.00)': '#4c78a8', 'M3(0.10)': '#f58518', 'M4(0.05)': '#54a24b', 'M4(0.10)': '#b279a2'}
+fig, ax = plt.subplots(figsize=(5.4, 3.8), dpi=300); col = {'M2': '#6b7280', 'M4(0.00)': '#2563eb', 'M3(0.10)': '#d97706', 'M4(0.05)': '#059669', 'M4(0.10)': '#7c3aed'}
+ax.scatter([0], [0], color='#111827', marker='s', s=40, zorder=5, label='M1 (Baseline)')
 for l, t, h in pts:
-    ax.errorbar(t[0], h[0], xerr=[[t[0] - t[1]], [t[2] - t[0]]], yerr=[[h[0] - h[1]], [h[2] - h[0]]], fmt='o', color=col[l], capsize=2, lw=1, label=l)
-ax.axhline(0, color='k', lw=.6); ax.axvline(0, color='k', lw=.6); ax.set_xlabel('Change in simulated throughput vs $M1$ [%]'); ax.set_ylabel('Change in time at RULA$\\geq$5 vs $M1$ [pp]')
-ax.legend(frameon=False, fontsize=8, loc='lower left'); ax.grid(alpha=.25); plt.tight_layout(); plt.savefig('paper/figures/fig5_frontier.pdf'); plt.savefig('paper/figures/fig5_frontier.png', dpi=300); plt.close()
+    ax.errorbar(t[0], h[0], xerr=[[t[0] - t[1]], [t[2] - t[0]]], yerr=[[h[0] - h[1]], [h[2] - h[0]]], fmt='o', color=col[l], capsize=2.5, lw=1.2, label=l)
+ax.axhline(0, color='k', lw=.6, linestyle=':'); ax.axvline(0, color='k', lw=.6, linestyle=':')
+ax.set_xlabel('Change in simulated throughput vs $M1$ [%]', fontweight='bold')
+ax.set_ylabel('Change in time at RULA$\\geq$5 vs $M1$ [pp]', fontweight='bold')
+ax.legend(frameon=True, framealpha=0.9, fontsize=8, loc='lower left')
+ax.grid(alpha=.25, linestyle='--')
+plt.tight_layout()
+plt.savefig('paper/figures/fig5_frontier.pdf')
+plt.savefig('paper/figures/fig5_frontier.png', dpi=300)
+plt.close()
 fig, ax = plt.subplots(figsize=(6.2, 6.8)); y = 0; yt = []; yl = []; groups = {}
 for g, lab_, e, lo, hi in R: groups.setdefault(g, []).append((lab_, e, lo, hi))
 for g, items in groups.items():
