@@ -1,0 +1,332 @@
+{
+  "contract_version": "1.1",
+  "round_id": "ieom2026-pipe-001-rr1",
+  "precommitment_hash": "7c815bad49e84ff1bdbea2e899ce87c60a32aec97121b592af507404b3bab497",
+  "items": [
+    {
+      "item_id": "REV-R1",
+      "verdict": "PARTIALLY_ADDRESSED",
+      "evidence_anchor": [
+        "text: v3_anchored.md [P007] Abstract (known-operator scope, post-hoc M4 and 10 cross-fit splits, M4(0.10) matches M3(0.10) with 22% harmed, M4(0.05) -4.0% CI [-9.4%, +1.1%], but omits explicit pre-specified primary M3(0.10) label and E_max = 4.888)",
+        "text: v3_anchored.md [P038]-[P040] Section 3.1 (labels M4 as post-hoc composite posture-dose without explicitly tagging single-split M3(0.10) as pre-specified primary)",
+        "text: v3_anchored.md [P057], [P061] Section 5.1 (explicitly declares seed-0 single-split M3(eps) contrasts as pre-specified confirmatory family; reports E_max = 4.888, 21.9% harmed rate, and M4(0.05) -4.0% [95% CI -9.4%, +1.1%])",
+        "figure: paper/figures/fig0_framework.png & v3_anchored.md [P030] (labels M4 and cross-fit as post-hoc, omits explicit pre-specified primary M3(0.10) single-split badge)",
+        "text: v3_anchored.md [P099] Conclusion (states 10 post-hoc cross-fit splits of known operators, post-hoc M4(0.10) E_max = 4.888, 22% harmed, M4(0.05) -4.0% [-9.4%, +1.1%], without explicitly stating pre-specified primary M3(0.10) single-split result)"
+      ],
+      "change_summary": "Revision v3 adds known-operator scoping in Abstract/Conclusion, consistently marks M4 and the 10-split cross-fit as post-hoc across Abstract, Section 3.1, Section 5.1, Fig. 1, and Conclusion, reports E_max = 4.888 (Section 5.1, Conclusion) and 21.9%/22% harmed rate, and pairs every M4(0.05) -4.0% throughput quote with its [-9.4%, +1.1%] CI, whereas v2 foregrounded M4 without these caveats.",
+      "residual_gap": {
+        "text": "Only Section 5.1 [P057] (and Fig. 5 [P074] row 1) explicitly designate the seed-0 single-split M3(0.10) contrast as the pre-specified primary analysis; Abstract [P007], Section 3.1 [P038]-[P040], Figure 1 (fig0_framework.png / [P030]), and Conclusion [P099] omit that explicit pre-specified primary label and omit the numerical E_max = 4.888 value in Abstract [P007].",
+        "residual_obligation_class": "should_fix"
+      },
+      "verified_by": "EIC",
+      "applied_criterion": "precommitted"
+    },
+    {
+      "item_id": "REV-S1",
+      "verdict": "FULLY_ADDRESSED",
+      "evidence_anchor": [
+        "figure: paper/figures/fig0_framework.png & v3_anchored.md [P030] (panel 4 separates delta E_max = -0.189, delta Dose = -4.22 s/job, and delta Time RULA >= 5 = -6.43 pp [-7.1% thr.]; B = 2 and R = 2,000)",
+        "figure: paper/figures/fig1_skeleton_rula_timeseries.png & v3_anchored.md [P065] (canonical AL2/AL3/AL4 labels, AL1 = 0% floor annotation, Op 9 23.21 +/- 22.15 s)",
+        "figure: paper/figures/fig5_frontier.png & v3_anchored.md [P068] (cross-fit frontier M1, M2, M3(0.10), M4(0.00/0.05/0.10) consistent with Table 2)",
+        "figure: paper/figures/fig3_paired_differences_ci.png & v3_anchored.md [P071] (panel b Gate G7' threshold >= 30 dashed line spans only positively weighted crews [-0.30, 0.30], not Kish ESS)",
+        "figure: paper/figures/fig6_forest.png & v3_anchored.md [P074] (zero Stage 8 labels; Row 2 shows -0.189 [-0.324, -0.079] matching Table 2)",
+        "absence: paper/figures/ excludes stale fig2_pareto_cmax_emax and fig4_sensitivity_forest (archived under results/archive_v1_figures/)"
+      ],
+      "change_summary": "All five active figures in paper/figures/ were rebuilt to match v3 tables, removing legacy fig2/fig4 files from paper/figures/, purging all Stage 8 labels from Figure 5 and [P074], separating peak/dose/HAE metrics in Figure 1 panel 4, and restricting the Figure 4b G7' threshold line to positively weighted crews (note: v3_anchored.md [P063] retains 23.2 s while CAMERA_READY.tex line 160 aligns to 23.21 +/- 22.15 s).",
+      "verified_by": "EIC",
+      "applied_criterion": "precommitted"
+    },
+    {
+      "item_id": "REV-S2",
+      "verdict": "FULLY_ADDRESSED",
+      "evidence_anchor": [
+        "equation: v3_anchored.md [P033]-[P038] Eqs. (1)-(5) & IEOM_BANGLADESH_2026_CAMERA_READY.tex lines 106-120 (tasks indexed by j in V, operators by w = pi(k) in C)",
+        "equation: v3_anchored.md [P043]-[P044] Eq. (6) (DP transition uses operator w and task subset I \\ I')",
+        "equation: v3_anchored.md [P047]-[P048] Eq. (7) (pigeonhole bootstrap uses R = 2,000 replicates and worker subscript w_ck)",
+        "text: v3_anchored.md [P020], [P030], [P046], [P058], [P071], [P081] & fig0_framework.png & fig3_paired_differences_ci.png (B = 2 reserved strictly for buffers; R = 2,000 used uniformly for bootstrap replicates)"
+      ],
+      "change_summary": "Revision v3 eliminates all w task/operator collisions by standardizing tasks as j and workers as w across Eqs. (1)-(7) and surrounding text, and reserves B exclusively for buffer capacity (B = 2) while standardizing bootstrap replicates as R = 2,000 across prose, tables, and figures (leaving only a minor station-index T_s in [P012] vs T_k in Eqs. (1)-(5)).",
+      "verified_by": "EIC",
+      "applied_criterion": "precommitted"
+    },
+    {
+      "item_id": "REV-R2",
+      "verdict": "PARTIALLY_ADDRESSED",
+      "evidence_anchor": [
+        "table: v3_anchored.md [P088], REVIEW_MANUSCRIPT_SNAPSHOT_v3.md Table 6, & paper/tables/table_pitch.tex (reports Mean RULA N=3,545, M1 E_max, M3(0.10) E_max, delta E_max, and delta thr point estimates for alpha=17 deg, theta0 +- 5 deg, and per-trial baseline, without 95% CIs)",
+        "dataset: results/stage2_scoring/operation_instances.csv & results/stage6_bootstrap/sensitivity_matrix.json (Mean RULA values 4.397/4.421/4.221/4.642/4.390 match operation_instances.csv, whereas M1 E_max 5.151/5.187/5.090/5.121 come from hardcoded src/10_run_sensitivities.py without 95% CIs and flip sign on theta0 +- 5 deg)",
+        "text: v3_anchored.md [P092] Limitation 2 (explicitly cites within-camera 95% CIs [-0.601, +0.001] for 16-op camera 000124702712 and [-0.171, +0.743] for 9-op camera 000099302712, both spanning zero)",
+        "absence: v3_anchored.md [P085], [P088] & paper/tables/table_pitch.tex contain zero 95% CIs for global alpha = 17 deg, theta0 +- 5 deg, or per-trial baseline pitch sensitivities"
+      ],
+      "change_summary": "Revision v3 adds Table 6 [P088] tabulating pitch-calibration point sensitivities across alpha = 17 deg, theta0 +- 5 deg, and per-trial baseline and cites both zero-spanning within-camera cohort CIs in Limitation 2 [P092], whereas v2 lacked Table 6 and omitted the within-camera CIs.",
+      "residual_gap": {
+        "text": "Section 5.4 [P085] and Table 6 [P088] report only point estimates and omit 95% Owen pigeonhole CIs across all three pitch-calibration sensitivities (alpha = 17 deg, theta0 +- 5 deg, per-trial baseline); Table 6 also places Mean RULA (theta0 + 5 deg drops 4.397 to 4.221; theta0 - 5 deg rises to 4.642) alongside opposite-direction M1 E_max (5.187 and 5.090); and [P092] splices B=1,000 CIs/p-values with B=2,000 degeneracy/ESS diagnostics.",
+        "residual_obligation_class": "must_fix"
+      },
+      "verified_by": "R1",
+      "applied_criterion": "precommitted"
+    },
+    {
+      "item_id": "REV-R3",
+      "verdict": "PARTIALLY_ADDRESSED",
+      "evidence_anchor": [
+        "text: v3_anchored.md [P046] Section 3.3 (specifies saturated Station 0 arrivals, five B = 2 BAS buffers, unblocked Station 5 departure, algebraic recursion matching tests/verify_simpy_recursion.py over 500 jobs x 6 stations, CRN seed formula, and stationary i.i.d. resampling assumption)",
+        "text: v3_anchored.md [P080] Section 5.3 (explicitly specifies 200-job warm-up followed by 4 continuous 500-job rotation periods spanning 12.1-20.6 simulated hours with zero buffer reset between periods)",
+        "text: v3_anchored.md [P096] Limitation 6 (notes held-out cells have 1-2 instances per operator-task pair without temporal fatigue drift)",
+        "dataset: src/19_v5_m4.py:49, src/15_v4_partD_crn_des.py:31, src/experiments/rotation_study_v2.py:100, src/07_run_simpy.py:252-253 (Table 2 uses 777000+...; Table 6/Fig 5 uses 900000+...; Table 4 uses 880000+...; primary_results_ci.json used non-CRN base_seed+...+m_idx*10+rep)",
+        "absence: no file in src/ or results/ computes or verifies the claimed rho = 0.892 CRN variance reduction printed in [P046]"
+      ],
+      "change_summary": "Revision v3 expands [P046], [P080], and [P096] with the full BAS algebraic recursion, Station 0/5 boundary rules, 500-job SimPy equivalence test, cross-fit CRN stream seed, continuous 4x500 rotation WIP continuity, and stationary resampling scope, whereas v2 stated only high-level simulation descriptions.",
+      "residual_gap": {
+        "text": "[P046] asserts an ungrounded 'achieving rho = 0.892 variance reduction' statistic absent from all computation scripts and results/ outputs, omits documenting that Table 6/Fig 5 CRN (900000+...), Table 4 rotation CRN (880000+...), and stage5 primary_results_ci.json (non-CRN) used different stream indexing from 777000+..., and [P046]/[P096] do not note that resampling from 1-2 held-out observations per cell understates empirical within-cell duration variance.",
+        "residual_obligation_class": "must_fix"
+      },
+      "verified_by": "R1",
+      "applied_criterion": "precommitted"
+    },
+    {
+      "item_id": "REV-R4",
+      "verdict": "PARTIALLY_ADDRESSED",
+      "evidence_anchor": [
+        "table: v3_anchored.md [P058] Table 2 & paper/tables/table_crossfit.tex (R = 2,000; 0/2,000 degenerate; median pos. crews = 138.5 [5th pct 40.0]; median Kish ESS = 66.0 [5th pct 18.0]; matches STAGE4_DIAGNOSTICS.json R4_R5_table2)",
+        "table: v3_anchored.md [P081] Table 4 & paper/tables/table_rotation.tex (R = 2,000; 0.60% [12/2,000] degenerate; median pos. crews = 14.0 [5th pct 3.0]; median Kish ESS = 7.8 [5th pct 2.0]; matches R4_R5_table4)",
+        "text: v3_anchored.md [P049] Section 3.3 (explicitly bounds Monte Carlo coverage validation to tested linear/additive and pairwise-interaction models and discloses non-linear DP switching and cross-fit split-overlap approximation)",
+        "text: v3_anchored.md [P092] Limitation 2 & dataset: results/stage8_v4/v4_inference.json vs paper/pipeline_audit/STAGE4_DIAGNOSTICS.json R4_within_camera ([P092] pairs B=1,000 CI [-0.601, +0.001], p=0.070 with B=2,000 2.95% degen, ESS=9.6, whereas B=2,000 gives [-0.645, 0.000], p=0.052)"
+      ],
+      "change_summary": "Revision v3 adds full R = 2,000 pigeonhole diagnostics (degeneracy, positively weighted crew median/p5, Kish ESS median/p5) to Tables 2 and 4 and Limitation 2, and narrows Monte Carlo coverage claims in [P049] to tested additive/pairwise settings while flagging split-overlap non-independence.",
+      "residual_gap": {
+        "text": "Limitation 2 [P092] splices B=1,000 CIs/p-values (v4_inference.json: [-0.601, +0.001], p=0.070 and p=0.953) onto B=2,000 degeneracy/ESS metrics (R4_within_camera: 2.95% degen, ESS=9.6 and 35.45% degen, ESS=1.0, whose B=2,000 CIs/p-values are [-0.645, 0.000], p=0.052 and [-0.171, +0.743], p=0.916); also [P049] refers to 'repeated splits of the same 138 trials' rather than the 29-operator cross-fit superset across 217 trials.",
+        "residual_obligation_class": "should_fix"
+      },
+      "verified_by": "R1",
+      "applied_criterion": "precommitted"
+    },
+    {
+      "item_id": "REV-R5",
+      "verdict": "PARTIALLY_ADDRESSED",
+      "evidence_anchor": [
+        "text: v3_anchored.md [P057] Section 5.1 (distinguishes confirmatory seed-0 single-split M3(eps) family from exploratory Table 2 [20 tests] and Table 4 [15 tests] families)",
+        "table: v3_anchored.md [P058] Table 2 & [P061] (reports p_raw and p_Holm,5 / p_Holm,20 for M4(0.10) [4 metrics], M3(0.10) [E_max and HAE only], and M4(0.05) [HAE only])",
+        "table: v3_anchored.md [P081] Table 4 & [P083] (reports throughput p_Holm,5 = 0.091 and p_Holm,15 = 0.282/0.272)",
+        "figure: paper/figures/fig6_forest.png & v3_anchored.md [P074] (labels forest plot CIs as unadjusted pointwise 95% Owen CIs)",
+        "absence: v4_inference.json A_primary_family_holm p_holm = 0.08 (M3_0.00/0.05/0.10/0.20 vs M1), Holm values for 13/20 Table 2 cells, non-throughput Table 4 Holm values, and exact p=2,4 CIs [-0.372,+0.016] / [-0.401,+0.011] are absent from v3_anchored.md and CAMERA_READY.tex"
+      ],
+      "change_summary": "Revision v3 introduces the confirmatory versus exploratory family hierarchy in Section 5.1 [P057], labels Figure 5 CIs as pointwise unadjusted, and adds selected Holm-Bonferroni p-values to Table 2 [P058], [P061], and Table 4 [P081], whereas v2 reported no multiplicity adjustments.",
+      "residual_gap": {
+        "text": "The pre-specified confirmatory Holm-Bonferroni adjusted p-values from results/stage8_v4/v4_inference.json (A_primary_family_holm: p_holm = 0.08 across M3(0.00/0.05/0.10/0.20) vs. M1) are never reported in prose or tables; Table 2 omits Holm/raw p-values for 13 of its 20 contrasts (e.g., M2, M4(0.00), M4(0.05) E_max/dose/thr, M3(0.10) dose/thr); Table 4 omits multiplicity adjustment for non-throughput rows; and Section 5.4 [P085] summarizes p = 2, 4 null CIs qualitatively without printing [-0.372, +0.016] and [-0.401, +0.011].",
+        "residual_obligation_class": "must_fix"
+      },
+      "verified_by": "R1",
+      "applied_criterion": "precommitted"
+    },
+    {
+      "item_id": "REV-R6",
+      "verdict": "FULLY_ADDRESSED",
+      "evidence_anchor": [
+        "equation: v3_anchored.md [P043] Eq. (6) & [P044] Section 3.2 (gives V(k, I, U) recursion, additive sum modification for M2/M4, binary-search M1 (C_max*, sum T_k^2) and two nested binary searches for lexicographic M3(eps) (E_max*, C_max, sum T_k^2))",
+        "dataset: src/ergo/dp_solver.py:303-353 & src/ergo/v4tools.py:195-215 (nested binary searches match [P044]; M2v 0.05 s tau-grid + 6 fixed-point steps match code, using 2.0*C_max(M2) >= 2.0*C_max*(M1) as upper grid bound)",
+        "text: v3_anchored.md [P044] (reports exact brute-force verification on 401,307 x 720 states and 1,000 8-op toy DAGs plus O(m * |J(P)|^2 * |C| * 2^|C|) complexity and 2^|C| scaling bound)"
+      ],
+      "change_summary": "Revision v3 expands Section 3.2 [P043]-[P044] with the explicit Eq. (6) DP recursion, lexicographic binary-search specifications for M1 and M3(eps), additive M2/M4 rule, M2v tau-grid with six fixed-point steps, complexity bound, and full-scale brute-force verification counts (noting v4tools.py uses 2.0*C_max(M2) rather than 2.0*C_max*(M1) as the M2v grid upper bound).",
+      "verified_by": "R1",
+      "applied_criterion": "precommitted"
+    },
+    {
+      "item_id": "REV-R7",
+      "verdict": "FULLY_ADDRESSED",
+      "evidence_anchor": [
+        "text: v3_anchored.md [P007], [P044], [P083], [P093], [P099] (distinguishes 30-crew Numba DP M1-M3 median 62.1 ms from reproducible 35-crew dp_model_timings.json timings: 315.7 ms M1-M3(inf), 457.0 ms full M4(0.10) / 229.5 ms single / 8.1 ms DP kernel, 5.99 s M2v; explicitly states 2^|C| exponential scaling limits beyond 6-8 stations in [P044] and [P093])",
+        "table: v3_anchored.md [P077] Table 3 & paper/tables/table_ga.tex (explicitly qualifies comparison as Numba @njit DP vs. pure-Python/NumPy memetic GA on identical M3(0.10) search spaces)",
+        "dataset: results/experiments/dp_model_timings.json & results/experiments/ga_benchmark_v2_results.json (62.125 ms, 315.727 ms, 457.048 ms, 229.509 ms, 8.105 ms, 5989.283 ms verified exactly)"
+      ],
+      "change_summary": "Revision v3 qualifies Table 3 as Numba @njit DP versus pure-Python/NumPy memetic GAs, separates the 30-crew 62.1 ms benchmark from logged 35-crew dp_model_timings.json runtimes across M1-M4 and M2v, and states the O(2^|C|) exponential scaling limitation in Section 3.2 [P044] and Limitation 3 [P093].",
+      "verified_by": "R1",
+      "applied_criterion": "precommitted"
+    },
+    {
+      "item_id": "REV-R8",
+      "verdict": "FULLY_ADDRESSED",
+      "evidence_anchor": [
+        "text: v3_anchored.md [P013] Section 1.1 & [P099] Conclusion (reports 2,243/2,346 instances across 138 trials and 25 operators, beta = -0.0577, SE = 0.0126, z = -4.58, asymptotic p = 4.66e-6, CI [-0.0825, -0.0330], df=24 t p = 1.21e-4, CI [-0.0838, -0.0317], ICC = 0.437, crossed random effects beta = -0.0428, p = 7.89e-4, and split-stratified estimates -0.0394 train / -0.0664 held-out, qualified as strictly within-operation and non-causal)",
+        "dataset: paper/pipeline_audit/STAGE4_DIAGNOSTICS.json R8_mixed_model & results/stage3_segments/mixed_model_summary.json (every reported coefficient, variance component, p-value, and CI matches verbatim)"
+      ],
+      "change_summary": "Revision v3 supplements the mixed-effects model in [P013] with exact df=24 t-intervals, crossed (1|Operator)+(1|Trial) sensitivity, train/held-out split-stratified estimates, variance components, and explicit within-operation non-causal framing in [P013] and [P099].",
+      "verified_by": "R1",
+      "applied_criterion": "precommitted"
+    },
+    {
+      "item_id": "REV-R9",
+      "verdict": "PARTIALLY_ADDRESSED",
+      "evidence_anchor": [
+        "text: v3_anchored.md [P054] Section 4 (reports exact retained 25/41 [61.0%] vs. excluded 16/41 [39.0%] trial/instance counts, camera splits 64.0% vs. 37.5%/62.5%, bilateral coverage 90.0% vs. 65.8%, duration 5.76 vs. 5.39 s [-6.4%], RULA 4.390 vs. 4.378, RULA>=5 44.3% vs. 43.5%; states 144 train / 73 held-out seed-0 split and 23-27 [29 unique] cross-fit ops / 75-110 ideals)",
+        "dataset: paper/pipeline_audit/STAGE4_DIAGNOSTICS.json R9_attrition_and_splits (confirms all attrition numbers and cross-fit split counts)",
+        "dataset: src/ergo/v4tools.py:70-82 (build(seed) computes cross-fit operator eligibility across BOTH train and held partitions of each fold, whereas DAG learning dag_closure(seed) uses train trials only)",
+        "text: v3_anchored.md [P032] Section 3.1 (falsely claims 99% and 97% agreement thresholds 'expand the lattice')"
+      ],
+      "change_summary": "Revision v3 adds complete Gate G4' retained-versus-excluded attrition diagnostics and 10-split cross-fit operator/ideal ranges in [P054], whereas v2 omitted excluded-cohort metrics and cross-fit split counts.",
+      "residual_gap": {
+        "text": "Section 4 [P054] inaccurately states that across 10 cross-fit splits 'eligibility and DAG learning were recomputed strictly per training fold', when src/ergo/v4tools.py checks eligibility across both train and held-out partitions of each fold; additionally, [P032] (patched under REV-R9/REV-R14) falsely states that 99% and 97% thresholds 'expand the lattice' when they shrink it from 75 to 27 and 21 ideals.",
+        "residual_obligation_class": "should_fix"
+      },
+      "verified_by": "R1",
+      "applied_criterion": "precommitted"
+    },
+    {
+      "item_id": "REV-S3",
+      "verdict": "FULLY_ADDRESSED",
+      "evidence_anchor": [
+        "equation: v3_anchored.md [P080] Section 5.3 (explicitly defines E_bar_w and peak worker exposure max_{w in C} E_bar_w across 4 rotation periods)",
+        "text: v3_anchored.md [P054] Section 4 (specifies <= 5 consecutive low-confidence frame gap limit and explains per-operator integer rounding producing 144 train [66.4%] and 73 held-out [33.6%] trials)",
+        "table: v3_anchored.md [P052] Table 1 & paper/tables/table_tasks.tex (defines rightmost column as instance-averaged share at RULA >= 5 pooled across both splits and adds per-operation range/sum counts N_tr = 82-90 [sum 1,456], N_he = 44-47 [sum 787], N = 126-137 [sum 2,243] matching per_operation_summary.csv)"
+      ],
+      "change_summary": "Revision v3 adds the explicit equation for peak worker rotation exposure in [P080], specifies the 5-frame gap cap and per-operator split rounding in [P054], and defines the pooled rightmost column plus instance count ranges and sums in Table 1 [P052] (summarized as ranges in the caption rather than a dedicated table column).",
+      "verified_by": "R1",
+      "applied_criterion": "precommitted"
+    },
+    {
+      "item_id": "REV-R10",
+      "verdict": "PARTIALLY_ADDRESSED",
+      "evidence_anchor": [
+        "text: v3_anchored.md [P054] Section 4 (specifies body frame u, l, f, flexion/abduction thresholds, fixed defaults MUSCLE_USE=+1, FORCE_LOAD=0, WRIST_TWIST=1, LEGS=1, SHOULDER_RAISED=ARM_SUPPORTED=WRIST_DEVIATION=0, and structural proof why AL1 = 0%)",
+        "dataset: src/ergo/angles.py:27-64 & src/ergo/rula.py:8-90 (angles.py computes joint angles from specific Kinect keypoints omitted from [P054]; rula.py:61,69 adds +1 for twist >= 15 and a separate +1 for lat >= 15 [up to +2])",
+        "text: v3_anchored.md [P085]-[P086] & Table 5 (reports exact mu0 baseline 7.60% vs M4(0.10) 6.08%, -1.52 pp, CI [-3.12, -0.003] pp, -20.0% relative; matches STAGE4_DIAGNOSTICS.json R10_v6_hae_pp)",
+        "figure: paper/figures/fig1_skeleton_rula_timeseries.png & v3_anchored.md [P052] (Fig. 2b displays canonical AL2-AL4 labels and structural AL1 = 0% floor annotation; Table 1 states fixed-default baseline caveat)"
+      ],
+      "change_summary": "Revision v3 expands [P054] with the body frame, angle thresholds, fixed defaults, and structural AL1 = 0% proof, adds absolute mu0 percentage-point reductions (-1.52 pp from 7.60% to 6.08%) in [P085]-[P086], and updates Fig. 2b and Table 1 with canonical Action Level labels and fixed-baseline caveats.",
+      "residual_gap": {
+        "text": "Section 4 [P054] still omits the 3D joint-vector trigonometric definitions linking the 17 Kinect keypoints to upper-arm, lower-arm, wrist, neck, and trunk angles (src/ergo/angles.py), omits Lookup Table A/B/C tables beyond citing McAtamney & Corlett (1993), and ambiguously writes '+1 twist/tilt >= 15 deg' for neck and trunk whereas src/ergo/rula.py:61,69 adds separate +1 penalties for twist and lateral bend (up to +2).",
+        "residual_obligation_class": "should_fix"
+      },
+      "verified_by": "R2",
+      "applied_criterion": "precommitted"
+    },
+    {
+      "item_id": "REV-R11",
+      "verdict": "FULLY_ADDRESSED",
+      "evidence_anchor": [
+        "text: v3_anchored.md [P091] Limitation 1 (removes 'awaits human panel scoring' and states the exploratory 100-frame rating packet is archived in the repository as future work)",
+        "text: v3_anchored.md [P025] Section 2 (cites Plantard et al. 2015 and Scataglini et al. 2025 on single-Kinect distal joint occlusion sensitivity and depth noise)",
+        "text: v3_anchored.md [P054] Section 4 (clarifies all HA4M trials are standing bench work without seated generalization and explains why REBA was omitted from optimization)"
+      ],
+      "change_summary": "Revision v3 eliminates the pending-validation work-in-progress sentence from Limitation 1 [P091], adds Plantard et al. (2015) and Scataglini et al. (2025) distal-occlusion citations in Section 2 [P025], and clarifies standing-only posture scope and RULA-over-REBA selection in [P054] (noting Abstract [P007] retains 'await physical expert validation' in passing).",
+      "verified_by": "R2",
+      "applied_criterion": "precommitted"
+    },
+    {
+      "item_id": "REV-R12",
+      "verdict": "FULLY_ADDRESSED",
+      "evidence_anchor": [
+        "text: v3_anchored.md [P061] Section 5.1 (frames RULA 1-7 ordinal step = 1.0 as non-clinical proxy shifting borderline stations below RULA >= 5; justifies unilateral max(L,R) via dominant-limb asymmetric loading citing McAtamney and Corlett 1993)",
+        "text: v3_anchored.md [P085] Section 5.4 & Table 5 (contrasts bilateral mean attenuation -0.139 [-0.365, +0.048] vs -7.22 pp M4 HAE; reports barrier exponents p = 2..32 with p=2 (-0.165) and p=4 (-0.181) spanning zero and explains why)"
+      ],
+      "change_summary": "Revision v3 explicitly characterizes RULA as an ordinal proxy unsuitable alone for clinical injury claims in [P061], provides biomechanical rationale for unilateral max-side scoring backed by bilateral-averaging attenuation in Table 5 and [P085], and explains why weaker barrier exponents (p = 2, 4) yield null peak CIs.",
+      "verified_by": "R2",
+      "applied_criterion": "precommitted"
+    },
+    {
+      "item_id": "REV-R13",
+      "verdict": "FULLY_ADDRESSED",
+      "evidence_anchor": [
+        "text: v3_anchored.md [P061] Section 5.1 & dataset: STAGE4_DIAGNOSTICS.json R13_stakeholder_tails (reports 3,000-crew M4(0.10) p5/p50/p95 tails for delta E_max [-0.812, -0.116, +0.263] and delta dose [-13.39, -3.64, +2.91], 65.1% helped vs 21.9% harmed tail quantiles +0.113/+0.412/+0.519/+1.235, and 1,000-crew station spread narrowing 1.619 -> 1.483/1.388, delta E_min = -0.071 vs +0.024, 29.9% non-peak increases)",
+        "text: v3_anchored.md [P097] Limitation 7 (adds OSH hierarchy of controls separating administrative scheduling from engineering fixtures, notes unmeasured force/torque/vibration/recovery/monotony, and mandates informed consent, edge anonymization, and non-punitive worker governance)"
+      ],
+      "change_summary": "Revision v3 adds full helped/harmed distribution tails and within-crew station exposure redistribution statistics in [P061] and introduces Limitation 7 [P097] addressing OSH hierarchy of controls, unmeasured physical loads, and worker privacy/consent governance.",
+      "verified_by": "R2",
+      "applied_criterion": "precommitted"
+    },
+    {
+      "item_id": "REV-S4",
+      "verdict": "FULLY_ADDRESSED",
+      "evidence_anchor": [
+        "text: v3_anchored.md [P024] Section 2 (explicitly cites Otto and Scholl 2011 for OCRA, EAWS, and NIOSH lifting risk ceilings and Battini et al. 2016 for metabolic energy expenditure and rest allowances with EAWS; qualifies the ALWABP contrast around empirical per-operator 3D skeletal parameterization versus worker-invariant lookup coefficients)"
+      ],
+      "change_summary": "Revision v3 corrects the Related Work characterization of Otto & Scholl (2011) and Battini et al. (2016) in [P024] and narrows the methodological contrast to empirical per-operator 3D skeletal parameterization.",
+      "verified_by": "R2",
+      "applied_criterion": "precommitted"
+    },
+    {
+      "item_id": "REV-R14",
+      "verdict": "PARTIALLY_ADDRESSED",
+      "evidence_anchor": [
+        "text: v3_anchored.md [P007] Abstract & [P099] Conclusion (qualify rotation findings as simulated stationary M3(0.10) partitions without physiological fatigue recovery)",
+        "text: v3_anchored.md [P083] Section 5.3 & [P093] Limitation 3 (address tooling/fixture duplication, inter-station transfer delays, Operation 9 23.21 s non-divisibility, and omission of post-hoc M4 from Tables 3-4 with 229.5 ms single-DP runtime)",
+        "text: v3_anchored.md [P032] Section 3.1 (adds 'not a claim of hard mechanical necessity' caveat, but introduces factual error stating 99% and 97% thresholds 'expand the lattice')",
+        "dataset: results/stage4_dp/g6_verification.json & src/10_run_sensitivities.py:110-128 (99% threshold yields 27 ideals and 97% yields 21 ideals vs. 75 ideals at 100%, contracting the lattice)"
+      ],
+      "change_summary": "Revision v3 scopes rotation claims to stationary M3(0.10) partitions without fatigue recovery, adds industrial tooling/transfer/Op-9 non-divisibility caveats and M4 omission rationale in [P083]/[P093], and labels DAG precedence non-technological in [P032], but its [P032] edit simultaneously replaces v2's accurate 27/21 ideal counts with the false statement that 99%/97% thresholds 'expand the lattice'.",
+      "residual_gap": {
+        "text": "The Round 1 edit to Section 3.1 [P032] (tagged REV-R14) erroneously asserts that 99% and 97% precedence agreement thresholds 'expand the lattice', directly contradicting g6_verification.json and src/10_run_sensitivities.py where adding majority edges contracts the lattice from 75 ideals (401,307 maps) down to 27 ideals (22,425 maps) at 99% and 21 ideals (8,827 maps) at 97%.",
+        "residual_obligation_class": "must_fix"
+      },
+      "verified_by": "R3",
+      "applied_criterion": "precommitted"
+    },
+    {
+      "item_id": "REV-S5",
+      "verdict": "FULLY_ADDRESSED",
+      "evidence_anchor": [
+        "text: v3_anchored.md [P044] Section 3.2 (suggests decomposing larger lines into 4-6-station zones or seeding metaheuristics from exact sub-zone DP solves)",
+        "text: v3_anchored.md [P093] Limitation 3 (adds hierarchical zoning, DP-seeded metaheuristics, and a 3-6-repetition depth-camera worker onboarding protocol)"
+      ],
+      "change_summary": "Revision v3 incorporates both consider-class suggestions by adding 4-6-station zone decomposition and DP-seeded heuristics in [P044]/[P093] and proposing a 3-6-repetition depth-camera onboarding protocol per worker in [P093].",
+      "verified_by": "R3",
+      "applied_criterion": "not_precommitted"
+    }
+  ],
+  "new_issues": [
+    {
+      "new_issue_id": "NEW-1",
+      "description": "Section 3.1 [P032] (plus IEOM_BANGLADESH_2026_CAMERA_READY.tex line 104 and .md line 75) falsely asserts that '99% and 97% agreement thresholds on seed 0 expand the lattice' relative to the 100% primary DAG (75 ideals, 401,307 maps). In fact, as verified in results/stage4_dp/g6_verification.json and src/10_run_sensitivities.py, relaxing the threshold below 100% admits more ordering edges and contracts the distributive lattice to 27 ideals (22,425 maps) at 99% and 21 ideals (8,827 maps) at 97%.",
+      "location_anchor": "text: v3_anchored.md [P032] Section 3.1",
+      "severity": "major",
+      "found_by": "R3",
+      "confidence": 5,
+      "competence_basis": "Directly audited v2 vs. v3 patch B0034 against g6_verification.json, stage0/scripts/split_dag_v3.py, and src/10_run_sensitivities.py.",
+      "attribution": "regression",
+      "attribution_evidence": "v2_anchored.md [P032] accurately stated 'yielding 27 and 21 order ideals, respectively' vs |J(P)|=75; Round 1 patch B0034 deleted '27 and 21' and introduced the false 'expand the lattice' phrase.",
+      "nearest_roadmap_item": "REV-R14",
+      "non_match_rationale": "Although REV-R14 targeted observed-versus-technological precedence scoping in [P032], introducing a mathematically inverted monotonicity claim about 99%/97% lattice cardinality is a distinct newly injected factual error."
+    },
+    {
+      "new_issue_id": "NEW-2",
+      "description": "Section 3.3 [P046] (plus IEOM_BANGLADESH_2026_CAMERA_READY.tex line 126 and .md line 89) newly asserts that CRN achieves 'rho = 0.892 variance reduction', a statistic absent from every simulation script and output JSON/CSV in results/ (including v4_inference.json, primary_results_ci.json, and STAGE4_DIAGNOSTICS.json); 0.892 appears only as a hardcoded label in legacy figure/build scripts (29_make_framework_figure.py, 32_make_drawio_framework.py) and was already removed from the rebuilt fig0_framework.png.",
+      "location_anchor": "text: v3_anchored.md [P046] Section 3.3",
+      "severity": "major",
+      "found_by": "R1",
+      "confidence": 5,
+      "competence_basis": "Searched all scripts and result artifacts across src/, tests/, stage0/, results/, and paper/ confirming zero computed rho = 0.892 CRN correlation/variance-reduction outputs.",
+      "attribution": "regression",
+      "attribution_evidence": "v2_anchored.md [P046] contained no 0.892 claim; Round 1 patch B0048 inserted 'achieving rho = 0.892 variance reduction' into [P046].",
+      "nearest_roadmap_item": "REV-R3",
+      "non_match_rationale": "REV-R3 requested specifying the CRN random-stream indexing key; injecting an unverified numeric variance-reduction figure into the new CRN prose is an ungrounded-claim regression."
+    },
+    {
+      "new_issue_id": "NEW-3",
+      "description": "Limitation 2 [P092] (and IEOM_BANGLADESH_2026_CAMERA_READY.tex line 221) mixes two different bootstrap runs for the same within-camera cohorts: the reported CIs and p-values (000124702712: [-0.601, +0.001], p = 0.070; 000099302712: p = 0.953) come from results/stage8_v4/v4_inference.json (B = 1,000 replicates), whereas the paired degeneracy and Kish ESS diagnostics (2.95% degen, ESS = 9.6; 35.45% degen, 709/2,000, ESS = 1.0) come from STAGE4_DIAGNOSTICS.json R4_within_camera (B = 2,000 replicates), whose actual 95% CIs and p-values are [-0.645, 0.000], p = 0.052 and [-0.171, +0.743], p = 0.916.",
+      "location_anchor": "text: v3_anchored.md [P092] Section 5.4 Limitation 2",
+      "severity": "minor",
+      "found_by": "R1",
+      "confidence": 5,
+      "competence_basis": "Directly cross-checked [P092] against results/stage8_v4/v4_inference.json (B=1,000 in src/17_v4_inference.py:55) and STAGE4_DIAGNOSTICS.json R4_within_camera (B=2,000).",
+      "attribution": "regression",
+      "attribution_evidence": "v2_anchored.md had no within-camera bootstrap statistics; Round 1 patch B0083 created [P092] by splicing numbers from the B=1,000 and B=2,000 runs.",
+      "nearest_roadmap_item": "REV-R2",
+      "non_match_rationale": "REV-R2 and REV-R4 asked to report the within-camera CIs and diagnostics, not to mix incompatible replicate runs inside a single parenthetical."
+    },
+    {
+      "new_issue_id": "NEW-4",
+      "description": "Table 6 [P088] (paper/tables/table_pitch.tex) displays an unresolved directional contradiction between its Mean RULA (N = 3,545) column and its M1 / M3(0.10) E_max columns: shifting theta0 by +5 deg decreases instance Mean RULA from 4.397 to 4.221 (-0.176, matching results/stage2_scoring/operation_instances.csv rula_offset_p5) yet increases M1 E_max from 5.136 to 5.187 (+0.051), whereas shifting theta0 by -5 deg increases Mean RULA to 4.642 (+0.245, rula_offset_m5) yet lowers M1 E_max to 5.090 (-0.046). Inspection of src/10_run_sensitivities.py:165-207 confirms the M1/M3 E_max cells for camera variants were hardcoded constants rather than computed from stage2_scoring sensitivity columns.",
+      "location_anchor": "table: v3_anchored.md [P088] Table 6 & paper/tables/table_pitch.tex",
+      "severity": "major",
+      "found_by": "R1",
+      "confidence": 5,
+      "competence_basis": "Cross-checked Table 6 against results/stage2_scoring/operation_instances.csv, results/stage6_bootstrap/sensitivity_matrix.json, and src/10_run_sensitivities.py:165-207.",
+      "attribution": "regression",
+      "attribution_evidence": "Neither Table 6 nor the 4.221/4.642 and 5.187/5.090 values appeared in v2_anchored.md; Round 1 patch B0080 inserted Table 6 [P088] combining those contradictory columns.",
+      "nearest_roadmap_item": "REV-R2",
+      "non_match_rationale": "While REV-R2 called for tabulating pitch sensitivities from results/, assembling contradictory hardcoded M1 E_max constants beside inverse-sign instance RULA means inside new Table 6 introduced an unflagged internal contradiction."
+    }
+  ],
+  "dissents": [],
+  "escalation_exceptions": []
+}

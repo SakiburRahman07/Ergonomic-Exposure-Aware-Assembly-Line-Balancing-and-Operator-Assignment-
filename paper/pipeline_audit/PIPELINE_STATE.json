@@ -1,0 +1,173 @@
+{
+  "run_id": "ieom2026-pipe-001",
+  "pipeline_version": "3.24.4",
+  "topic": "Ergonomic-Exposure-Aware Assembly Line Balancing and Operator Assignment: Integrating 3D Skeletal Kinematics, Exact Lattice Dynamic Programming, and Stochastic Digital Twins",
+  "language": "en",
+  "canonical_target": "IEOM_BANGLADESH_2026_FULL_PAPER_FIXED_final.docx",
+  "blind_target": "IEOM_BANGLADESH_2026_FULL_PAPER_FIXED_BLIND_final.docx",
+  "current_version_label": "paper_draft_v5_polished",
+  "canonical_sha256": "df2fd0fc8b28b77b32caee791405014117c153334b8e7a913142578105ccf29c",
+  "blind_sha256": "b7d6f103f13412ffdfbc4fe797fde26c1631c8c502df24a5d108414ce5465003",
+  "accepted_markdown_replay_draft": "paper/pipeline_audit/replay/v5_anchored.md",
+  "accepted_markdown_replay_sha256": "23ddb737dee0d338faa244c37ce732440a120bcdfe843636f9253e9fa5fb3830",
+  "sync_targets": [
+    "paper/IEOM_BANGLADESH_2026_FULL_PAPER_FIXED_final.docx",
+    "paper/IEOM_BANGLADESH_2026_CAMERA_READY.tex",
+    "paper/IEOM_BANGLADESH_2026_CAMERA_READY.pdf",
+    "paper/IEOM_BANGLADESH_2026_CAMERA_READY.md",
+    "paper/IEOM_BANGLADESH_2026_FULL_PAPER.docx",
+    "paper/IEOM_BANGLADESH_2026_ABSTRACT_ONLY.docx",
+    "paper/IEOM_BANGLADESH_2026_POSTER.pptx"
+  ],
+  "entry_point": "2.5",
+  "current_stage": "6",
+  "pipeline_state": "awaiting_terminal_acknowledgement",
+  "consecutive_continue_count": 1,
+  "round_trip_count": 10,
+  "revision_loop_count": 2,
+  "stages": {
+    "1": {
+      "name": "RESEARCH",
+      "status": "skipped",
+      "notes": "Mid-entry intake: empirical research S0-S9 and results/ artifacts complete prior to pipeline run."
+    },
+    "2": {
+      "name": "WRITE",
+      "status": "skipped",
+      "notes": "Mid-entry intake: complete draft exists."
+    },
+    "2.5": {
+      "name": "INTEGRITY",
+      "agent": "integrity_verification_agent",
+      "status": "completed",
+      "mode": "pre-review",
+      "verdict": "PASS",
+      "initial_verdict": "FAIL",
+      "reverify_round": 1,
+      "user_option_selected": "a",
+      "report_path": "paper/pipeline_audit/STAGE2_5_INTEGRITY_REPORT.md",
+      "claim_registry_path": "paper/pipeline_audit/CLAIM_REGISTRY_S25.json",
+      "retry_count": 1,
+      "issues_resolved": 7,
+      "remaining_open_in_canonical": 0
+    },
+    "3": {
+      "name": "REVIEW",
+      "status": "completed",
+      "editorial_decision": "Major Revision",
+      "user_option_selected": "1",
+      "roadmap_counts": {
+        "must_fix": 14,
+        "should_fix": 4,
+        "consider": 1
+      },
+      "artifacts": {
+        "phase0_cards": "paper/pipeline_audit/STAGE3_PHASE0_CARDS.md",
+        "editorial_decision_package": "paper/pipeline_audit/STAGE3_EDITORIAL_DECISION.md",
+        "author_letter": "paper/pipeline_audit/STAGE3_AUTHOR_LETTER.md",
+        "revision_roadmap": "paper/pipeline_audit/REVISION_ROADMAP_S3.json"
+      }
+    },
+    "4": {
+      "name": "REVISE",
+      "status": "completed",
+      "artifacts": {
+        "response_letter": "paper/pipeline_audit/STAGE4_RESPONSE_TO_REVIEWERS.md",
+        "diagnostics": "paper/pipeline_audit/STAGE4_DIAGNOSTICS.json",
+        "evidence_bundle": "paper/pipeline_audit/replay/REVISION_EVIDENCE_BUNDLE_S4.json"
+      }
+    },
+    "3_prime_rr1": {
+      "name": "RE-REVIEW_ROUND_1",
+      "round_id": "ieom2026-pipe-001-rr1",
+      "status": "completed",
+      "decision_state": "Major Revision",
+      "regressions_detected": ["NEW-1", "NEW-2", "NEW-3", "NEW-4"],
+      "report_path": "paper/pipeline_audit/STAGE3P_REREVIEW_REPORT.md"
+    },
+    "4_prime": {
+      "name": "RE-REVISE",
+      "status": "completed",
+      "artifacts": {
+        "diagnostics": "paper/pipeline_audit/STAGE4P_DIAGNOSTICS.json",
+        "pitch_sensitivity_json": "results/stage6_bootstrap/pitch_calibration_sensitivity_1000crews.json",
+        "response_letter": "paper/pipeline_audit/STAGE4_RESPONSE_TO_REVIEWERS.md",
+        "evidence_bundle": "paper/pipeline_audit/replay/REVISION_EVIDENCE_BUNDLE_S4_R2.json"
+      }
+    },
+    "3_prime": {
+      "name": "RE-REVIEW",
+      "round_id": "ieom2026-pipe-001-rr2",
+      "status": "completed",
+      "decision_state": "Accept",
+      "apply_chain_witness": "pass",
+      "fully_addressed_count": 19,
+      "total_roadmap_items": 19,
+      "regressions_found": 0,
+      "report_path": "paper/pipeline_audit/STAGE3P_REREVIEW_REPORT_R2.md",
+      "traceability_hash_jcs": "b8f98126afefe55ceffc126e37b573e6aa948eb358338c582f30226260f3f4eb"
+    },
+    "4.5": {
+      "name": "FINAL INTEGRITY",
+      "agent": "integrity_verification_agent",
+      "status": "completed",
+      "mode": "final-check",
+      "verdict": "PASS",
+      "initial_verdict": "FAIL",
+      "reverify_round": 2,
+      "issues_resolved": 3,
+      "remaining_open_in_canonical": 0,
+      "report_path": "paper/pipeline_audit/STAGE4_5_INTEGRITY_REPORT.md",
+      "advisory_660_path": "paper/pipeline_audit/TORTURED_PHRASE_ADVISORY_660.json",
+      "advisory_672_path": "paper/pipeline_audit/CROSS_DOC_CONSISTENCY_ADVISORY_672.json",
+      "approval_gate": true
+    },
+    "5": {
+      "name": "FINALIZE",
+      "status": "completed",
+      "approval_gate": true,
+      "finalization_format": "IEOM Bangladesh 2026 Author-Date Proceedings Format",
+      "user_entry_confirmation": "confirm",
+      "verification": {
+        "pytest": "32 passed (19.51s)",
+        "verify_simpy_recursion": "0.0 max diff (1197x speedup)",
+        "audit_manuscript_numbers": "42/42 PASS",
+        "audit_v4_numbers": "0 failures (v4 & v5/v6)",
+        "check_paper_tex": "OK (20 refs)",
+        "re_review_synthesis_r2": "exit 0 (Accept)",
+        "revision_evidence_bundle_r2": "exit 0 (ok)",
+        "advisory_660": "exit 0 (not_checked / SNAPSHOT_NOT_PROVIDED, refreshed on ieom2026-v5-anchored)",
+        "advisory_672": "exit 0 (4/4 NO_LISTED_INCONSISTENCY_LOCATED, refreshed on ieom2026-v5-anchored)",
+        "temp_files": [],
+        "post_stage5_polish": {
+          "guide": "writing_your_first_journal_paper.md",
+          "template_ref": "paper/paper-bangladesh2026.docx",
+          "abstract_words": 244,
+          "all_bold_long_body_paragraphs": 0,
+          "italicized_references": "24/24",
+          "tables_cell_parity": "9/9 exact match to pre-polish baseline",
+          "blind_pii_leaks": 0,
+          "camera_ready_pdf_pages": 16,
+          "pytest_recheck": "32 passed (58.27s)",
+          "simpy_recheck": "0.0 max diff (1794x speedup)",
+          "audit_manuscript_numbers": "42/42 PASS",
+          "audit_v4_numbers": "FAILED (v4): [], FAILED (v5/v6): []",
+          "check_paper_tex": "OK (20 references)"
+        }
+      }
+    },
+    "6": {
+      "name": "PROCESS SUMMARY",
+      "status": "awaiting_terminal_acknowledgement",
+      "process_record_path": "paper/pipeline_audit/PROCESS_SUMMARY_RECORD.md",
+      "collaboration_depth_observer": {
+        "conversation_id": "b6b9842a-30b1-4a91-940b-1f4283e63ce1",
+        "rubric_version": "1.0.1",
+        "whole_pipeline_zone": "Zone 2 — Mid (bifurcated)",
+        "scores": {"DI": 7, "CV": 4, "CR": 4},
+        "cross_model": false
+      },
+      "terminal_acknowledgement_options": ["finish", "end", "done", "confirm"]
+    }
+  }
+}

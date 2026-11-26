@@ -1,0 +1,73 @@
+{
+  "schema_version": "review-panel-provenance/1.0",
+  "panel_id": "ieom2026-pipe-001-round1",
+  "mode": "reviewer_full",
+  "contract_id": "reviewer/reviewer_full/v2",
+  "contract_sha256_lf_canonical": "d958bc2ade7d9d154954c33fd424766697a8b6ef664854800a3106d804ee7e5c",
+  "contract_sha256_windows_crlf": "900290ba23430f802dd6a880a29eb7018ac07a38b9d6019288ebe735dfcdb300",
+  "fresh_context_scope": "within_panel_attempt_only",
+  "seats": [
+    {
+      "seat_id": "EIC",
+      "role_id": "eic",
+      "actor_type": "model",
+      "context_id": "cc2beebf-be4c-485c-8044-f589052a7065",
+      "peer_outputs_visible": false,
+      "model_family": "unknown",
+      "provider": "unknown",
+      "human_reviewer_id": null
+    },
+    {
+      "seat_id": "R1",
+      "role_id": "methodology",
+      "actor_type": "model",
+      "context_id": "ea24ca17-b83d-452e-8e6b-111e56851da5",
+      "peer_outputs_visible": false,
+      "model_family": "unknown",
+      "provider": "unknown",
+      "human_reviewer_id": null
+    },
+    {
+      "seat_id": "R2",
+      "role_id": "domain",
+      "actor_type": "model",
+      "context_id": "4f23e976-b057-4aca-bc7a-97cd4f59937f",
+      "peer_outputs_visible": false,
+      "model_family": "unknown",
+      "provider": "unknown",
+      "human_reviewer_id": null
+    },
+    {
+      "seat_id": "R3",
+      "role_id": "perspective",
+      "actor_type": "model",
+      "context_id": "26ff66a3-ad0f-4fac-9cd2-8daa11bcf0ce",
+      "peer_outputs_visible": false,
+      "model_family": "unknown",
+      "provider": "unknown",
+      "human_reviewer_id": null
+    },
+    {
+      "seat_id": "DA",
+      "role_id": "da",
+      "actor_type": "model",
+      "context_id": "a22df608-2566-4021-88db-4c5eea2f74dd",
+      "peer_outputs_visible": false,
+      "model_family": "unknown",
+      "provider": "unknown",
+      "human_reviewer_id": null
+    }
+  ],
+  "axes": {
+    "role_separated": true,
+    "fresh_context": true,
+    "blind_to_peer_outputs": true,
+    "model_family_distinct": "unknown",
+    "provider_distinct": "unknown",
+    "human_distinct": false
+  },
+  "correlated_error_disclosure": {
+    "required": true,
+    "text": "All five panel seats ran on the same active session runtime (ARS_CROSS_MODEL not enabled; model_family/provider recorded as unknown rather than inferred). Role separation, distinct invocation contexts, and peer-output blinding do not establish independent error processes; correlated reasoning biases across seats remain possible."
+  }
+}

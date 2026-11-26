@@ -1,0 +1,539 @@
+{
+  "report_format_version": "1.3",
+  "mode": "patch",
+  "base_path": "d:\\Research\\ieom2026_antigravity_workspace\\paper\\pipeline_audit\\replay\\v2_anchored.md",
+  "output_path": "d:\\Research\\ieom2026_antigravity_workspace\\paper\\pipeline_audit\\replay\\v3_anchored.md",
+  "base_draft_hash": "e3e5cf37035c",
+  "output_draft_hash": "51ae3c791d62",
+  "patch_digest": "eaba0efeaf44f38deb37736f72c09062a56cc2738306a2b26943d9e2b6c9062c",
+  "revision_round": 1,
+  "authorization_context": "review_roadmap",
+  "authorization_witness": {
+    "status": "pass",
+    "roadmap_sha256": "7be9383e987804770b179922e3569e2684a2f4496293136439990ccb7614f4ea",
+    "author_adjudication_sha256": "51d348065b090bc5c3395e8bca53e0290ec22987c2cfa0b0006073e6ece7e305",
+    "author_decision_digest": "b1213df447e13b67a997142b3cf8479b61c5ad2be67f5556f7befac29c1204a1",
+    "claim_surface_manifest_sha256": "893a3d9c7afe901943c965cbf0a5bbcbbae26d1fba1ecd92f8fc146926c1078c",
+    "registered_claim_surfaces_checked": 0,
+    "unregistered_claim_drift_review_required": true
+  },
+  "ops_applied": [
+    {
+      "op_index": 0,
+      "op": "replace_block",
+      "block_id": "B0010",
+      "roadmap_item_ids": [
+        "REV-R1",
+        "REV-R7",
+        "REV-R9",
+        "REV-R14"
+      ],
+      "claim_strength_changes": [],
+      "collateral_authorization_ids": [],
+      "new_block_ids": []
+    },
+    {
+      "op_index": 1,
+      "op": "replace_block",
+      "block_id": "B0016",
+      "roadmap_item_ids": [
+        "REV-R8"
+      ],
+      "claim_strength_changes": [],
+      "collateral_authorization_ids": [],
+      "new_block_ids": []
+    },
+    {
+      "op_index": 2,
+      "op": "replace_block",
+      "block_id": "B0021",
+      "roadmap_item_ids": [
+        "REV-R1"
+      ],
+      "claim_strength_changes": [],
+      "collateral_authorization_ids": [],
+      "new_block_ids": []
+    },
+    {
+      "op_index": 3,
+      "op": "replace_block",
+      "block_id": "B0027",
+      "roadmap_item_ids": [
+        "REV-S4"
+      ],
+      "claim_strength_changes": [],
+      "collateral_authorization_ids": [],
+      "new_block_ids": []
+    },
+    {
+      "op_index": 4,
+      "op": "replace_block",
+      "block_id": "B0028",
+      "roadmap_item_ids": [
+        "REV-R11",
+        "REV-S4"
+      ],
+      "claim_strength_changes": [],
+      "collateral_authorization_ids": [],
+      "new_block_ids": []
+    },
+    {
+      "op_index": 5,
+      "op": "replace_block",
+      "block_id": "B0032",
+      "roadmap_item_ids": [
+        "REV-R1",
+        "REV-R7",
+        "REV-S1",
+        "REV-S2"
+      ],
+      "claim_strength_changes": [],
+      "collateral_authorization_ids": [],
+      "new_block_ids": []
+    },
+    {
+      "op_index": 6,
+      "op": "replace_block",
+      "block_id": "B0034",
+      "roadmap_item_ids": [
+        "REV-R9",
+        "REV-R14"
+      ],
+      "claim_strength_changes": [],
+      "collateral_authorization_ids": [],
+      "new_block_ids": []
+    },
+    {
+      "op_index": 7,
+      "op": "replace_block",
+      "block_id": "B0035",
+      "roadmap_item_ids": [
+        "REV-S2"
+      ],
+      "claim_strength_changes": [],
+      "collateral_authorization_ids": [],
+      "new_block_ids": []
+    },
+    {
+      "op_index": 8,
+      "op": "replace_block",
+      "block_id": "B0036",
+      "roadmap_item_ids": [
+        "REV-S2"
+      ],
+      "claim_strength_changes": [],
+      "collateral_authorization_ids": [],
+      "new_block_ids": []
+    },
+    {
+      "op_index": 9,
+      "op": "replace_block",
+      "block_id": "B0041",
+      "roadmap_item_ids": [
+        "REV-R1"
+      ],
+      "claim_strength_changes": [],
+      "collateral_authorization_ids": [],
+      "new_block_ids": []
+    },
+    {
+      "op_index": 10,
+      "op": "replace_block",
+      "block_id": "B0042",
+      "roadmap_item_ids": [
+        "REV-R1",
+        "REV-R12"
+      ],
+      "claim_strength_changes": [],
+      "collateral_authorization_ids": [],
+      "new_block_ids": []
+    },
+    {
+      "op_index": 11,
+      "op": "replace_block",
+      "block_id": "B0044",
+      "roadmap_item_ids": [
+        "REV-S2"
+      ],
+      "claim_strength_changes": [],
+      "collateral_authorization_ids": [],
+      "new_block_ids": []
+    },
+    {
+      "op_index": 12,
+      "op": "replace_block",
+      "block_id": "B0045",
+      "roadmap_item_ids": [
+        "REV-S2"
+      ],
+      "claim_strength_changes": [],
+      "collateral_authorization_ids": [],
+      "new_block_ids": []
+    },
+    {
+      "op_index": 13,
+      "op": "replace_block",
+      "block_id": "B0046",
+      "roadmap_item_ids": [
+        "REV-R6",
+        "REV-R7",
+        "REV-S2",
+        "REV-S5"
+      ],
+      "claim_strength_changes": [],
+      "collateral_authorization_ids": [],
+      "new_block_ids": []
+    },
+    {
+      "op_index": 14,
+      "op": "replace_block",
+      "block_id": "B0048",
+      "roadmap_item_ids": [
+        "REV-R3",
+        "REV-S2"
+      ],
+      "claim_strength_changes": [],
+      "collateral_authorization_ids": [],
+      "new_block_ids": []
+    },
+    {
+      "op_index": 15,
+      "op": "replace_block",
+      "block_id": "B0049",
+      "roadmap_item_ids": [
+        "REV-R4",
+        "REV-S2"
+      ],
+      "claim_strength_changes": [],
+      "collateral_authorization_ids": [],
+      "new_block_ids": []
+    },
+    {
+      "op_index": 16,
+      "op": "replace_block",
+      "block_id": "B0050",
+      "roadmap_item_ids": [
+        "REV-R4",
+        "REV-S2"
+      ],
+      "claim_strength_changes": [],
+      "collateral_authorization_ids": [],
+      "new_block_ids": []
+    },
+    {
+      "op_index": 17,
+      "op": "replace_block",
+      "block_id": "B0051",
+      "roadmap_item_ids": [
+        "REV-R4",
+        "REV-S2"
+      ],
+      "claim_strength_changes": [],
+      "collateral_authorization_ids": [],
+      "new_block_ids": []
+    },
+    {
+      "op_index": 18,
+      "op": "replace_block",
+      "block_id": "B0054",
+      "roadmap_item_ids": [
+        "REV-R10",
+        "REV-S3"
+      ],
+      "claim_strength_changes": [],
+      "collateral_authorization_ids": [],
+      "new_block_ids": []
+    },
+    {
+      "op_index": 19,
+      "op": "replace_block",
+      "block_id": "B0055",
+      "roadmap_item_ids": [
+        "REV-R2",
+        "REV-R9",
+        "REV-R10",
+        "REV-R11",
+        "REV-S3"
+      ],
+      "claim_strength_changes": [],
+      "collateral_authorization_ids": [],
+      "new_block_ids": []
+    },
+    {
+      "op_index": 20,
+      "op": "replace_block",
+      "block_id": "B0058",
+      "roadmap_item_ids": [
+        "REV-R1",
+        "REV-R5",
+        "REV-R14"
+      ],
+      "claim_strength_changes": [],
+      "collateral_authorization_ids": [],
+      "new_block_ids": []
+    },
+    {
+      "op_index": 21,
+      "op": "replace_block",
+      "block_id": "B0059",
+      "roadmap_item_ids": [
+        "REV-R1",
+        "REV-R4",
+        "REV-R5",
+        "REV-R9"
+      ],
+      "claim_strength_changes": [],
+      "collateral_authorization_ids": [],
+      "new_block_ids": []
+    },
+    {
+      "op_index": 22,
+      "op": "replace_block",
+      "block_id": "B0061",
+      "roadmap_item_ids": [
+        "REV-R1",
+        "REV-R5",
+        "REV-R12",
+        "REV-R13"
+      ],
+      "claim_strength_changes": [],
+      "collateral_authorization_ids": [],
+      "new_block_ids": []
+    },
+    {
+      "op_index": 23,
+      "op": "replace_block",
+      "block_id": "B0064",
+      "roadmap_item_ids": [
+        "REV-R10",
+        "REV-S1"
+      ],
+      "claim_strength_changes": [],
+      "collateral_authorization_ids": [],
+      "new_block_ids": []
+    },
+    {
+      "op_index": 24,
+      "op": "replace_block",
+      "block_id": "B0066",
+      "roadmap_item_ids": [
+        "REV-S1"
+      ],
+      "claim_strength_changes": [],
+      "collateral_authorization_ids": [],
+      "new_block_ids": []
+    },
+    {
+      "op_index": 25,
+      "op": "replace_block",
+      "block_id": "B0068",
+      "roadmap_item_ids": [
+        "REV-R4",
+        "REV-S1",
+        "REV-S2"
+      ],
+      "claim_strength_changes": [],
+      "collateral_authorization_ids": [],
+      "new_block_ids": []
+    },
+    {
+      "op_index": 26,
+      "op": "replace_block",
+      "block_id": "B0070",
+      "roadmap_item_ids": [
+        "REV-R5",
+        "REV-R14",
+        "REV-S1",
+        "REV-S2"
+      ],
+      "claim_strength_changes": [],
+      "collateral_authorization_ids": [],
+      "new_block_ids": []
+    },
+    {
+      "op_index": 27,
+      "op": "replace_block",
+      "block_id": "B0072",
+      "roadmap_item_ids": [
+        "REV-R7",
+        "REV-R14"
+      ],
+      "claim_strength_changes": [],
+      "collateral_authorization_ids": [],
+      "new_block_ids": []
+    },
+    {
+      "op_index": 28,
+      "op": "replace_block",
+      "block_id": "B0073",
+      "roadmap_item_ids": [
+        "REV-R7",
+        "REV-R14"
+      ],
+      "claim_strength_changes": [],
+      "collateral_authorization_ids": [],
+      "new_block_ids": []
+    },
+    {
+      "op_index": 29,
+      "op": "replace_block",
+      "block_id": "B0074",
+      "roadmap_item_ids": [
+        "REV-R7"
+      ],
+      "claim_strength_changes": [],
+      "collateral_authorization_ids": [],
+      "new_block_ids": []
+    },
+    {
+      "op_index": 30,
+      "op": "replace_block",
+      "block_id": "B0075",
+      "roadmap_item_ids": [
+        "REV-R3",
+        "REV-R14",
+        "REV-S3"
+      ],
+      "claim_strength_changes": [],
+      "collateral_authorization_ids": [],
+      "new_block_ids": []
+    },
+    {
+      "op_index": 31,
+      "op": "replace_block",
+      "block_id": "B0076",
+      "roadmap_item_ids": [
+        "REV-R4",
+        "REV-R5",
+        "REV-S3"
+      ],
+      "claim_strength_changes": [],
+      "collateral_authorization_ids": [],
+      "new_block_ids": []
+    },
+    {
+      "op_index": 32,
+      "op": "replace_block",
+      "block_id": "B0077",
+      "roadmap_item_ids": [
+        "REV-R5",
+        "REV-R13",
+        "REV-R14"
+      ],
+      "claim_strength_changes": [],
+      "collateral_authorization_ids": [],
+      "new_block_ids": []
+    },
+    {
+      "op_index": 33,
+      "op": "replace_block",
+      "block_id": "B0079",
+      "roadmap_item_ids": [
+        "REV-R2",
+        "REV-R10",
+        "REV-R12"
+      ],
+      "claim_strength_changes": [],
+      "collateral_authorization_ids": [],
+      "new_block_ids": []
+    },
+    {
+      "op_index": 34,
+      "op": "replace_block",
+      "block_id": "B0080",
+      "roadmap_item_ids": [
+        "REV-R10",
+        "REV-R2"
+      ],
+      "claim_strength_changes": [],
+      "collateral_authorization_ids": [],
+      "new_block_ids": [
+        "B0124"
+      ]
+    },
+    {
+      "op_index": 35,
+      "op": "replace_block",
+      "block_id": "B0082",
+      "roadmap_item_ids": [
+        "REV-R11",
+        "REV-R12"
+      ],
+      "claim_strength_changes": [],
+      "collateral_authorization_ids": [],
+      "new_block_ids": []
+    },
+    {
+      "op_index": 36,
+      "op": "replace_block",
+      "block_id": "B0083",
+      "roadmap_item_ids": [
+        "REV-R2"
+      ],
+      "claim_strength_changes": [],
+      "collateral_authorization_ids": [],
+      "new_block_ids": []
+    },
+    {
+      "op_index": 37,
+      "op": "replace_block",
+      "block_id": "B0084",
+      "roadmap_item_ids": [
+        "REV-R14",
+        "REV-S5"
+      ],
+      "claim_strength_changes": [],
+      "collateral_authorization_ids": [],
+      "new_block_ids": []
+    },
+    {
+      "op_index": 38,
+      "op": "replace_block",
+      "block_id": "B0087",
+      "roadmap_item_ids": [
+        "REV-R3",
+        "REV-R9",
+        "REV-R13"
+      ],
+      "claim_strength_changes": [],
+      "collateral_authorization_ids": [],
+      "new_block_ids": [
+        "B0125"
+      ]
+    },
+    {
+      "op_index": 39,
+      "op": "replace_block",
+      "block_id": "B0089",
+      "roadmap_item_ids": [
+        "REV-R1",
+        "REV-R7",
+        "REV-R8",
+        "REV-R14"
+      ],
+      "claim_strength_changes": [],
+      "collateral_authorization_ids": [],
+      "new_block_ids": []
+    }
+  ],
+  "fresh_block_ids": [
+    "B0124",
+    "B0125"
+  ],
+  "pure_move_pairs": [],
+  "structural_flags": {
+    "heading_op_indexes": [],
+    "section_count_delta": 0,
+    "touched_ratio": 0.3252,
+    "touched_ratio_threshold": 0.6,
+    "touched_ratio_exceeded": false,
+    "any": false,
+    "acknowledged": false
+  },
+  "counters": {
+    "blocks_total": 123,
+    "blocks_touched": 40,
+    "blocks_preserved_byte_identical": 83,
+    "preserved_ratio": 0.6748
+  }
+}

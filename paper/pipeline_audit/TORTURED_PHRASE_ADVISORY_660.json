@@ -1,0 +1,63 @@
+{
+  "schema_version": "tortured-phrase-advisory/1.0",
+  "layer": "HEURISTIC-ADVISORY",
+  "evaluation_status": "UNMEASURED",
+  "surface": "own_draft",
+  "input_binding": {
+    "artifact": {
+      "artifact_id": "ieom2026-v5-anchored",
+      "artifact_format": "markdown",
+      "artifact_sha256": "23ddb737dee0d338faa244c37ce732440a120bcdfe843636f9253e9fa5fb3830",
+      "artifact_utf8_bytes": 62368
+    },
+    "snapshot": {
+      "status": "not_checked",
+      "reason_code": "SNAPSHOT_NOT_PROVIDED",
+      "snapshot_sha256": null,
+      "manifest_sha256": null,
+      "snapshot_id": null,
+      "source": null,
+      "supply_mode": null,
+      "snapshot_schema_version": null,
+      "grammar_profile": null,
+      "normalizer_profile": null,
+      "unicode_data_version": "14.0.0",
+      "rule_count": null,
+      "unsupported_rule_count": null,
+      "rights": null
+    },
+    "checked_at": "2026-11-26T15:41:37Z",
+    "recorded_at": "2026-11-26T15:41:37Z"
+  },
+  "check_status": "not_checked",
+  "finding": "unresolved",
+  "reason_code": "SNAPSHOT_NOT_PROVIDED",
+  "counts": {
+    "rules_evaluated": 0,
+    "matched_rule_count": 0,
+    "rule_match_count": 0,
+    "unique_instance_count": 0,
+    "segments_total": 0,
+    "unknown_segments": 0,
+    "matches_by_context": {
+      "author_prose": 0,
+      "quote": 0,
+      "cited_title": 0,
+      "reference_entry": 0,
+      "code_or_verbatim": 0,
+      "unknown": 0,
+      "cited_abstract": 0
+    }
+  },
+  "matches": [],
+  "boundary": {
+    "list_match_only": true,
+    "origin_inference": "not_performed",
+    "contextual_judgment": "not_performed",
+    "automatic_rewrite": false,
+    "absence_is_clean_certificate": false,
+    "native_pps_compatibility": "not_claimed",
+    "sharing_scope": "local_only"
+  },
+  "report_sha256": "05de0bfa2b05d5caec7a1712b9cc213950599f9def37bb04b300516cc850bddf"
+}

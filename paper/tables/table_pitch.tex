@@ -1,0 +1,18 @@
+\begin{table*}[t]
+\centering\small
+\caption{Gate G8' camera pitch-calibration sensitivity recomputed across all 1,000 seed-0 crews using exact Numba DP ($M3(0.10)$ vs.\ $M1$), 10-rep CRN simulation, and 95\% Owen pigeonhole CIs ($R=2,000$; $N=3,545$ non-null RULA instances, except per-trial $N=3,545$ falling back to camera baseline when leading frames $<15$). Instance Mean RULA and crew $M1\ E_{\max}$ shift monotonically in lockstep under $\theta_0 \pm 5^\circ$; four baselines exclude zero ($p\le 0.038$), while $\theta_0 - 5^\circ$ spans zero ($p=0.153$).}
+\label{tab:pitch}
+\resizebox{\textwidth}{!}{
+\begin{tabular}{lccccccc}
+\toprule
+Calibration baseline & Mean RULA & $M1\ E_{\max}$ & $M3(0.10)\ E_{\max}$ & $\Delta E_{\max}$ [95\% CI] & $p_{\text{raw}}$ & $\Delta$ thr. [\%] [95\% CI] \\
+\midrule
+Primary camera-specific ($\alpha_c = 9.65^\circ, 24.35^\circ$; $\theta_0 = -0.17^\circ$) & 4.397 & 5.136 & 4.930 & $-0.207$ $[-0.432, -0.039]$ & 0.020 & $-3.50\%$ $[-13.62, +7.09]$ \\
+Global documented pitch ($\alpha = 17^\circ$) & 4.421 & 5.309 & 5.090 & $-0.219$ $[-0.488, -0.013]$ & 0.038 & $-5.16\%$ $[-15.83, +5.45]$ \\
+Anchor offset shifted $+5^\circ$ ($\theta_0 + 5^\circ$) & 4.221 & 4.946 & 4.677 & $-0.269$ $[-0.537, -0.065]$ & 0.010 & $-4.22\%$ $[-14.41, +5.95]$ \\
+Anchor offset shifted $-5^\circ$ ($\theta_0 - 5^\circ$) & 4.641 & 5.297 & 5.183 & $-0.114$ $[-0.319, +0.047]$ & 0.153 & $-4.68\%$ $[-13.91, +5.43]$ \\
+Per-trial standing baseline & 4.390 & 5.053 & 4.838 & $-0.215$ $[-0.455, -0.033]$ & 0.017 & $-3.89\%$ $[-13.88, +6.73]$ \\
+\bottomrule
+\end{tabular}
+}
+\end{table*}

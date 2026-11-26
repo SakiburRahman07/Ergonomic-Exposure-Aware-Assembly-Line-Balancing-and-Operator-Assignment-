@@ -1,0 +1,55 @@
+{
+  "n_crews": 35,
+  "crew_source": "results/stage4_dp/crew_definitions.json (crew_ids 0..34)",
+  "warmup_excluded": true,
+  "environment": {
+    "platform": "Windows-10-10.0.26300-SP0",
+    "machine": "AMD64",
+    "processor": "Intel64 Family 6 Model 140 Stepping 2, GenuineIntel",
+    "python_version": "3.11.9",
+    "numba_version": "0.61.2",
+    "cpu_count": 8
+  },
+  "models": {
+    "M1_M2_M3_0.10_M3_inf_bundle": {
+      "median_ms": 315.727,
+      "p25_ms": 220.304,
+      "p75_ms": 420.545,
+      "mean_ms": 332.231,
+      "min_ms": 153.965,
+      "max_ms": 770.178
+    },
+    "M4_0.10_full_including_M1_cap": {
+      "median_ms": 457.048,
+      "p25_ms": 257.127,
+      "p75_ms": 499.436,
+      "mean_ms": 400.286,
+      "min_ms": 201.003,
+      "max_ms": 719.792
+    },
+    "M4_0.10_single_solve_with_tables": {
+      "median_ms": 229.509,
+      "p25_ms": 133.491,
+      "p75_ms": 262.213,
+      "mean_ms": 206.619,
+      "min_ms": 92.878,
+      "max_ms": 378.323
+    },
+    "single_numba_dp_kernel_pass": {
+      "median_ms": 8.105,
+      "p25_ms": 5.651,
+      "p75_ms": 10.156,
+      "mean_ms": 8.145,
+      "min_ms": 4.105,
+      "max_ms": 17.338
+    },
+    "M2v_variance_smoothing_grid": {
+      "median_ms": 5989.283,
+      "p25_ms": 3684.392,
+      "p75_ms": 6859.174,
+      "mean_ms": 5461.965,
+      "min_ms": 2471.337,
+      "max_ms": 9404.229
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "schema_version": "review-panel-provenance-input/1.0",
+  "panel_id": "ieom2026-pipe-001-round1",
+  "mode": "reviewer_full",
+  "contract_id": "reviewer/reviewer_full/v2",
+  "contract_sha256": "d958bc2ade7d9d154954c33fd424766697a8b6ef664854800a3106d804ee7e5c",
+  "seats": [
+    {
+      "seat_id": "EIC",
+      "role_id": "eic",
+      "context_id": "cc2beebf-be4c-485c-8044-f589052a7065",
+      "peer_outputs_visible": false,
+      "actor_type": "model",
+      "model_family": "unknown",
+      "provider": "unknown",
+      "human_reviewer_id": null
+    },
+    {
+      "seat_id": "R1",
+      "role_id": "methodology",
+      "context_id": "ea24ca17-b83d-452e-8e6b-111e56851da5",
+      "peer_outputs_visible": false,
+      "actor_type": "model",
+      "model_family": "unknown",
+      "provider": "unknown",
+      "human_reviewer_id": null
+    },
+    {
+      "seat_id": "R2",
+      "role_id": "domain",
+      "context_id": "4f23e976-b057-4aca-bc7a-97cd4f59937f",
+      "peer_outputs_visible": false,
+      "actor_type": "model",
+      "model_family": "unknown",
+      "provider": "unknown",
+      "human_reviewer_id": null
+    },
+    {
+      "seat_id": "R3",
+      "role_id": "perspective",
+      "context_id": "26ff66a3-ad0f-4fac-9cd2-8daa11bcf0ce",
+      "peer_outputs_visible": false,
+      "actor_type": "model",
+      "model_family": "unknown",
+      "provider": "unknown",
+      "human_reviewer_id": null
+    },
+    {
+      "seat_id": "DA",
+      "role_id": "da",
+      "context_id": "a22df608-2566-4021-88db-4c5eea2f74dd",
+      "peer_outputs_visible": false,
+      "actor_type": "model",
+      "model_family": "unknown",
+      "provider": "unknown",
+      "human_reviewer_id": null
+    }
+  ]
+}

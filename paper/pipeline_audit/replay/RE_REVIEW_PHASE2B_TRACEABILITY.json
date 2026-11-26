@@ -1,0 +1,1140 @@
+{
+  "contract_version": "1.1",
+  "round_id": "ieom2026-pipe-001-rr1",
+  "revision": 1,
+  "verdict_record_hash": "d35be3a253aa435e75e95de4eba78a977e09377b732ace876f80ec19e67c5ff5",
+  "rows": [
+    {
+      "item_id": "REV-R1",
+      "concern_id": "R1",
+      "obligation_class": "MUST_FIX",
+      "original_comment": "Calibrate Abstract, Objectives, Methods, Figure 1, and Conclusion to disclose post-hoc M4/cross-fit status, known-operator evaluation scope, identical E_max=4.888 vs M3(0.10), 22% harmed rate, and tempered M4(0.05) throughput uncertainty [-9.4%, +1.1%].",
+      "authors_claim": "Response Letter (Required 1) claims REV-R1 was updated verbatim across Abstract [P007], Fig. 1 [P030], §3.1 [P039]-[P040], §5.1 [P057]-[P061], and Conclusion [P099], disclosing known-operator scope, post-hoc M4/cross-fit status, M4(0.10) equal peak exposure (E_max = 4.888, -0.189, 65% vs 22% harmed), and M4(0.05) -4.0% [-9.4%, +1.1%] uncertainty.",
+      "revision_location": "Abstract [P007]; §3 Fig. 1 [P030] (fig0_framework.png); §3.1 [P038]-[P040]; §5.1 [P057], [P061]; §6 Conclusion [P099]",
+      "verified": "PARTIAL",
+      "status": "PARTIALLY_ADDRESSED",
+      "quality_assessment": "Phase 2A verdict PARTIALLY_ADDRESSED stands (residual should_fix). The letter's pointers confirm post-hoc M4/cross-fit, known-operator scope, 22% harmed rate, and M4(0.05) [-9.4%, +1.1%] uncertainty were added, and [P057]/[P074] mark seed-0 M3 as confirmatory; however, Abstract [P007], §3.1 [P038]-[P040], Figure 1 [P030], and Conclusion [P099] still omit an explicit 'pre-specified primary' label on single-split M3(0.10), and Abstract [P007] omits E_max = 4.888.",
+      "final_verdict": "PARTIALLY_ADDRESSED",
+      "phase2a_verdict": "PARTIALLY_ADDRESSED",
+      "verified_by": "EIC",
+      "author_triage": "will_address",
+      "authorized_targets": [
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0010"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0021"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0032"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0041"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0042"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0058"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0059"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0061"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0089"
+        }
+      ],
+      "claim_strength_authorizations": [],
+      "cross_model_status": "not_configured"
+    },
+    {
+      "item_id": "REV-S1",
+      "concern_id": "S1",
+      "obligation_class": "SHOULD_FIX",
+      "original_comment": "Fix Fig 1 Panel 4 ΔDose = -4.22 s/job (-6.43 pp) conflation, restrict Fig 4(b) >=30 dashed line to positively weighted crews (45.0), standardize Fig 5 primary/Stage 8/split labels, and remove/archive obsolete PNGs (fig2_pareto_cmax_emax.png, fig4_sensitivity_forest.png).",
+      "authors_claim": "Response Letter (Suggested 15) claims obsolete fig2_pareto_cmax_emax.* and fig4_sensitivity_forest.* were moved to results/archive_v1_figures/ and all 5 figures were regenerated via src/33_make_publication_figures.py with Fig. 1 metric separation, Fig. 4a KDE, Fig. 4b >=30 line restricted to the 45.0 bar, and cleaned Fig. 5 labels.",
+      "revision_location": "paper/figures/{fig0_framework,fig1_skeleton_rula_timeseries,fig5_frontier,fig3_paired_differences_ci,fig6_forest}.png; [P030], [P065], [P068], [P071], [P074]",
+      "verified": "YES",
+      "status": "FULLY_ADDRESSED",
+      "quality_assessment": "Phase 2A verdict FULLY_ADDRESSED stands and aligns with the Response Letter. All five active figures match v3 tables, stale v1 PNGs are archived out of paper/figures/, Fig. 1 separates dose (-4.22 s/job) from share (-6.43 pp), Fig. 4b restricts the >=30 line to positively weighted crews (45.0), and Fig. 5 removes Stage 8/primary ambiguity.",
+      "final_verdict": "FULLY_ADDRESSED",
+      "phase2a_verdict": "FULLY_ADDRESSED",
+      "verified_by": "EIC",
+      "author_triage": "will_address",
+      "authorized_targets": [
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0032"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0064"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0066"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0068"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0070"
+        }
+      ],
+      "claim_strength_authorizations": []
+    },
+    {
+      "item_id": "REV-S2",
+      "concern_id": "S2",
+      "obligation_class": "SHOULD_FIX",
+      "original_comment": "Disambiguate symbol w (task vs operator vs o) across Eqs. (1)-(7) and reserve B for buffer capacity (B=2) and R for bootstrap replicates across captions and §3.3.",
+      "authors_claim": "Response Letter (Suggested 16) claims tasks were standardized as j in V and workers as w = pi(k) in C across Eqs. (1)-(7), B = 2 was reserved strictly for buffer capacity, and R = 2,000 was standardized for bootstrap replicates across §1.1, §3.1-§3.3, captions, and Figs. 1 & 4.",
+      "revision_location": "§1.1 [P020]; §3 Fig. 1 [P030]; §3.1 [P033]-[P038]; §3.2 [P042]-[P044]; §3.3 [P046]-[P048]; Figs. 4-5 captions [P071], [P074]",
+      "verified": "YES",
+      "status": "FULLY_ADDRESSED",
+      "quality_assessment": "Phase 2A verdict FULLY_ADDRESSED stands and aligns with the Response Letter. Task/worker collision on w is resolved across Eqs. (1)-(7) and surrounding text, B = 2 is reserved for buffers, and R = 2,000 denotes bootstrap replicates uniformly.",
+      "final_verdict": "FULLY_ADDRESSED",
+      "phase2a_verdict": "FULLY_ADDRESSED",
+      "verified_by": "EIC",
+      "author_triage": "will_address",
+      "authorized_targets": [
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0032"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0035"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0036"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0044"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0045"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0046"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0048"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0049"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0050"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0051"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0068"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0070"
+        }
+      ],
+      "claim_strength_authorizations": []
+    },
+    {
+      "item_id": "REV-R2",
+      "concern_id": "R2",
+      "obligation_class": "MUST_FIX",
+      "original_comment": "Restore and report pitch-calibration sensitivity results (alpha=17 deg, theta0 +- 5 deg, per-trial baseline) in §5.4 and state in Limitation 2 that both within-camera cohorts (16-op [-0.601, +0.001] and 9-op [+0.089]) cross zero.",
+      "authors_claim": "Response Letter (Required 2, Q2) claims Table 6 [P088] and §5.4 [P085] report all five Gate G8' pitch sensitivity baselines (17 deg, theta0 +- 5 deg, per-trial) and Limitation 2 [P092] reports both within-camera null CIs (000124702712 [-0.601, +0.001], 000099302712 [-0.171, +0.743]).",
+      "revision_location": "§4 [P054]; §5.4 [P085], Table 6 [P088] (paper/tables/table_pitch.tex), Limitation 2 [P092]",
+      "verified": "PARTIAL",
+      "status": "PARTIALLY_ADDRESSED",
+      "quality_assessment": "Phase 2A verdict PARTIALLY_ADDRESSED stands (residual must_fix). Although Limitation 2 [P092] reports both zero-spanning within-camera CIs, neither §5.4 [P085] nor Table 6 [P088] reports 95% Owen pigeonhole CIs for the pitch sensitivities (17 deg, theta0 +- 5 deg, per-trial)—confirmed by the Response Letter itself quoting only point estimates. Moreover, Table 6 embeds a major regression (NEW-4: Mean RULA drops 4.397->4.221 at theta0+5 while hardcoded M1 E_max rises 5.136->5.187, and vice versa at theta0-5) and [P092] splices B=1,000 CIs/p-values with B=2,000 ESS/degeneracy metrics (NEW-3).",
+      "final_verdict": "PARTIALLY_ADDRESSED",
+      "phase2a_verdict": "PARTIALLY_ADDRESSED",
+      "verified_by": "R1",
+      "author_triage": "will_address",
+      "authorized_targets": [
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0055"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0079"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0080"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0083"
+        }
+      ],
+      "claim_strength_authorizations": [],
+      "cross_model_status": "not_configured"
+    },
+    {
+      "item_id": "REV-R3",
+      "concern_id": "R3",
+      "obligation_class": "MUST_FIX",
+      "original_comment": "Complete digital twin replication specs in §3.3 and §5.3 (Station 1 supply/arrivals, B=2 blocking-after-service, recursion equations, CRN indexing key, SimPy verification run counts, rotation boundary WIP rule, 1-2 trial cell variance caveat).",
+      "authors_claim": "Response Letter (Required 7, Q6) claims §3.3 [P046], §5.3 [P080], and Limitation 6 [P096] document saturated Station 0 arrivals, B = 2 BAS algebraic recursion, 0.0 SimPy equivalence over 500 x 6 jobs, CRN seeding (777000 + ... achieving rho = 0.892), replication counts, continuous 4x500 rotation WIP rules, and 1-2 held-out cell limits.",
+      "revision_location": "§3.3 [P046]; §5.3 [P080]; §5.4 Limitation 6 [P096]",
+      "verified": "PARTIAL",
+      "status": "PARTIALLY_ADDRESSED",
+      "quality_assessment": "Phase 2A verdict PARTIALLY_ADDRESSED stands (residual must_fix). While BAS recursion, Station 0/5 boundaries, 500-job SimPy equivalence, and 4x500 rotation WIP continuity match des_simpy.py and verify_simpy_recursion.py, the letter repeats the unsubstantiated 'rho = 0.892' claim (NEW-2: absent from all computation scripts and results/), omits documenting that Table 6/Fig. 5 CRN (900000+...), Table 4 rotation CRN (880000+...), and primary_results_ci.json (non-CRN) use distinct stream keys from 777000+..., and omits noting that resampling 1-2 held-out trials per cell understates empirical within-cell duration variance.",
+      "final_verdict": "PARTIALLY_ADDRESSED",
+      "phase2a_verdict": "PARTIALLY_ADDRESSED",
+      "verified_by": "R1",
+      "author_triage": "will_address",
+      "authorized_targets": [
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0048"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0075"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0087"
+        }
+      ],
+      "claim_strength_authorizations": [],
+      "cross_model_status": "not_configured"
+    },
+    {
+      "item_id": "REV-R4",
+      "concern_id": "R4",
+      "obligation_class": "MUST_FIX",
+      "original_comment": "Explain Owen 6-way ESS collapse (23.5 < 30), report empirical positive-crew and ESS/degeneracy diagnostics for Table 2 (3,000 crews), Table 4 (300 crews), and cam 000099302712 (84 crews), and qualify MC coverage for non-linear DP and cross-split 73-trial reuse.",
+      "authors_claim": "Response Letter (Required 8) claims Fig. 4b restricts >=30 to the 45.0 bar, real R = 2,000 KDEs appear in Fig. 4a, full degeneracy/positive-crew/ESS diagnostics are reported for seed 0, Table 2, Table 4, and cam 000099302712, and MC validation is bounded to additive/pairwise models.",
+      "revision_location": "§3.3 [P047]-[P049]; §5.1 Table 2 [P058]; §5.2 Fig. 4 [P071]; §5.3 Table 4 [P081]; §5.4 Limitation 2 [P092]",
+      "verified": "PARTIAL",
+      "status": "PARTIALLY_ADDRESSED",
+      "quality_assessment": "Phase 2A verdict PARTIALLY_ADDRESSED stands (residual should_fix). Table 2 [P058], Table 4 [P081], Fig. 4b [P071], and [P049] satisfy the core diagnostics and MC scope bounds, but Limitation 2 [P092] splices B=1,000 CIs/p-values (v4_inference.json: [-0.601, +0.001], p=0.070; p=0.953) onto B=2,000 degeneracy/ESS diagnostics (STAGE4_DIAGNOSTICS.json: 2.95% degen, ESS=9.6 and 35.45% degen, ESS=1.0, whose B=2,000 CIs/p-values are [-0.645, 0.000], p=0.052 and [-0.171, +0.743], p=0.916; NEW-3), and [P049] cites 'repeated splits of the same 138 trials' rather than the 29-operator superset across 217 trials.",
+      "final_verdict": "PARTIALLY_ADDRESSED",
+      "phase2a_verdict": "PARTIALLY_ADDRESSED",
+      "verified_by": "R1",
+      "author_triage": "will_address",
+      "authorized_targets": [
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0049"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0050"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0051"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0059"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0068"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0076"
+        }
+      ],
+      "claim_strength_authorizations": [],
+      "cross_model_status": "not_configured"
+    },
+    {
+      "item_id": "REV-R5",
+      "concern_id": "R5",
+      "obligation_class": "MUST_FIX",
+      "original_comment": "Apply and report Holm-Bonferroni (or simultaneous FWER) multiplicity adjustment across simultaneous policy contrasts in Table 2, Table 4, and Figure 5, qualifying post-hoc multiplicity.",
+      "authors_claim": "Response Letter (Required 9) claims confirmatory M3 seed-0 vs exploratory Table 2 (20 tests) and Table 4 (15 tests) families are separated and exact raw, within-metric, and full-table Holm-Bonferroni p-values (p_Holm,5 and p_Holm,20 / p_Holm,15) were added to Table 2, Table 4, and Fig. 5.",
+      "revision_location": "§5.1 [P057], Table 2 [P058], [P061]; §5.2 Fig. 5 [P074]; §5.3 Table 4 [P081], [P083]; §5.4 [P085]",
+      "verified": "PARTIAL",
+      "status": "PARTIALLY_ADDRESSED",
+      "quality_assessment": "Phase 2A verdict PARTIALLY_ADDRESSED stands (residual must_fix). Despite the letter's summary claim, the pre-specified confirmatory Holm-Bonferroni adjusted p-values from results/stage8_v4/v4_inference.json (A_primary_family_holm: p_holm = 0.08 across M3(0.00/0.05/0.10/0.20) vs M1) are omitted from prose and tables; Table 2 omits Holm/raw p-values for 13 of 20 contrasts; Table 4 omits Holm adjustments for all non-throughput contrasts; and §5.4 [P085] omits the exact p = 2, 4 null CIs ([-0.372, +0.016], [-0.401, +0.011]).",
+      "final_verdict": "PARTIALLY_ADDRESSED",
+      "phase2a_verdict": "PARTIALLY_ADDRESSED",
+      "verified_by": "R1",
+      "author_triage": "will_address",
+      "authorized_targets": [
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0058"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0059"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0061"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0070"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0076"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0077"
+        }
+      ],
+      "claim_strength_authorizations": [],
+      "cross_model_status": "not_configured"
+    },
+    {
+      "item_id": "REV-R6",
+      "concern_id": "R6",
+      "obligation_class": "MUST_FIX",
+      "original_comment": "Reconcile Eq. (6) single-pass DP recurrence vs M3 lexicographic (C_max, sum T^2) tie-breaking and state M2v tau-grid [tau_min, tau_max] endpoints explicitly.",
+      "authors_claim": "Response Letter (Required 10) claims §1.1 [P017] and §3.2 [P044] specify M1 binary search, M3(eps) nested (E_cap, T_cap) binary searches achieving exact (E_max*, C_max, sum T_k^2) optimality, and M2v's 0.05 s tau-grid endpoints plus 6 fixed-point updates.",
+      "revision_location": "§1.1 [P017]; §3.2 [P043]-[P044] (Eq. (6))",
+      "verified": "YES",
+      "status": "FULLY_ADDRESSED",
+      "quality_assessment": "Phase 2A verdict FULLY_ADDRESSED stands and aligns with the Response Letter. Nested binary-search specifications for M1 and M3(eps) and M2v's tau-grid + 6 fixed-point steps match src/ergo/dp_solver.py and v4tools.py (minor detail: v4tools.py uses 2.0*C_max(M2) >= 2.0*C_max*(M1) as the upper grid bound).",
+      "final_verdict": "FULLY_ADDRESSED",
+      "phase2a_verdict": "FULLY_ADDRESSED",
+      "verified_by": "R1",
+      "author_triage": "will_address",
+      "authorized_targets": [
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0046"
+        }
+      ],
+      "claim_strength_authorizations": [],
+      "cross_model_status": "not_configured"
+    },
+    {
+      "item_id": "REV-R7",
+      "concern_id": "R7",
+      "obligation_class": "MUST_FIX",
+      "original_comment": "Clarify Table 3 hardware/Numba-JIT parity between Exact DP and memetic GA, reconcile 30-crew GA benchmark (62.1 ms) vs 35-crew workstation log (315.7 ms / 457.0 ms / 5.99 s), and add 2^|C| scaling caveats.",
+      "authors_claim": "Response Letter (Required 11, Q5) claims Abstract [P007], Fig. 1 [P030], §3.2 [P044], Table 3 [P076]-[P079], and Conclusion [P099] disclose identical Windows 8-core Intel / Python 3.11.9 / Numba 0.61.2 @njit vs pure-Python GA parity, reconcile 30-crew 62.1 ms vs 35-crew dp_model_timings.json (315.7 ms, 457.0 ms, 229.5 ms, 8.1 ms, 5.99 s), and add O(2^|C|) zone-decomposition limits.",
+      "revision_location": "Abstract [P007]; Fig. 1 [P030]; §3.2 [P044]; §5.3 Table 3 [P076]-[P079]; §5.4 Limitation 3 [P093]; §6 [P099]",
+      "verified": "YES",
+      "status": "FULLY_ADDRESSED",
+      "quality_assessment": "Phase 2A verdict FULLY_ADDRESSED stands and aligns with the Response Letter. All runtime figures reconcile with dp_model_timings.json and ga_benchmark_v2_results.json, Numba vs pure-Python GA parity is explicitly disclosed, and 2^|C| scaling limits are stated.",
+      "final_verdict": "FULLY_ADDRESSED",
+      "phase2a_verdict": "FULLY_ADDRESSED",
+      "verified_by": "R1",
+      "author_triage": "will_address",
+      "authorized_targets": [
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0010"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0032"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0046"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0072"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0073"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0074"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0089"
+        }
+      ],
+      "claim_strength_authorizations": [],
+      "cross_model_status": "not_configured"
+    },
+    {
+      "item_id": "REV-R8",
+      "concern_id": "R8",
+      "obligation_class": "MUST_FIX",
+      "original_comment": "Specify exact partition behind N=2,243 in §1 [P013], run/report trial-clustered & small-sample (N_op=25 KR/Satterthwaite) robustness check, report variance components & two-tailed p convention (AR1), and fix within- vs between-operation phrasing.",
+      "authors_claim": "Response Letter (Required 12) claims §1 [P013] and §6 [P099] document N = 2,243/2,346 across 138 trials/25 ops (1,456 train + 787 held-out), variance components (sigma^2_op, sigma^2_resid, ICC = 0.437), two-tailed p, df=24 t-test, crossed (1|Op)+(1|Trial), partition-separate fits, and strictly within-operation non-causal framing.",
+      "revision_location": "§1 [P013]; §6 Conclusion [P099]",
+      "verified": "YES",
+      "status": "FULLY_ADDRESSED",
+      "quality_assessment": "Phase 2A verdict FULLY_ADDRESSED stands and aligns with the Response Letter. Every reported coefficient, variance component, two-tailed p-value, small-sample t_24 interval, crossed random-effects check, and train/held-out split fit matches STAGE4_DIAGNOSTICS.json.",
+      "final_verdict": "FULLY_ADDRESSED",
+      "phase2a_verdict": "FULLY_ADDRESSED",
+      "verified_by": "R1",
+      "author_triage": "will_address",
+      "authorized_targets": [
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0016"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0089"
+        }
+      ],
+      "claim_strength_authorizations": [],
+      "cross_model_status": "not_configured"
+    },
+    {
+      "item_id": "REV-R9",
+      "concern_id": "R9",
+      "obligation_class": "MUST_FIX",
+      "original_comment": "Audit and compare 16 excluded (39%) vs 25 eligible HA4M operators across camera cohort, missingness rate, speed, and scorable posture; clarify whether 25-operator pool and DAG were recomputed per cross-fit split.",
+      "authors_claim": "Response Letter (Required 3, Q2, Q3) claims §4 [P054] and Limitation 6 [P096] compare the 25 retained vs 16 excluded operators and asserts across [P007], [P032], [P054], [P058] that cross-fit eligibility (23-27 ops, 29 unique) and DAGs (75-110 ideals) were re-derived strictly inside each training fold without held-out leakage.",
+      "revision_location": "Abstract [P007]; §3.1 [P032]; §4 [P054]; §5.1 Table 2 [P058]; §5.4 Limitation 6 [P096]",
+      "verified": "PARTIAL",
+      "status": "PARTIALLY_ADDRESSED",
+      "quality_assessment": "Phase 2A verdict PARTIALLY_ADDRESSED stands (residual should_fix). The attrition comparison between 25 retained and 16 excluded operators is accurate, but the Response Letter repeats [P054]'s factually incorrect claim that cross-fit operator eligibility was recomputed 'strictly per training fold': src/ergo/v4tools.py:70-82 build(seed) checks operator eligibility across BOTH train and held-out partitions of each fold (only dag_closure(seed) uses train trials exclusively). Additionally, [P032] falsely states 99%/97% thresholds expand the lattice (NEW-1).",
+      "final_verdict": "PARTIALLY_ADDRESSED",
+      "phase2a_verdict": "PARTIALLY_ADDRESSED",
+      "verified_by": "R1",
+      "author_triage": "will_address",
+      "authorized_targets": [
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0010"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0034"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0055"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0059"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0087"
+        }
+      ],
+      "claim_strength_authorizations": [],
+      "cross_model_status": "not_configured"
+    },
+    {
+      "item_id": "REV-S3",
+      "concern_id": "S3",
+      "obligation_class": "SHOULD_FIX",
+      "original_comment": "Define Δ peak worker E mathematical aggregation in Table 4, document per-operator integer split rounding (144/217=66.4%), state the <=5-frame interpolation gap threshold, and state Table 1 cell N and rightmost-column partition.",
+      "authors_claim": "Response Letter (Suggested 17) claims §5.3 [P080] defines period-pooled worker exposure equations, §4 [P054] documents <=5-frame gap interpolation and 144/73 per-operator split rounding, and Table 1 [P052] adds N_tr, N_he, and pooled N cell counts and rightmost-column definition.",
+      "revision_location": "§4 Table 1 [P052], [P054]; §5.3 [P080] (Table 4)",
+      "verified": "YES",
+      "status": "FULLY_ADDRESSED",
+      "quality_assessment": "Phase 2A verdict FULLY_ADDRESSED stands and aligns with the Response Letter. Note that Table 1 reports per-operation sample sizes as caption ranges/sums (N_tr = 82-90 [1,456], N_he = 44-47 [787], N = 126-137 [2,243]) matching per_operation_summary.csv.",
+      "final_verdict": "FULLY_ADDRESSED",
+      "phase2a_verdict": "FULLY_ADDRESSED",
+      "verified_by": "R1",
+      "author_triage": "will_address",
+      "authorized_targets": [
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0054"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0055"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0075"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0076"
+        }
+      ],
+      "claim_strength_authorizations": []
+    },
+    {
+      "item_id": "REV-R10",
+      "concern_id": "R10",
+      "obligation_class": "MUST_FIX",
+      "original_comment": "Tabulate exact 3D-joint-to-RULA vector rules and fixed defaults (wrist/twist/load/leg/muscle-use +1), explain AL1=0% structural floor in Fig 2b, report M4(0.10) pp HAE change under mu0 (7.6% baseline), update Fig 2b canonical AL2/AL3/AL4 labels, and add Table 1/Fig 2 caveats.",
+      "authors_claim": "Response Letter (Required 4, Q1) claims §4 [P054] tabulates exact 3D-to-RULA geometry from src/ergo/angles.py and rula.py plus fixed defaults, derives the AL1 = 0% floor, reports mu0 -1.52 pp (7.60% -> 6.08%, [-3.12, -0.003]), relabels Fig. 2b to AL2/AL3/AL4, and adds inflation footnotes to Table 1 and Fig. 2.",
+      "revision_location": "§4 Table 1 [P052], [P054]; §5.2 Fig. 2 [P065] (fig1_skeleton_rula_timeseries.png); §5.4 [P085], Table 5 [P086]",
+      "verified": "PARTIAL",
+      "status": "PARTIALLY_ADDRESSED",
+      "quality_assessment": "Phase 2A verdict PARTIALLY_ADDRESSED stands (residual should_fix). The mu0 pp reduction, AL1=0% proof, Fig. 2b AL2/AL3/AL4 labels, and Table 1/Fig. 2 caveats are cleanly implemented; however, contrary to the letter's claim of 'exact 3D-to-RULA geometry ... from src/ergo/rula.py and angles.py', [P054] still omits the trigonometric keypoint-vector equations computing the joint angles in angles.py, omits Lookup Table A/B/C matrices, and conflates separate twist (+1) and lateral-bend (+1, up to +2 in rula.py:61,69) penalties as '+1 twist/tilt >= 15 deg'.",
+      "final_verdict": "PARTIALLY_ADDRESSED",
+      "phase2a_verdict": "PARTIALLY_ADDRESSED",
+      "verified_by": "R2",
+      "author_triage": "will_address",
+      "authorized_targets": [
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0054"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0055"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0064"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0079"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0080"
+        }
+      ],
+      "claim_strength_authorizations": [],
+      "cross_model_status": "not_configured"
+    },
+    {
+      "item_id": "REV-R11",
+      "concern_id": "R11",
+      "obligation_class": "MUST_FIX",
+      "original_comment": "Resolve interim validation phrasing in Limitation 1 ('awaits human panel scoring') cleanly, address single-Kinect distal joint occlusion (Plantard 2015; Scataglini 2025), seated vs standing posture, and REBA omission rationale.",
+      "authors_claim": "Response Letter (Required 5, Q1) claims Limitation 1 [P091] replaces interim waiting phrasing with kinematics-proxy framing (archiving the 100-frame packet as future work), §2 [P025] and [P091] cite Plantard et al. (2015) and Scataglini et al. (2025), and §4 [P054]/[P091] state standing protocol and REBA exclusion.",
+      "revision_location": "§2 [P025]; §4 [P054]; §5.4 Limitation 1 [P091]",
+      "verified": "YES",
+      "status": "FULLY_ADDRESSED",
+      "quality_assessment": "Phase 2A verdict FULLY_ADDRESSED stands and aligns with the Response Letter on Limitation 1 [P091], §2 [P025], and §4 [P054] (minor post-letter note: Abstract [P007] still ends with 'posture scores await physical expert validation' in passing).",
+      "final_verdict": "FULLY_ADDRESSED",
+      "phase2a_verdict": "FULLY_ADDRESSED",
+      "verified_by": "R2",
+      "author_triage": "will_address",
+      "authorized_targets": [
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0028"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0055"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0082"
+        }
+      ],
+      "claim_strength_authorizations": [],
+      "cross_model_status": "not_configured"
+    },
+    {
+      "item_id": "REV-R12",
+      "concern_id": "R12",
+      "obligation_class": "MUST_FIX",
+      "original_comment": "Contextualize clinical/practical magnitude of delta E_max=-0.189 on ordinal 1-7 RULA alongside p=2..4 non-significance and justify asymmetric max(left, right) vs bilateral averaging ([-0.365, +0.048], Table 5).",
+      "authors_claim": "Response Letter (Required 6) claims §5.1 [P061] and §5.4 [P085]/[P091] qualify -0.189 on the 1-7 ordinal scale via -6.43 pp threshold shifts, justify max(L,R) on asymmetric dominant-limb tasks vs bilateral mean ([-0.365, +0.048] yet -7.22 pp under M4), and explain p = 2, 4 CI overlap vs p = 8..32.",
+      "revision_location": "§5.1 [P061]; §5.4 [P085], Table 5 [P086], Limitation 1 [P091]",
+      "verified": "YES",
+      "status": "FULLY_ADDRESSED",
+      "quality_assessment": "Phase 2A verdict FULLY_ADDRESSED stands and aligns with the Response Letter. Ordinal non-clinical framing, unilateral max(L,R) rationale, bilateral mean attenuation, and p = 2, 4 sensitivity explanations are present and match results.",
+      "final_verdict": "FULLY_ADDRESSED",
+      "phase2a_verdict": "FULLY_ADDRESSED",
+      "verified_by": "R2",
+      "author_triage": "will_address",
+      "authorized_targets": [
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0042"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0061"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0079"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0082"
+        }
+      ],
+      "claim_strength_authorizations": [],
+      "cross_model_status": "not_configured"
+    },
+    {
+      "item_id": "REV-R13",
+      "concern_id": "R13",
+      "obligation_class": "MUST_FIX",
+      "original_comment": "Quantify Stakeholder Coverage (#1098): report harmed-crew upper tail (50th/95th percentiles among the 22% harmed crews), within-crew worker exposure spread (E_max - E_min) & station utilization shifts, plus OSH hierarchy of controls, static fatigue/monotony, force/torque limits, and worker privacy governance.",
+      "authors_claim": "Response Letter (Required 13, Q4) claims §5.1 [P061] reports full helped/harmed distribution tails (median +0.113, p90 +0.412, p95 +0.519, max +1.235), within-crew spread narrowing (1.619->1.483), and non-peak shifts, and Limitation 7 [P097] adds OSH hierarchy of controls, unmeasured force/fatigue/monotony, and optical worker privacy governance.",
+      "revision_location": "§5.1 [P061]; §5.4 Limitation 7 [P097]",
+      "verified": "YES",
+      "status": "FULLY_ADDRESSED",
+      "quality_assessment": "Phase 2A verdict FULLY_ADDRESSED stands and aligns with the Response Letter. Every harmed-tail quantile, intra-crew spread metric, OSH engineering-control priority, and workplace privacy governance disclosure matches STAGE4_DIAGNOSTICS.json.",
+      "final_verdict": "FULLY_ADDRESSED",
+      "phase2a_verdict": "FULLY_ADDRESSED",
+      "verified_by": "R2",
+      "author_triage": "will_address",
+      "authorized_targets": [
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0061"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0077"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0087"
+        }
+      ],
+      "claim_strength_authorizations": [],
+      "cross_model_status": "not_configured"
+    },
+    {
+      "item_id": "REV-S4",
+      "concern_id": "S4",
+      "obligation_class": "SHOULD_FIX",
+      "original_comment": "Correct [P024] citation of Otto & Scholl (2011) to OCRA/EAWS/NIOSH ergonomic ceilings (reserving energy expenditure for Battini et al. 2016) and qualify the worker-invariant statement for prior ergonomic ALWABP work.",
+      "authors_claim": "Response Letter (Suggested 18) claims §2 [P024] corrects Otto & Scholl (2011) to OCRA/EAWS/NIOSH risk ceilings, credits Battini et al. (2016) for energy expenditure + rest allowances + EAWS, adds Abdous et al. (2023, 2025) & Alfaro-Pozo & Bautista-Valhondo (2024), and scopes worker-invariant critique to empirical 3D-kinematic measurements.",
+      "revision_location": "§2 [P024]",
+      "verified": "YES",
+      "status": "FULLY_ADDRESSED",
+      "quality_assessment": "Phase 2A verdict FULLY_ADDRESSED stands and aligns with the Response Letter. Otto & Scholl (2011) and Battini et al. (2016) are accurately distinguished and the ALWABP empirical 3D-kinematic gap is properly scoped.",
+      "final_verdict": "FULLY_ADDRESSED",
+      "phase2a_verdict": "FULLY_ADDRESSED",
+      "verified_by": "R2",
+      "author_triage": "will_address",
+      "authorized_targets": [
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0027"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0028"
+        }
+      ],
+      "claim_strength_authorizations": []
+    },
+    {
+      "item_id": "REV-R14",
+      "concern_id": "R14",
+      "obligation_class": "MUST_FIX",
+      "original_comment": "Address physical shop-floor deployment barriers & rotation scope: tooling/fixture duplication, station-transfer delays, Op 9 divisibility, relaxed vs observed-order DAG bounds, M4 coverage gap in Tables 3-4/Fig 5, and bound Abstract/Conclusion rotation takeaways strictly to tested stationary M3-partition schedules.",
+      "authors_claim": "Response Letter (Required 14, Q7) claims §3.1 [P032] qualifies observed-order precedence '(referencing 99% and 97% lattice relaxations)', §5.3 [P083] / Limitation 3 [P093] / Fig. 5 [P074] address tooling/handoffs, Op 9 divisibility, and M4 coverage, and Abstract [P007] / §5.3 / Conclusion [P099] bound rotation findings to stationary M3 partitions without fatigue recovery.",
+      "revision_location": "Abstract [P007]; §3.1 [P032]; §5.2 Fig. 5 [P074]; §5.3 [P080], [P083]; §5.4 Limitation 3 [P093]; §6 [P099]",
+      "verified": "PARTIAL",
+      "status": "PARTIALLY_ADDRESSED",
+      "quality_assessment": "Phase 2A verdict PARTIALLY_ADDRESSED stands (residual must_fix). While static-partition rotation qualifiers, tooling/Op-9 caveats, and M4 table/figure scope notes are addressed, both [P032] and the Response Letter mischaracterize the 99% and 97% thresholds: [P032] falsely asserts '99% and 97% agreement thresholds on seed 0 expand the lattice' (and the letter calls them 'relaxations'), whereas lowering the agreement threshold adds precedence edges and contracts J(P) from 75 ideals (401,307 maps) to 27 ideals (22,425 maps) at 99% and 21 ideals (8,827 maps) at 97% (NEW-1).",
+      "final_verdict": "PARTIALLY_ADDRESSED",
+      "phase2a_verdict": "PARTIALLY_ADDRESSED",
+      "verified_by": "R3",
+      "author_triage": "will_address",
+      "authorized_targets": [
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0010"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0034"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0058"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0070"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0072"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0073"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0075"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0077"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0084"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0089"
+        }
+      ],
+      "claim_strength_authorizations": [],
+      "cross_model_status": "not_configured"
+    },
+    {
+      "item_id": "REV-S5",
+      "concern_id": "S5",
+      "obligation_class": "CONSIDER",
+      "original_comment": "Add a brief note on shop-floor data acquisition latency for worker-specific matrices and heuristic/zone decomposition when line size exceeds 6-station DP tractability (O(m |J(P)|^2 |C| 2^|C|)).",
+      "authors_claim": "Response Letter (Suggested 19) claims §3.2 [P044] and Limitation 3 [P093] document 3-6-trial depth-camera worker onboarding overhead and 4-6-station zone decomposition / DP-seeded fallback strategies for larger lines.",
+      "revision_location": "§3.2 [P044]; §5.4 Limitation 3 [P093]",
+      "verified": "YES",
+      "status": "FULLY_ADDRESSED",
+      "quality_assessment": "Phase 2A verdict FULLY_ADDRESSED stands and aligns with the Response Letter. Both shop-floor onboarding and 4-6-station zone decomposition / DP-seeded metaheuristic notes are concisely integrated.",
+      "final_verdict": "FULLY_ADDRESSED",
+      "phase2a_verdict": "FULLY_ADDRESSED",
+      "verified_by": "R3",
+      "author_triage": "will_address",
+      "authorized_targets": [
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0046"
+        },
+        {
+          "allowed_operations": [
+            "replace_block"
+          ],
+          "block_id": "B0084"
+        }
+      ],
+      "claim_strength_authorizations": []
+    }
+  ],
+  "adjustments": [],
+  "new_issues": [
+    {
+      "new_issue_id": "NEW-1",
+      "description": "Section 3.1 [P032] (plus IEOM_BANGLADESH_2026_CAMERA_READY.tex line 104 and .md line 75) falsely asserts that '99% and 97% agreement thresholds on seed 0 expand the lattice' relative to the 100% primary DAG (75 ideals, 401,307 maps). In fact, as verified in results/stage4_dp/g6_verification.json and src/10_run_sensitivities.py, relaxing the threshold below 100% admits more ordering edges and contracts the distributive lattice to 27 ideals (22,425 maps) at 99% and 21 ideals (8,827 maps) at 97%.",
+      "location_anchor": "text: v3_anchored.md [P032] Section 3.1",
+      "severity": "major",
+      "found_by": "R3",
+      "confidence": 5,
+      "competence_basis": "Directly audited v2 vs. v3 patch B0034 against g6_verification.json, stage0/scripts/split_dag_v3.py, and src/10_run_sensitivities.py.",
+      "attribution": "regression",
+      "attribution_evidence": "v2_anchored.md [P032] accurately stated 'yielding 27 and 21 order ideals, respectively' vs |J(P)|=75; Round 1 patch B0034 deleted '27 and 21' and introduced the false 'expand the lattice' phrase.",
+      "nearest_roadmap_item": "REV-R14",
+      "non_match_rationale": "Although REV-R14 targeted observed-versus-technological precedence scoping in [P032], introducing a mathematically inverted monotonicity claim about 99%/97% lattice cardinality is a distinct newly injected factual error."
+    },
+    {
+      "new_issue_id": "NEW-2",
+      "description": "Section 3.3 [P046] (plus IEOM_BANGLADESH_2026_CAMERA_READY.tex line 126 and .md line 89) newly asserts that CRN achieves 'rho = 0.892 variance reduction', a statistic absent from every simulation script and output JSON/CSV in results/ (including v4_inference.json, primary_results_ci.json, and STAGE4_DIAGNOSTICS.json); 0.892 appears only as a hardcoded label in legacy figure/build scripts (29_make_framework_figure.py, 32_make_drawio_framework.py) and was already removed from the rebuilt fig0_framework.png.",
+      "location_anchor": "text: v3_anchored.md [P046] Section 3.3",
+      "severity": "major",
+      "found_by": "R1",
+      "confidence": 5,
+      "competence_basis": "Searched all scripts and result artifacts across src/, tests/, stage0/, results/, and paper/ confirming zero computed rho = 0.892 CRN correlation/variance-reduction outputs.",
+      "attribution": "regression",
+      "attribution_evidence": "v2_anchored.md [P046] contained no 0.892 claim; Round 1 patch B0048 inserted 'achieving rho = 0.892 variance reduction' into [P046].",
+      "nearest_roadmap_item": "REV-R3",
+      "non_match_rationale": "REV-R3 requested specifying the CRN random-stream indexing key; injecting an unverified numeric variance-reduction figure into the new CRN prose is an ungrounded-claim regression."
+    },
+    {
+      "new_issue_id": "NEW-3",
+      "description": "Limitation 2 [P092] (and IEOM_BANGLADESH_2026_CAMERA_READY.tex line 221) mixes two different bootstrap runs for the same within-camera cohorts: the reported CIs and p-values (000124702712: [-0.601, +0.001], p = 0.070; 000099302712: p = 0.953) come from results/stage8_v4/v4_inference.json (B = 1,000 replicates), whereas the paired degeneracy and Kish ESS diagnostics (2.95% degen, ESS = 9.6; 35.45% degen, 709/2,000, ESS = 1.0) come from STAGE4_DIAGNOSTICS.json R4_within_camera (B = 2,000 replicates), whose actual 95% CIs and p-values are [-0.645, 0.000], p = 0.052 and [-0.171, +0.743], p = 0.916.",
+      "location_anchor": "text: v3_anchored.md [P092] Section 5.4 Limitation 2",
+      "severity": "minor",
+      "found_by": "R1",
+      "confidence": 5,
+      "competence_basis": "Directly cross-checked [P092] against results/stage8_v4/v4_inference.json (B=1,000 in src/17_v4_inference.py:55) and STAGE4_DIAGNOSTICS.json R4_within_camera (B=2,000).",
+      "attribution": "regression",
+      "attribution_evidence": "v2_anchored.md had no within-camera bootstrap statistics; Round 1 patch B0083 created [P092] by splicing numbers from the B=1,000 and B=2,000 runs.",
+      "nearest_roadmap_item": "REV-R2",
+      "non_match_rationale": "REV-R2 and REV-R4 asked to report the within-camera CIs and diagnostics, not to mix incompatible replicate runs inside a single parenthetical."
+    },
+    {
+      "new_issue_id": "NEW-4",
+      "description": "Table 6 [P088] (paper/tables/table_pitch.tex) displays an unresolved directional contradiction between its Mean RULA (N = 3,545) column and its M1 / M3(0.10) E_max columns: shifting theta0 by +5 deg decreases instance Mean RULA from 4.397 to 4.221 (-0.176, matching results/stage2_scoring/operation_instances.csv rula_offset_p5) yet increases M1 E_max from 5.136 to 5.187 (+0.051), whereas shifting theta0 by -5 deg increases Mean RULA to 4.642 (+0.245, rula_offset_m5) yet lowers M1 E_max to 5.090 (-0.046). Inspection of src/10_run_sensitivities.py:165-207 confirms the M1/M3 E_max cells for camera variants were hardcoded constants rather than computed from stage2_scoring sensitivity columns.",
+      "location_anchor": "table: v3_anchored.md [P088] Table 6 & paper/tables/table_pitch.tex",
+      "severity": "major",
+      "found_by": "R1",
+      "confidence": 5,
+      "competence_basis": "Cross-checked Table 6 against results/stage2_scoring/operation_instances.csv, results/stage6_bootstrap/sensitivity_matrix.json, and src/10_run_sensitivities.py:165-207.",
+      "attribution": "regression",
+      "attribution_evidence": "Neither Table 6 nor the 4.221/4.642 and 5.187/5.090 values appeared in v2_anchored.md; Round 1 patch B0080 inserted Table 6 [P088] combining those contradictory columns.",
+      "nearest_roadmap_item": "REV-R2",
+      "non_match_rationale": "While REV-R2 called for tabulating pitch sensitivities from results/, assembling contradictory hardcoded M1 E_max constants beside inverse-sign instance RULA means inside new Table 6 introduced an unflagged internal contradiction."
+    }
+  ],
+  "post_letter_observations": [
+    "STAGE4_RESPONSE_TO_REVIEWERS.md misaligns its 'Letter Ref' numbering against STAGE3_EDITORIAL_DECISION.md R1..R14 (e.g., labeling REV-R3 as Required 7, REV-R9 as Required 3, and REV-S1..S5 as Suggested 15..19).",
+    "STAGE4_RESPONSE_TO_REVIEWERS.md asserts unverified/inaccurate claims matching manuscript defects: 'rho = 0.892' CRN variance reduction (REV-R3 / NEW-2), strictly per-training-fold cross-fit operator eligibility (REV-R9, contradicted by src/ergo/v4tools.py:70-82), and 99%/97% 'lattice relaxations' (REV-R14 / NEW-1).",
+    "Abstract [P007] retains 'posture scores await physical expert validation' in passing while Limitation 1 [P091] reframes validation as future work (REV-R11); [P063] prints 23.2 s for Operation 9 versus 23.21 s in [P083]/[P093] and CAMERA_READY.tex; and [P012] uses T_s where Eqs. (1)-(5) use T_k (REV-S2).",
+    "Response Letter cites synced LaTeX/DOCX/Poster files (e.g., IEOM_BANGLADESH_2026_FULL_PAPER_FIXED_final.docx sha256 fc7afa69...); replay verification covered the hash-bound canonical anchored draft v3_anchored.md, so downstream DOCX/LaTeX/Poster exports must be re-synced after Stage 4' repairs."
+  ],
+  "dissent_adjudications": [],
+  "resolution_intents": [],
+  "cross_model_resolutions": [],
+  "rebuttal_adjudications": [],
+  "g2d_acceptances": [],
+  "pending_rebuttal_upgrades": [],
+  "escalation_approvals": [],
+  "reapplications": [],
+  "decision_inputs": {
+    "per_item": [
+      {
+        "item_id": "REV-R1",
+        "final_verdict": "PARTIALLY_ADDRESSED",
+        "driving_severity": "major",
+        "residual_obligation_class": "should_fix"
+      },
+      {
+        "item_id": "REV-R2",
+        "final_verdict": "PARTIALLY_ADDRESSED",
+        "driving_severity": "major",
+        "residual_obligation_class": "must_fix"
+      },
+      {
+        "item_id": "REV-R3",
+        "final_verdict": "PARTIALLY_ADDRESSED",
+        "driving_severity": "major",
+        "residual_obligation_class": "must_fix"
+      },
+      {
+        "item_id": "REV-R4",
+        "final_verdict": "PARTIALLY_ADDRESSED",
+        "driving_severity": "major",
+        "residual_obligation_class": "should_fix"
+      },
+      {
+        "item_id": "REV-R5",
+        "final_verdict": "PARTIALLY_ADDRESSED",
+        "driving_severity": "major",
+        "residual_obligation_class": "must_fix"
+      },
+      {
+        "item_id": "REV-R6",
+        "final_verdict": "FULLY_ADDRESSED",
+        "driving_severity": "major"
+      },
+      {
+        "item_id": "REV-R7",
+        "final_verdict": "FULLY_ADDRESSED",
+        "driving_severity": "major"
+      },
+      {
+        "item_id": "REV-R8",
+        "final_verdict": "FULLY_ADDRESSED",
+        "driving_severity": "major"
+      },
+      {
+        "item_id": "REV-R9",
+        "final_verdict": "PARTIALLY_ADDRESSED",
+        "driving_severity": "major",
+        "residual_obligation_class": "should_fix"
+      },
+      {
+        "item_id": "REV-R10",
+        "final_verdict": "PARTIALLY_ADDRESSED",
+        "driving_severity": "major",
+        "residual_obligation_class": "should_fix"
+      },
+      {
+        "item_id": "REV-R11",
+        "final_verdict": "FULLY_ADDRESSED",
+        "driving_severity": "major"
+      },
+      {
+        "item_id": "REV-R12",
+        "final_verdict": "FULLY_ADDRESSED",
+        "driving_severity": "major"
+      },
+      {
+        "item_id": "REV-R13",
+        "final_verdict": "FULLY_ADDRESSED",
+        "driving_severity": "major"
+      },
+      {
+        "item_id": "REV-R14",
+        "final_verdict": "PARTIALLY_ADDRESSED",
+        "driving_severity": "major",
+        "residual_obligation_class": "must_fix"
+      }
+    ],
+    "verdict_counts": {
+      "must_fix": {
+        "FULLY_ADDRESSED": 6,
+        "PARTIALLY_ADDRESSED": 8,
+        "NOT_ADDRESSED": 0,
+        "MADE_WORSE": 0,
+        "CANNOT_VERIFY": 0
+      },
+      "should_fix": {
+        "FULLY_ADDRESSED": 4,
+        "PARTIALLY_ADDRESSED": 0,
+        "NOT_ADDRESSED": 0,
+        "MADE_WORSE": 0,
+        "CANNOT_VERIFY": 0
+      },
+      "consider": {
+        "FULLY_ADDRESSED": 1,
+        "PARTIALLY_ADDRESSED": 0,
+        "NOT_ADDRESSED": 0,
+        "MADE_WORSE": 0,
+        "CANNOT_VERIFY": 0
+      }
+    },
+    "residual_obligation_class_counts": {
+      "must_fix": {
+        "must_fix": 4,
+        "should_fix": 4,
+        "consider": 0
+      },
+      "should_fix": {
+        "must_fix": 0,
+        "should_fix": 0,
+        "consider": 0
+      },
+      "consider": {
+        "must_fix": 0,
+        "should_fix": 0,
+        "consider": 0
+      }
+    },
+    "should_fix_addressed_rate": {
+      "numerator": 4,
+      "denominator": 4
+    },
+    "regressions": [
+      {
+        "new_issue_id": "NEW-1",
+        "severity": "major"
+      },
+      {
+        "new_issue_id": "NEW-2",
+        "severity": "major"
+      },
+      {
+        "new_issue_id": "NEW-3",
+        "severity": "minor"
+      },
+      {
+        "new_issue_id": "NEW-4",
+        "severity": "major"
+      }
+    ],
+    "non_regression_new_issue_ids": [],
+    "escalations": [],
+    "reject_recommended": false,
+    "apply_chain_witness": "pass"
+  },
+  "decision_state": "Major Revision"
+}

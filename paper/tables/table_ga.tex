@@ -1,10 +1,10 @@
 \begin{table}[t]
 \centering\small
-\caption{Exact DP versus a memetic GA on the same search space and the $M3(0.10)$ problem (30 crews, training matrices).}
+\caption{Exact DP (Numba \texttt{@njit}) versus pure-Python/NumPy memetic GA on the identical $M3(0.10)$ search space (30 seed-0 crews, training matrices). Speedup reflects both exact lattice structure and Numba-vs-Python implementation.}
 \label{tab:ga}
-\begin{tabularx}{\columnwidth}{Xccc}
+\begin{tabularx}{\textwidth}{Xccc}
 \toprule
- & Exact DP & GA $80\times60$ & GA $160\times120$ \\
+Metric & Exact DP & GA $80\times60$ & GA $160\times120$ \\
 \midrule
 Cap-feasible allocation found & 100\% & 83\% & 97\% \\
 Reaches the exact optimum & 100\% & 40\% & 60\% \\

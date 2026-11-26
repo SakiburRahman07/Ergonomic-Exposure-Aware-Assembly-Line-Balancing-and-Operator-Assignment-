@@ -1,0 +1,123 @@
+{
+  "description": "Exact Numba DP (M1, M3(0.10)) + 10-rep CRN SimPy-equivalent simulation across all 1,000 seed-0 crews using actual Gate G8' pitch-rescored RULA columns in results/stage2_scoring/operation_instances.csv.",
+  "bootstrap_replicates_R": 2000,
+  "bootstrap_seed": 2026,
+  "crn_seed_formula": "900000 + 100 * crew_id + rep",
+  "variants": [
+    {
+      "rula_col": "rula_primary",
+      "label": "Primary camera-specific (alpha_c=9.65, 24.35; theta0=-0.17)",
+      "n_instances": 3545,
+      "mean_rula": 4.3973,
+      "m1_e_max": 5.1362,
+      "m3_e_max": 4.9296,
+      "delta_e_max": -0.2066,
+      "delta_e_ci_95": [
+        -0.4317,
+        -0.0388
+      ],
+      "delta_e_p_raw": 0.02,
+      "m1_thr": 0.05299,
+      "m3_thr": 0.05114,
+      "delta_thr_pct": -3.5,
+      "delta_thr_ci_95_pct": [
+        -13.62,
+        7.09
+      ],
+      "delta_thr_p_raw": 0.431,
+      "elapsed_s": 32.9
+    },
+    {
+      "rula_col": "rula_global17",
+      "label": "Global documented pitch (alpha=17 deg)",
+      "n_instances": 3545,
+      "mean_rula": 4.421,
+      "m1_e_max": 5.3093,
+      "m3_e_max": 5.0902,
+      "delta_e_max": -0.2191,
+      "delta_e_ci_95": [
+        -0.4885,
+        -0.0125
+      ],
+      "delta_e_p_raw": 0.038,
+      "m1_thr": 0.05299,
+      "m3_thr": 0.05026,
+      "delta_thr_pct": -5.16,
+      "delta_thr_ci_95_pct": [
+        -15.83,
+        5.45
+      ],
+      "delta_thr_p_raw": 0.274,
+      "elapsed_s": 34.3
+    },
+    {
+      "rula_col": "rula_offset_p5",
+      "label": "Anchor offset shifted +5 deg (theta0+5)",
+      "n_instances": 3545,
+      "mean_rula": 4.2206,
+      "m1_e_max": 4.9461,
+      "m3_e_max": 4.6774,
+      "delta_e_max": -0.2687,
+      "delta_e_ci_95": [
+        -0.5373,
+        -0.0651
+      ],
+      "delta_e_p_raw": 0.01,
+      "m1_thr": 0.05299,
+      "m3_thr": 0.05076,
+      "delta_thr_pct": -4.22,
+      "delta_thr_ci_95_pct": [
+        -14.41,
+        5.95
+      ],
+      "delta_thr_p_raw": 0.31,
+      "elapsed_s": 35.7
+    },
+    {
+      "rula_col": "rula_offset_m5",
+      "label": "Anchor offset shifted -5 deg (theta0-5)",
+      "n_instances": 3545,
+      "mean_rula": 4.6415,
+      "m1_e_max": 5.2969,
+      "m3_e_max": 5.1832,
+      "delta_e_max": -0.1137,
+      "delta_e_ci_95": [
+        -0.319,
+        0.0472
+      ],
+      "delta_e_p_raw": 0.153,
+      "m1_thr": 0.05299,
+      "m3_thr": 0.05051,
+      "delta_thr_pct": -4.68,
+      "delta_thr_ci_95_pct": [
+        -13.91,
+        5.43
+      ],
+      "delta_thr_p_raw": 0.297,
+      "elapsed_s": 34.1
+    },
+    {
+      "rula_col": "rula_pertrial",
+      "label": "Per-trial standing baseline",
+      "n_instances": 3545,
+      "mean_rula": 4.3897,
+      "m1_e_max": 5.0534,
+      "m3_e_max": 4.8381,
+      "delta_e_max": -0.2153,
+      "delta_e_ci_95": [
+        -0.4548,
+        -0.0325
+      ],
+      "delta_e_p_raw": 0.017,
+      "m1_thr": 0.05299,
+      "m3_thr": 0.05093,
+      "delta_thr_pct": -3.89,
+      "delta_thr_ci_95_pct": [
+        -13.88,
+        6.73
+      ],
+      "delta_thr_p_raw": 0.375,
+      "elapsed_s": 35.4
+    }
+  ]
+}

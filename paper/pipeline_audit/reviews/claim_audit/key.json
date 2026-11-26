@@ -1,0 +1,278 @@
+{
+  "checker": "audit_panel_claims/1",
+  "seats": [
+    "eic",
+    "methodology",
+    "domain",
+    "perspective",
+    "da"
+  ],
+  "unread": [],
+  "manuscript_sha256": "1052498772cdfdf23c6cd3986406aba37ab1b17e4d9c530b1f23d4334ddfc981",
+  "items": [
+    {
+      "claim_id": "c001",
+      "seat": "eic",
+      "finding_id": "W4",
+      "text": "Ambiguous non-degeneracy threshold span across Kish ESS in Figure 4(b)\n\n- **Severity**: Minor\n- **Evidence Anchor**: figure: Figure 4(b) (fig3_paired_differences_ci.png), Non-degeneracy threshold line at 30 spanning Kish ESS bar\n- **Confidence**: 5 — direct visual inspection of fig3_paired_differences_ci.png and caption [P071]\n\nIn Figure 4(b), the horizontal dashed line labeled `\"Non-degeneracy threshold (≥ 30)\"` extends across the entire panel over both `\"Positively weighted crews\"` (median `45.0`) and `\"Kish effective sample size (ESS)\"` (median `23.5`). Because `23.5` falls below `30`, readers inspecting the graphic without prior familiarity with the bootstrap diagnostics can easily misread the plot as indicating that Kish ESS failed the non-degeneracy criterion, when `≥ 30` applies to positively weighted crews. Restricting the threshold segment (or annotation) to the positively-weighted-crews bar and explicitly stating the distinction in caption `[P071]` will resolve this ambiguity."
+    },
+    {
+      "claim_id": "c002",
+      "seat": "methodology",
+      "finding_id": "W2",
+      "text": "Incomplete Specification of the Finite-Buffer Digital Twin, Recursion, and CRN Indexing\n**Severity**: Major\n**Evidence Anchor**: absence: Section 3.3 [P046] and Section 5.3 [P080] — expected finite-buffer blocking rule, recursion equations, CRN indexing key, and rotation-boundary WIP rules; checked §3.3 [P046], §5.3 [P080], and Figure 1\n**Confidence**: 5 / 5 — Directly audited simulation protocol text across §3.3, §5.3, and Figure 1.\nAlthough the abstract, objectives, and Figure 1 describe a SimPy digital twin, §3.3 [P046] states that production runs used an \"event-equivalent recursion that reproduces SimPy exactly (maximum difference 0.0 on the verification runs).\" The manuscript omits four parameters essential for replication: (1) the finite-buffer blocking discipline (blocking-after-service vs. communication blocking for B = 2, plus station-1 arrival and station-6 departure boundaries); (2) the algebraic recursion equations and the sample scope (number of crews, policies, and replications) of the SimPy equivalence checks; (3) the Common Random Numbers (CRN) indexing scheme (whether draws are indexed per job-operation or per job-station across policies with differing task partitions); and (4) whether the 4-period rotation simulation in §5.3 [P080] ran directly in SimPy or in the recursion and how in-process WIP is handled at each 500-job switch. Moreover, §5.4 [P094] notes only 1–2 held-out instances per (operator, operation) cell; resampling 2,200 jobs from single-trial cells collapses within-operator duration variance to zero and distorts finite-buffer blocking dynamics."
+    },
+    {
+      "claim_id": "c003",
+      "seat": "da",
+      "finding_id": "M6",
+      "text": "Recombining solo clips assumes zero station-transfer dynamics, observed-order DAG checks only tighten `J(P)` (`75 → 27 → 21`), and rotation tests freeze M3's partition without fatigue-recovery dynamics.\n\nD3\n\nOverstates transferability to multi-station factories and stacks the simulated comparison against dynamic job rotation.\n\n**Evidence Anchor**: text: \"precedence relations inferred from the observed task order in the training partition (observed-order precedence, not a technological specification)\""
+    },
+    {
+      "claim_id": "c004",
+      "seat": "eic",
+      "finding_id": "W1",
+      "text": "Post-hoc M4/cross-fit status and known-operator scope omitted from Abstract, Figure 1, and Conclusion\n\n- **Severity**: Minor\n- **Evidence Anchor**: text: Abstract [P007], \"Across 10 cross-fit splits (3,000 crews), the composite posture-dose policy M4(ε = 0.10) lowers peak exposure by 0.189 RULA points\"\n- **Confidence**: 5 — direct verification across Abstract [P007], Objectives [P018], Figure 1, Table 2 [P058], Section 4 [P054], Section 5.4 [P092]–[P093], and Conclusion [P096]\n\nAlthough Table 2 (`[P058]`) and Limitations 4–5 (`[P092]`–`[P093]`) honestly state that M4 and the 10-split cross-fit were designed post-hoc and that out-of-sample evaluation tests only new trials of known operators, those qualifiers are omitted from the Abstract (`[P007]`), Objectives (`[P018]`), Methods 3.1 (`[P039]`), Figure 1 (which highlights `\"Proposed M4(ε)\"` and `\"Validated Outcomes (M4, ε = 0.10)\"`), and Conclusion (`[P096]`). Readers relying on headline sections alone cannot tell that the pre-specified primary formulation was `M3(0.10)` on the single split (`seed-0`) or that generalization to unseen workers was not evaluated. Briefly adding both qualifiers to the Abstract, Section 3.1, Figure 1, and Conclusion will align headline positioning with the disclosed study design."
+    },
+    {
+      "claim_id": "c005",
+      "seat": "methodology",
+      "finding_id": "W4",
+      "text": "Unadjusted Multiple Comparisons Across 20 Post-Hoc Table 2 Intervals, Table 4, and Figure 5\n**Severity**: Major\n**Evidence Anchor**: table: Table 2\n**Confidence**: 5 / 5 — Verified absence of any Holm, Bonferroni, or FWER/FDR multiplicity correction across the manuscript.\nTable 2 evaluates 5 policies against M1 across 4 outcomes (20 simultaneous 95% CIs), Table 4 evaluates 5 policies across 3 outcomes (15 simultaneous CIs), and Figure 5 and §5.4 examine 24 sensitivity runs plus barrier exponents 2 to 32. Yet every claim of statistical significance or \"detectable\" difference rests on unadjusted marginal 95% intervals without Holm-Bonferroni or simultaneous-band control. Multiplicity control is especially important because M4 (with barrier exponent 8) and the 10-split cross-fit were constructed post-hoc after inspecting single-split results (§5.1 [P058], §5.4 [P092]), and §5.4 [P085] shows that M4's ΔEmax effect loses statistical significance at lower barrier exponents (2 and 4)."
+    },
+    {
+      "claim_id": "c006",
+      "seat": "methodology",
+      "finding_id": "W8",
+      "text": "Operator Exclusion (39%) Conditioned on Held-Out Availability Without Characterizing Excluded Workers\n**Severity**: Major\n**Evidence Anchor**: text: §5.4 [P094] \"Eligibility requires scorable data for all 17 operations in both partitions, which uses the availability (not the values) of held-out data.\"\n**Confidence**: 5 / 5 — Directly observed 16/41 exclusion count and absence of any excluded-vs-included operator diagnostics.\nRequiring >= 50% bilaterally scorable frames across all 17 operations in *both* partitions conditions cohort inclusion on held-out trial availability (and it is unstated whether the same 25-operator pool was frozen from seed 0 across the 10 cross-fit splits). Excluding 16 of 41 HA4M operators (39%) leaves a major premise unsupported: the manuscript provides no comparison of excluded versus included operators by camera ID, missingness rate, task speed, or posture severity, so it is unknown whether slower, taller, or more heavily occluded operators were systematically dropped."
+    },
+    {
+      "claim_id": "c007",
+      "seat": "da",
+      "finding_id": "M2",
+      "text": "Camera, laboratory, and operator group are confounded (`14.7°` pitch gap), and Section 5.4 Limitation 2 omits that the 16-operator cohort also fails significance.\n\nD3\n\nBoth within-camera cohorts cross zero individually, leaving pooled exposure reductions vulnerable to camera-by-task confounding.\n\n**Evidence Anchor**: absence: Section 5.4 Limitation 2 ([P090]) — expected disclosure that the 16-operator camera cohort CI [−0.601, +0.001] in Figure 5 also spans zero; checked [P072], [P090], fig6_forest.png"
+    },
+    {
+      "claim_id": "c008",
+      "seat": "methodology",
+      "finding_id": "W12",
+      "text": "Visual Conflation in Figure 1 and Orphaned/Misnumbered Artifacts in `paper/figures/`\n**Severity**: Minor\n**Evidence Anchor**: figure: Figure 1\n**Confidence**: 5 / 5 — Directly inspected all seven PNG files in `paper/figures/` against manuscript figure captions.\nIn Figure 1 (`fig0_framework.png`, Panel 4), the label \"ΔDose = -4.22 s/job (-6.43 pp)\" places -6.43 percentage points in parentheses directly after dose in seconds per job, visually conflating two distinct metrics (`Δ dose` and `Δ time RULA >= 5`). Additionally, `paper/figures/` retains two obsolete PNGs (`fig2_pareto_cmax_emax.png` reporting single-split \"60,000 runs\" and \"3.5%\" loss; `fig4_sensitivity_forest.png` showing 18 variants labeled \"Figure 4\") alongside mismatched filenames (`fig5_frontier.png` for Figure 3, `fig3_paired_differences_ci.png` for Figure 4, `fig6_forest.png` for Figure 5)."
+    },
+    {
+      "claim_id": "c009",
+      "seat": "domain",
+      "finding_id": "W4",
+      "text": "High operator exclusion rate (39%) without missing-skeleton attrition or bias audit\n**Severity**: Major\n**Confidence**: High\n**Evidence Anchor**: absence: Sections 4 and 5.4 — expected attrition and occlusion-bias comparison for the 16 excluded HA4M operators; checked [P051], [P054], [P088]-[P094]\nApplying the `>= 50%` scorable bilateral frames criterion across all `17` operations in both partitions excludes `16` of the `41` HA4M operators (`39%`). No comparison of excluded versus retained operators (e.g., by camera cohort, stature/reach occlusion, or operation duration) is reported. If `c >= 0.67` tracking dropouts correlate with bent postures, faster hand speeds, or camera setup, the `25`-operator cohort suffers unexamined survivorship bias."
+    },
+    {
+      "claim_id": "c010",
+      "seat": "perspective",
+      "finding_id": "W3",
+      "text": "Managerial prescription for M4(0.05) downplays plausible −9.4% capacity loss, 22–23% harmed-crew risk, and 39% operator exclusion\n**Severity**: Minor\n**Evidence Anchor**: `text: [P061] \"From a managerial perspective, plants prioritizing zero statistically detectable throughput loss should deploy M4(0.05) (throughput −4.0%, 95% CI [−9.4%, +1.1%],\"`\n**Confidence**: high\n\nAdvising plant managers seeking \"zero statistically detectable throughput loss\" to deploy `M4(0.05)` (`[P061]`, echoed in `[P096]`) conflates statistical non-significance against zero with negligible operational capacity impact: `Table 2` and `Figure 3` (`fig5_frontier.png`) show a `-4.0%` mean throughput drop whose 95% CI reaches `-9.4%`, a non-trivial takt-time loss on paced lines. Similarly, `M4(0.05)` and `M4(0.10)` *increase* peak posture in `23%` and `22%` of crews out-of-sample (`Table 2`)—likely reflecting noisy per-operator training estimates (`median 3` trials per cell, `[P094]`)—meaning one in five deployed lines worsens peak posture without post-assignment monitoring. Finally, excluding `16` of `41` HA4M operators (`39%`) for `< 50%` bilateral scorable frames (`[P051]`, `[P054]`) and restricting validity to known operators (`[P093]`) leaves major workforce coverage blind spots when relief operators, absenteeism, or occluded body postures occur on real lines."
+    },
+    {
+      "claim_id": "c011",
+      "seat": "methodology",
+      "finding_id": "W6",
+      "text": "Ambiguous DP-vs-GA Hardware/JIT Parity and Contradictory DP Timing Claims\n**Severity**: Major\n**Evidence Anchor**: table: Table 3\n**Confidence**: 4 / 5 — Directly verified conflicting runtime definitions between Table 3 and §3.2 [P044]; GA compilation backend unstated.\nIn §3.2 [P044], 62.1 ms is defined as the *combined* median runtime of M1, M2, M3(0.10), and M3(∞) on the 30-crew benchmark, whereas on the 8-core Intel/Windows evaluation workstation (Numba 0.61.2), M1–M3(∞) took 315.7 ms (5× slower) and M4(0.10) took 457.0 ms. Table 3 and §5.3 [P079] instead present \"62 ms\" directly as the M3(0.10) DP runtime compared against memetic GA budgets (1.0 s and 3.6 s), claiming DP is \"16 to 59 times faster\" (exact ratios: 16.1× and 58.1×). The manuscript omits what hardware executed Table 3, whether the GA used equivalent Numba JIT compilation or pure Python loops, whether JIT compilation overhead is excluded, and why GA failed cap feasibility in 17% of 80×60 runs despite operating over the exact order-ideal encoding, leaving equal-wall-clock competitiveness unclear."
+    },
+    {
+      "claim_id": "c012",
+      "seat": "domain",
+      "finding_id": "W3",
+      "text": "Unresolved camera–laboratory confounding with both within-camera subgroups failing significance\n**Severity**: Major\n**Confidence**: High\n**Evidence Anchor**: text: [P090] \"(HA4M was recorded in two laboratories; we did not verify the camera-to-laboratory mapping), so camera, laboratory and operator group are confounded.\"\nTwo camera setups (`000099302712` at `9.65°` vs. `000124702712` at `24.35°`, `14.7°` apart vs. documented `17°`) are completely confounded with unverified laboratory differences and operator groups (`[P054]`, `[P090]`). Critically, `Figure 5` (`paper/figures/fig6_forest.png`) shows that **neither within-camera cohort achieves statistical significance**: the 16-operator cohort (`124702712`) spans zero (`-0.280, CI [-0.601, +0.001]`), while the 9-operator cohort (`99302712`) trends positive/harmful (`+0.089, CI [-0.171, +0.743]`). Limitation 2 (`[P090]`) omits the 16-operator null (`+0.001`) from its prose. Subtracting a global camera mean (`Camera-neutralized exposure`, `-0.169`) removes additive bias but cannot remove task-specific viewing-angle distortion or workbench-height confounding across mixed-camera crews."
+    },
+    {
+      "claim_id": "c013",
+      "seat": "domain",
+      "finding_id": "W6",
+      "text": "Stakeholder Coverage (#1098) — Unreported harm tail, hidden within-crew redistribution, static-job fatigue, and worker-sorting risks\n**Severity**: Major\n**Confidence**: High\n**Evidence Anchor**: text: [P061] \"Out-of-sample, M4(0.10) protects 65% of crews while slightly degrading peak posture in 22%; this 22% harmed rate is consistent with finite-sample selection optimism:\"\nThree stakeholder impacts remain unaddressed. First, `22%` of crews suffer higher `E_max` out-of-sample under `M4(0.10)` (`20%` under `M3(0.10)`), yet `[P061]` calls this `\"slightly degrading\"` without reporting the distribution or upper tail (e.g., 95th percentile) of exposure increases in harmed crews. Second, reducing crew `E_max` can shift demanding tasks onto previously lower-exposure stations; no within-crew per-worker Δ-exposure or utilization distribution is reported to verify who pays for peak relief. Third, favoring permanent static assignment over rotation (`Table 4`) ignores cumulative localized muscle fatigue, psychosocial monotony, and algorithmic worker-sorting inequities (penalizing slower, taller/shorter, or occluded operators rather than adjusting station ergonomics), alongside omitted hand-grip/pinch forces, torque/vibration, and unseen/float workers (`Limitation 5`)."
+    },
+    {
+      "claim_id": "c014",
+      "seat": "methodology",
+      "finding_id": "W7",
+      "text": "Mixed-Effects Regression Uses Unspecified/Pooled Partition, Omits Trial Random Effects, and Mismatches Narrative Level\n**Severity**: Major\n**Evidence Anchor**: text: §1 [P013] \"N = 2,243 task instances across 25 eligible operators from the HA4M benchmark\"\n**Confidence**: 5 / 5 — Directly audited regression specification, N = 2,243 trial arithmetic, and omitted clustering/variance/tail details.\nFive issues limit the exploratory mixed-effects regression in §1 [P013]: (1) N = 2,243 instances across 25 operators (~132 trials × 17 operations) indicates the model pools across training and held-out trials without stating the data partition; (2) task instances are clustered within trials (~132 trials) and operator-operation cells, yet (1 | Trial) random intercepts are omitted; (3) with only 25 Level-2 operators (< 30), the analysis reports asymptotic Wald z and normal 95% CIs without Kenward-Roger/Satterthwaite small-sample correction, omits variance components (τ_0^2, σ^2), and leaves the p-value tail convention unstated (verified in AR1); (4) RULA_centered with Operation fixed effects estimates a *within-operation* association (still subject to between-operator and camera confounding) rather than a *between-operation* grouping mechanism (\"leveling station times could therefore group fast, kinematically intense tasks together\"); and (5) although non-causality is acknowledged, alternative measurement mechanisms (e.g., faster motions inducing tracking blur or angle shifts) are not examined."
+    },
+    {
+      "claim_id": "c015",
+      "seat": "eic",
+      "finding_id": "W3",
+      "text": "Runtime and metric attribution discrepancies in Figure 1 (system framework)\n\n- **Severity**: Minor\n- **Evidence Anchor**: figure: Figure 1 (fig0_framework.png), panel (2) M4(ε) runtime label and panel (4) ΔDose summary line\n- **Confidence**: 5 — direct inspection of fig0_framework.png compared against Section 3.2 [P044], Table 2 [P058], and Table 3 [P077]\n\nTwo summary labels in Figure 1 conflict with the body text and tables. First, panel (2) places `\"Exact DP: 62 ms median/crew\"` directly beneath `\"Proposed M4(ε)\"`, whereas Section 3.2 (`[P044]`) and Table 3 (`[P077]`) indicate that `62.1 ms` applies to the 30-crew `M1–M3` GA comparison benchmark, while `M4(0.10)` required `457.0 ms` (`229.5 ms` for the M4 call; `315.7 ms` for `M1–M3(∞)`) on the evaluation workstation (and the Abstract and Conclusion similarly quote `62 ms` without noting the hardware/model difference). Second, panel (4) combines `\"ΔDose = −4.22 s/job (−6.43 pp)\"` onto one line, conflating cumulative high-posture dose (`s/job`) with the change in pooled share of time at `RULA ≥ 5` (`−6.43 pp`), which are distinct metrics in Table 2. Clarifying both labels in Figure 1 and explaining the `62 ms` vs. `315.7 ms` / `457.0 ms` hardware context in Section 3.2, Abstract, and Conclusion will remove reader confusion."
+    },
+    {
+      "claim_id": "c016",
+      "seat": "domain",
+      "finding_id": "W1",
+      "text": "Unspecified 3D-joint-to-RULA mapping, unobservable fixed assumptions inflating HAE, and structural elimination of AL1\n**Severity**: Major\n**Confidence**: High\n**Evidence Anchor**: absence: Sections 3.1 and 4 — expected complete 3D-joint-to-RULA angle mapping and fixed wrist/twist/load/leg defaults; checked [P031]-[P054], [P089], Table 5, paper/figures/fig1_skeleton_rula_timeseries.png\nNeither Section 3 nor Section 4 specifies how Azure Kinect 32-joint coordinates map to RULA Table A/B/C components (upper/lower arm, wrist flexion/deviation, wrist pronation/supination twist, neck/trunk twist and lateral bend, leg support, and external load/force). Limitation 1 (`[P089]`) notes that `\"fixed muscle-use +1 term and other fixed unobservable terms inflate absolute exposure levels\"`, and `Table 5` shows `M1 time at RULA >= 5` drops 5.4-fold (`41.1%` to `7.6%`) when `muscle-use +1` is removed. Adding `+1` to both Score A and Score B places the RULA Table C minimum at `3`, making Action Level 1 (`RULA 1–2`) mathematically unreachable (`0%` across all `17` tasks in `Figure 2b`, which also uses informal `low/medium/high` labels instead of McAtamney & Corlett's action definitions). Consequently, Equation (5)'s threshold `5` and the headline `-6.43 pp` `HAE` claim (`Table 2`) reflect the unverified `+1` baseline shift (`~1.5 pp` equivalent at the `7.6%` no-muscle-use baseline)."
+    },
+    {
+      "claim_id": "c017",
+      "seat": "domain",
+      "finding_id": "W7",
+      "text": "Conflation of within-operation duration–RULA association with across-operation task grouping\n**Severity**: Minor\n**Confidence**: High\n**Evidence Anchor**: text: [P013] \"this inverse coupling suggests that rapid operations may coincide with more demanding postures; leveling station times could therefore group fast, kinematically intense tasks together\"\nBecause `[P013]` includes `Operation` fixed effects, `β = -0.0577` reflects *within-operation* variance (faster vs. slower executions of the same task—potentially confounded by hurried kinematics or Kinect tracking lag), not an across-operation contrast between short (`2a–3c`) and long (`Op 9, 12`) tasks in `Table 1`. Moreover, duration-variance leveling (`M2`) mixes tasks toward `T_mean` rather than selectively clustering fast tasks together."
+    },
+    {
+      "claim_id": "c018",
+      "seat": "methodology",
+      "finding_id": "W5",
+      "text": "Discrepancy Between Eq. (6) Recurrence and M3 Lexicographic Tie-Breaking, Plus Unstated M2v Grid Endpoints\n**Severity**: Major\n**Evidence Anchor**: equation: Eq. (6)\n**Confidence**: 5 / 5 — Verified via Bellman dominance counterexample for non-additive lexicographic (max T_k, sum T_k^2) states.\nSection 3.2 [P044] specifies that M1 and M3 locate C*max and E*max via binary search and break ties lexicographically (M1: ΣT^2, then fixed order; M3: Cmax, then ΣT^2, then fixed order). For M1, minimizing additive ΣT_k^2 subject to T_k <= C*max is exact. For M3, however, simultaneously minimizing lexicographic (Cmax, ΣT_k^2) cannot be implemented by the single-value recurrence in Eq. (6) or a single additive DP pass under E_cap: lexicographic (max T_k, ΣT_k^2) violates Bellman's principle of optimality because a prefix with smaller max T and larger ΣT^2 can be beaten after adding a bottleneck station T_k by a prefix with larger max T and smaller ΣT^2. Either M3 performs an undisclosed nested binary search on Cmax within each E_cap step (or maintains Pareto-undominated prefix labels), or tie-breaking is approximate when ties occur. Additionally, M2v omits the explicit endpoints [τ_min, τ_max] used for the 0.05 s grid scan."
+    },
+    {
+      "claim_id": "c019",
+      "seat": "domain",
+      "finding_id": "W5",
+      "text": "Ambiguous clinical/ergonomic meaning of ΔE_max = -0.189, barrier sensitivity (p = 2..4), and bilateral averaging\n**Severity**: Major\n**Confidence**: High\n**Evidence Anchor**: text: [P085] \"the peak-exposure effect depended on the exponent: −0.165 and −0.181 (CIs including zero) for exponents 2 and 4\"\nWhile `M4(0.10)` yields a `-17.1%` to `-22.6%` relative cut in high-posture share across `Table 5`, `ΔE_max = -0.189` (`5.077 -> 4.888`) is under one-fifth of an ordinal RULA unit with no established clinical link to lower musculoskeletal incidence, loses nearly half its training effect out-of-sample (`-0.404 -> -0.207`, `[P061]`), includes zero for barrier exponents `p = 2` and `p = 4` (`[P085]`), and loses significance under bilateral `mean(left, right)` scoring (`-0.139 [-0.365, +0.048]`, `Table 5`). Although `max(left, right)` matches asymmetric RULA evaluation rules, the manuscript omits any biomechanical interpretation explaining why unilateral peak loading drives significance while bilateral averaging collapses it."
+    },
+    {
+      "claim_id": "c020",
+      "seat": "domain",
+      "finding_id": "W2",
+      "text": "Unfinished expert ergonomic validation and unaddressed single-camera Kinect occlusion limits\n**Severity**: Major\n**Confidence**: High\n**Evidence Anchor**: text: [P089] \"A 100-frame double-blind validation sample has been curated but awaits human panel scoring.\"\nThe RULA pipeline has zero completed corroboration against certified human ergonomists or optical motion-capture ground truth, with validation explicitly pending (`[P089]`). In tight benchtop gear-train assembly (`Op 1–12`), single-camera Azure Kinect depth tracking faces severe tabletop and self-occlusion of distal joints (wrists, forearms) and trunk/neck axial rotation—constraints documented by Plantard et al. (2015) and Scataglini et al. (2025) that are omitted when citing Scataglini et al. optimistically in `[P025]`. Additionally, `REBA` (Hignett & McAtamney 2000) is introduced in Section 2 (`[P025]`, `[P116]`) without stating why it was excluded or whether operators worked seated vs. standing throughout trials (`fig0_framework.png` depicts standing)."
+    },
+    {
+      "claim_id": "c021",
+      "seat": "methodology",
+      "finding_id": "W11",
+      "text": "Effective Split Ratio (66.4% / 33.6%), Missing Interpolation Gap Rule, and Table 1 Provenance\n**Severity**: Minor\n**Evidence Anchor**: table: Table 1\n**Confidence**: 4 / 5 — Directly computed 144/217 = 66.4% and checked Figure 2(b) against Table 1 rightmost column.\nSection 4 [P054] labels the split \"60% train: 144 trials; 40% held-out: 73 trials,\" yet 144/217 = 66.4% and 73/217 = 33.6%; the per-operator integer rounding rule producing this ratio should be stated explicitly. In addition, §4 [P054] does not state the frame-gap threshold (e.g., max gap length for interpolation vs. rejection) applied to c < 0.67 frames, and Table 1's caption [P052] omits which partition (train, held-out, or pooled—matching Figure 2(b)'s training bars) underlies the rightmost column (\"Time at RULA >= 5 [%]\") as well as per-operation instance counts N."
+    },
+    {
+      "claim_id": "c022",
+      "seat": "domain",
+      "finding_id": "W8",
+      "text": "Mischaracterization of Otto & Scholl (2011) and over-broad novelty framing on worker-invariant constants\n**Severity**: Minor\n**Confidence**: High\n**Evidence Anchor**: text: [P024] \"Ergonomic considerations were incorporated into line balancing by Otto and Scholl (2011), who enforced limits on predetermined energy expenditure scores\"\nOtto & Scholl (2011) formulated ergonomic ALB ceilings using OCRA, EAWS, and NIOSH lifting scores rather than predetermined energy expenditure scores (energy expenditure and rest allowances were introduced primarily by Battini et al. 2016). Additionally, `[P024]`'s blanket statement that prior ergonomic ALB studies treat task penalties as worker-invariant constants overlooks heterogeneous-worker ergonomic ALWABP extensions, even though prior literature did not derive worker penalties from markerless 3D skeletal motion capture."
+    },
+    {
+      "claim_id": "c023",
+      "seat": "eic",
+      "finding_id": "W9",
+      "text": "Table 1 and Figure 2(b) omit caption caveats regarding absolute RULA inflation\n\n- **Severity**: Minor\n- **Evidence Anchor**: table: Table 1 [P052], Time at RULA ≥ 5 [%] column lacking footnote on fixed muscle-use inflation\n- **Confidence**: 5 — cross-check of Table 1 [P052], Figure 2 [P065], Table 5 [P086], and Limitation 1 [P089]\n\nLimitation 1 (`[P089]`) rightly cautions that fixed unobservable terms such as muscle-use `+1` inflate absolute posture levels (raising M1 `time at RULA ≥ 5` from `7.6%` to `41.1%` in Table 5) so `\"absolute percentages (including Table 1) should not be interpreted, only differences between models\"`. However, neither Table 1 (`[P052]`) nor Figure 2(b) (`fig1_skeleton_rula_timeseries.png` / `[P065]`) carries a footnote or caption caveat explaining this dependence, leaving early-section readers likely to interpret the `18.5%–64.6%` rates at face value as absolute ergonomic risk levels. Adding a one-line footnote/caption note to Table 1 and Figure 2 will prevent misreading."
+    },
+    {
+      "claim_id": "c024",
+      "seat": "da",
+      "finding_id": "M7",
+      "text": "Eligibility `G4'` excludes `16/41` (`39%`) operators using held-out availability without bias analysis, while `20–23%` of crews suffer increased peak exposure under M3/M4 (`Table 2`).\n\nD3\n\nLeaves unanswered who is excluded from the workforce pool and which crews absorb worse ergonomic strain under balancing.\n\n**Evidence Anchor**: absence: Sections 4 and 5.1 ([P054], [P086], [P094]) — expected demographic or kinematic comparison of the 16 excluded operators and profile of the 22% harmed crews; checked [P054], [P086], [P094]"
+    },
+    {
+      "claim_id": "c025",
+      "seat": "da",
+      "finding_id": "M3",
+      "text": "M4 anchors `(Ek/5)^8` and headlines `-4.22 s/job` and `-6.43 pp` at `RULA ≥ 5` despite `[P089]` warning that an unobservable `+1` constant invalidates absolute percentages.\n\nD3\n\nAnchors both the composite objective and primary ergonomic claims to a five-fold inflated (`41%` vs. `8%`) scoring artifact.\n\n**Evidence Anchor**: text: \"absolute percentages (including Table 1) should not be interpreted, only differences between models; RULA is an ordinal score\""
+    },
+    {
+      "claim_id": "c026",
+      "seat": "eic",
+      "finding_id": "W2",
+      "text": "Overextended deployment advice and equivalence phrasing for M4(0.05) in Section 5.1 and Conclusion\n\n- **Severity**: Minor\n- **Evidence Anchor**: text: Section 6 [P096], \"while M4(ε = 0.05) delivered substantial posture protection with no statistically detectable throughput loss.\"\n- **Confidence**: 5 — direct comparison of Section 5.1 [P061], Table 2 [P058], and Conclusion [P096]\n\nSection 5.1 (`[P061]`) issues prescriptive plant advice (`\"plants prioritizing zero statistically detectable throughput loss should deploy M4(0.05)... whereas facilities willing to trade 7.1% throughput for maximum worker protection should select M4(0.10)\"`), while the Conclusion (`[P096]`) claims M4(0.05) delivered substantial protection with `\"no statistically detectable throughput loss\"` without reiterating the `−4.0%` point estimate or the `95% CI [−9.4%, +1.1%]` reported in Section 5.1 and Table 2. Because non-significance under a wide clustered CI (`median Kish ESS = 23.5`) is not equivalence to zero throughput loss—and because M4 was designed post-hoc on a synthetic tandem recombination of 25 known laboratory subjects with unvalidated posture scores and a 22% harmed-crew rate under `M4(0.10)`—the factory deployment wording and Conclusion summary should be tempered and accompanied by the numeric CI bounds and practical meaning of a `0.189` shift on an ordinal 1–7 RULA scale."
+    },
+    {
+      "claim_id": "c027",
+      "seat": "eic",
+      "finding_id": "W8",
+      "text": "Incomplete operational specification of the simulated tandem line in Section 3.3\n\n- **Severity**: Minor\n- **Evidence Anchor**: absence: Section 3.3 [P046] — expected job-arrival protocol (saturated source vs. interarrival rate) and buffer-blocking discipline (blocking-after-service vs. before-service); checked Sections 1.1, 3.3, 5.3, and Figure 1\n- **Confidence**: 5 — verified absence of arrival/blocking assumptions across Sections 1.1, 3.3, 5.3, and Figure 1\n\nSection 3.3 (`[P046]`) specifies a 6-station tandem line with `B = 2` intermediate buffers, Common Random Numbers, a 200-job warm-up, and 2,000 completed jobs, and notes `\"an event-equivalent recursion that reproduces SimPy exactly\"`, yet does not state whether Station 1 operates under saturated/infinite supply or stochastic job arrivals (`\"demand streams\"`), how held-out trial task times are sampled per job (e.g., bootstrap/empirical draw with replacement across held-out trials per operator–task cell), or whether finite buffers enforce blocking-after-service. Clarifying these rules—and noting which runs used the recursion versus SimPy directly (`[P080]`)—will strengthen reproducibility and venue readiness for operations research readers."
+    },
+    {
+      "claim_id": "c028",
+      "seat": "perspective",
+      "finding_id": "W1",
+      "text": "Synthetic recombination of isolated bench trials ignores physical station boundaries, tooling coupling, and Operation 9 bottleneck reality\n**Severity**: Major\n**Evidence Anchor**: `text: [P032] \"precedence relations inferred from the observed task order in the training partition (observed-order precedence, not a technological specification)\"`\n**Confidence**: high\n\nRecombining single-bench HA4M trials (`[P051]`) into a 6-station `B = 2` tandem line via 100%-observed task sequences omits critical shop-floor physical constraints. First, because `Operator matching only` under a fixed `M1` partition yields a non-significant `−0.051` RULA change (`fig6_forest.png`), capturing `M3`/`M4` benefits requires *physically re-partitioning tasks across stations per crew*. On a real assembly line, moving tasks across stations entails duplicating fixtures, torque tools, and part-presentation racks, updating standard work sheets, and absorbing inter-station transfer/handoff times that are zeroed out in the active digital twin (notably, a leftover `1.5s` switch-overhead variant appears in unreferenced `fig4_sensitivity_forest.png` but is absent from the active text and `fig6_forest.png`). Second, `Operation 9` (`23.21 ± 22.15 s`, CV ≈ 0.95, `Table 1`, `fig1_skeleton_rula_timeseries.png`) dominates single-operation lower bounds (`22%`) alongside 2-second fastener steps, yet the text lacks engineering discussion of whether Operation 9 is physically divisible, parallelizable, or workstation-fixed—and whether workstation fixture redesign at `Op 3a–3c` and `Op 9` would outperform per-crew rebalancing."
+    },
+    {
+      "claim_id": "c029",
+      "seat": "methodology",
+      "finding_id": "W3",
+      "text": "Severe Weight Concentration in 6-Way Owen Pigeonhole Bootstrap (ESS < 30) and Missing Diagnostics for Table 2 and Table 4\n**Severity**: Major\n**Evidence Anchor**: figure: Figure 4(b)\n**Confidence**: 5 / 5 — Directly read from Figure 4(b) bar metrics and analytically corroborated for 6-factor multinomial product weights.\nExtending Owen's (2007) two-way pigeonhole scheme to six-operator crews assigns each crew the six-fold product weight W_c* = Π_{k=1}^6 M_{o_{ck}}*. Because each operator appears with probability 1 - (24/25)^25 ≈ 0.640, only ~5.5% of crews receive positive weight in a typical draw (Figure 4(b): median 45.0 of 1,000 crews; 5th percentile 11.0), and Kish effective sample size (ESS) drops to 23.5 (5th percentile 6.0)—falling below the manuscript's own plotted \"Non-degeneracy threshold (>= 30)\" in Figure 4(b). Product-weight variance concentration inflates crew-level residual noise by roughly 1000/23.5 ≈ 42×, explaining why the realistically calibrated Monte Carlo check in §3.3 [P049] exhibited conservative over-coverage (99.0–99.2% nominal 95% coverage), while non-linear DP optimization contrasts were never tested in Monte Carlo (\"coverage for other dependence structures was not tested\"). Crucially, no ESS, positively weighted crew counts, or degeneracy rates are reported for Table 4 (300 crews—where median positive crews scales down to ~13 and Kish ESS to ~7–8, with ~2–3 positive crews in the 5th percentile tail), for Figure 5's '000099302712' cohort (84 possible crews), or for Table 2's 3,000 pooled cross-fit crews (where operator-only resampling omits cross-split correlation from reusing the same 73 held-out trials per split)."
+    },
+    {
+      "claim_id": "c030",
+      "seat": "eic",
+      "finding_id": "W5",
+      "text": "Ambiguous \"primary\" designation, missing split scope, and internal stage label in Figure 5\n\n- **Severity**: Minor\n- **Evidence Anchor**: text: Figure 5 caption [P074], \"Row 1 reports the Stage 8 split-comparison analytic bootstrap for seed 0\"\n- **Confidence**: 5 — direct inspection of fig6_forest.png and caption [P074] against Figure 4 [P071] and Table 2 [P058]\n\nFigure 5 (`fig6_forest.png`) labels the 10-split cross-fit `M3(0.10)` row `\"Cross-fit (primary pooled)\"` alongside Row 1 `\"Pre-specified single split\"`, which conflicts with Figure 4 caption `[P071]` (`\"seed-0 primary\"`) and with Limitation 4's statement that the cross-fit was post-hoc; meanwhile, `M4` is absent from all 24 rows of Figure 5 despite serving as the Abstract and Table 2 headline model. Additionally, caption `[P074]` references `\"Stage 8\"`—an unexplained internal workflow label—and neither Figure 5 nor `[P074]` specifies which split (`seed-0`) generated the `Baselines, ablations & placebo` (`M2 +0.014` vs. Table 2's `+0.026`), `Camera confound controls`, and `RULA scoring variants` rows. Standardizing the `\"pre-specified\"` vs. `\"post-hoc cross-fit\"` naming, removing `\"Stage 8\"`, and stating the split scope in `[P074]` will make the diagnostic summary fully self-contained."
+    },
+    {
+      "claim_id": "c031",
+      "seat": "da",
+      "finding_id": "M5",
+      "text": "Empirical Owen bootstrap Kish ESS (`23.5` median, `6.0` 5th percentile) falls below the paper's `≥ 30` threshold in Figure 4b, cross-fit ESS is omitted, and MC validation checks only additive/pairwise effects.\n\nD3\n\nLeaves uncertainty calibration for non-linear `max_k` DP-optimized crew outcomes under-verified and driven by very few effective crews.\n\n**Evidence Anchor**: absence: Section 3.3 and Section 5.2 ([P049], [P071]) — expected justification for empirical Kish ESS 23.5 (5th percentile 6.0) below the >= 30 threshold and cross-fit ESS diagnostics; checked [P049], [P071], fig3_paired_differences_ci.png"
+    },
+    {
+      "claim_id": "c032",
+      "seat": "perspective",
+      "finding_id": "W5",
+      "text": "Headline 62 ms DP speed obscures exponential crew-size scaling limits and shop-floor data-acquisition turnaround\n**Severity**: Minor\n**Evidence Anchor**: `text: [P044] \"the combined M1, M2, M3(0.10), and M3(∞) solve finishes in 62.1 ms (median) per crew.\"`\n**Confidence**: high\n\nWhile exact DP (`62 ms` median for `M1–M3` in `Table 3`; `457.0 ms` for `M4(0.10)` in `[P044]`) vastly outperforms memetic GA (`1.0–3.6 s`, missing optima in `40–60%` of runs) for `N = 17`, `m = 6`, and `|J(P)| = 75`, the `2^|C|` and `|J(P)|²` factors in `[P044]` mean exact DP becomes intractable on realistic automotive trim/chassis lines (`m = 12–30` operators or looser precedence with thousands of order ideals), where hybrid heuristics or zone decomposition remain indispensable. Furthermore, in plant practice, operational turnaround is governed by acquiring, calibrating, and validating multiple clean 3D trials per worker rather than sub-second optimization latency."
+    },
+    {
+      "claim_id": "c033",
+      "seat": "da",
+      "finding_id": "M1",
+      "text": "Known-operator partition reuse (`1–2` held-out trials/cell) fails to test generalization to new, relief, or unrecorded workers despite general line-balancing claims.\n\nD3\n\nInvalidates deployment claims for unassigned or newly hired operators without exhaustive prior motion capture.\n\n**Evidence Anchor**: text: \"because operators are shared across partitions, the experiment evaluates new trials of known operators, not unseen operators.\""
+    },
+    {
+      "claim_id": "c034",
+      "seat": "domain",
+      "finding_id": "W9",
+      "text": "Statistical-vs-practical misframing of M4(0.05) throughput loss and minor figure annotation/asset discrepancies\n**Severity**: Minor\n**Confidence**: High\n**Evidence Anchor**: text: [P096] \"while M4(0.05) delivered substantial posture protection with no statistically detectable throughput loss.\"\nFraming `M4(0.05)` (`-4.0%` throughput, `95% CI [-9.4%, +1.1%]`) as having `\"no statistically detectable throughput loss\"` (`[P061]`, `[P096]`) conflates non-significance with negligible production cost when the CI permits up to a `9.4%` loss. Additionally, in `Figure 1` (`paper/figures/fig0_framework.png`, Panel 4), `(-6.43 pp)` is parenthetically attached to `ΔDose = -4.22 s/job`, conflating high-posture dose (`s/job`) with pooled high-posture share (`pp`), and superseded v1 assets (`fig2_pareto_cmax_emax.png`, `fig4_sensitivity_forest.png`) remain alongside v2 figures in `paper/figures/`."
+    },
+    {
+      "claim_id": "c035",
+      "seat": "da",
+      "finding_id": "M4",
+      "text": "Post-hoc `M4(0.10)` shares `Emax = 4.888` with `M3(0.10)` at higher throughput loss (`−7.1%` vs. `−4.6%`), relies on exponent 8 where CIs clear zero, lacks M4 checks in Tables 3–4/Fig. 4–5, and frames `M4(0.05)` (`[−9.4%, +1.1%]`) as zero throughput loss.\n\nD3\n\nCreates a major evidence-claim mismatch between the M3-validated apparatus and the M4 flagship recommendation while understating throughput risk.\n\n**Evidence Anchor**: text: \"M4 and the cross-fit were designed after the single-split results (post-hoc).\""
+    },
+    {
+      "claim_id": "c036",
+      "seat": "perspective",
+      "finding_id": "W4",
+      "text": "Socio-technical, worker-privacy, and labor-relations implications of optical operator profiling are omitted\n**Severity**: Minor\n**Evidence Anchor**: `absence: Entire manuscript — expected socio-technical deployment, worker privacy, or optical surveillance governance discussion for per-operator tracking; checked [P006]–[P102]`\n**Confidence**: high\n\nReal-world deployment of `M3`/`M4` presupposes continuous RGB-D camera capture of individual worker execution speeds (`t[w,a]`) and kinematic joint angles (`E[w,a]`) across every assembly task. In automotive and mechanical manufacturing plants, continuous individual cycle-time and biomechanical surveillance faces strict works-council/union constraints, data-protection regulations (e.g., GDPR biometric/worker-monitoring rules), Hawthorne behavioral distortion, and risks of algorithmic stigmatization if slower or physically constrained workers (including the `39%` excluded by occlusion/visibility filters) are systematically segregated or flagged. The manuscript omits any discussion of anonymization, worker consent, participatory workstation design, or labor-governance boundaries."
+    },
+    {
+      "claim_id": "c037",
+      "seat": "eic",
+      "finding_id": "W7",
+      "text": "Symbol `B` overloaded for finite buffer capacity and bootstrap replicates alongside `R`\n\n- **Severity**: Minor\n- **Evidence Anchor**: text: Section 1.1 [P020], \"Implement Owen's (2007) pigeonhole bootstrap, extended to six-member crews (R = 2,000 replicates)\"\n- **Confidence**: 5 — direct inspection of [P019], [P020], [P046], [P047], [P071], and [P074]\n\nBootstrap replicate count is denoted `R = 2,000` in Sections 1.1 (`[P020]`), 3.3 (`[P047]`), Figure 1, and Figure 4(a)'s y-axis, but switches to `B = 2,000` and `B = 1,000` in the captions of Figures 4 (`[P071]`) and 5 (`[P074]`), colliding with `B = 2` defined throughout (`[P019]`, `[P030]`, `[P046]`) as the finite intermediate buffer capacity. Using `R` consistently for bootstrap replicates and reserving `B` for buffer capacity eliminates the clash."
+    },
+    {
+      "claim_id": "c038",
+      "seat": "eic",
+      "finding_id": "W6",
+      "text": "Symbol `w` overloaded between assembly task (Section 3.1) and operator (Section 3.2)\n\n- **Severity**: Minor\n- **Evidence Anchor**: text: Section 3.2 [P042], \"station k is staffed by some operator w ∈ U (U contains the operators used so far, not the remaining ones)\"\n- **Confidence**: 5 — direct inspection of Sections 3.1–3.2 [P037]–[P043]\n\nIn Section 3.1 (`[P037]`–`[P038]`), `w` indexes an assembly task (`t[w, π(k)]`, `E[w, π(k)]`, `w ∈ Sk`), whereas in Section 3.2 (`[P042]`–`[P043]`), `w` switches to indexing an operator (`w ∈ U`, `T(I∖I′, w)`), while Section 3.3 (`[P048]`) uses `o` for operator (`a_o`, `o_ck`). Standardizing on distinct symbols (e.g., `a` or `j` for assembly task and `w` or `o` exclusively for operator) across Equations (1)–(7) and Figure 1 will prevent unnecessary notation friction."
+    },
+    {
+      "claim_id": "c039",
+      "seat": "methodology",
+      "finding_id": "W10",
+      "text": "Undefined Per-Period Worker Exposure Aggregation in Table 4\n**Severity**: Minor\n**Evidence Anchor**: table: Table 4\n**Confidence**: 5 / 5 — Directly observed column header shift between Table 2 (Emax) and Table 4 (peak worker E).\nTable 2 evaluates static station peak exposure (Emax), whereas Table 4 compares 4-period dynamic rotation against static M3(0.10) using \"Δ peak worker E\" without defining mathematically whether worker exposure is averaged over each 500-job period, taken as the maximum over all worker-periods, or accumulated across the 2,000-job shift."
+    },
+    {
+      "claim_id": "c040",
+      "seat": "methodology",
+      "finding_id": "W1",
+      "text": "Omission of Pitch-Calibration Sensitivity Bounds After Failed Camera Equivalence\n**Severity**: Major\n**Evidence Anchor**: absence: Section 5.4 and Figure 5 — expected RULA and ΔEmax sensitivity bounds under global 17° pitch, θ0 ± 5° offset, and per-trial standing baseline; checked §4 [P054], §5.4 [P085]–[P090], Table 5, and Figure 5\n**Confidence**: 5 / 5 — Directly verified failed equivalence test in §4 and total omission of pitch-calibration sensitivity results from text, tables, and Figure 5.\nIn §4 [P054], the pre-specified equivalence check requiring the two Azure Kinect sensors to agree within 6° at the documented 17° pitch failed (calibrated standing baselines were 9.65° for '000099302712' and 24.35° for '000124702712', 14.7° apart). Adopting camera-specific baselines relies on the unverified assumption that the two operator cohorts—recorded in two unverified laboratories—share identical true standing posture. Despite this failed check, the manuscript reports no calibration sensitivity results (e.g., global α = 17°, θ0 ± 5° offset perturbations, or per-trial standing baselines) anywhere in Section 5.4, Table 5, or Figure 5. (An obsolete, unreferenced file `fig4_sensitivity_forest.png` remains in `paper/figures/` displaying point estimates for those variants without CIs, while the published Figure 5 drops them.) Furthermore, in Figure 5 and §5.4 [P090], both within-camera subgroups fail to exclude zero ('000124702712': -0.280 [-0.601, +0.001]; '000099302712': +0.089 [-0.171, +0.743]), and camera-neutralized exposure (-0.169 [-0.375, -0.019]) only subtracts a global camera mean offset without addressing camera-by-task variance or elevation-dependent angle distortion."
+    },
+    {
+      "claim_id": "c041",
+      "seat": "da",
+      "finding_id": "M8",
+      "text": "Optimizing `Emax` omits intra-crew exposure dispersion (`Emax − Emin`), monotony/autonomy costs of static 2,000-cycle micro-tasks, force/load factors, and expert validation of Kinect RULA.\n\nD3\n\nNeglects frontline worker equity, psychosocial monotony, and biomechanical load validation central to human-centric claims.\n\n**Evidence Anchor**: text: \"A 100-frame double-blind validation sample has been curated but awaits human panel scoring.\""
+    },
+    {
+      "claim_id": "c042",
+      "seat": "perspective",
+      "finding_id": "W2",
+      "text": "The 4-period rotation simulation lacks physiological fatigue/recovery dynamics and cycles workers over static M3(0.10) partitions\n**Severity**: Major\n**Evidence Anchor**: `table: Table 4 [P081] (Naive cyclic rotation −31.2% throughput vs. Fixed mismatched assignment −34.4% control)`\n**Confidence**: high\n\nTesting 4 periods of 500 jobs (`12.1–20.6` simulated hours, `[P080]`) with static, time-invariant held-out trial distributions (`[P046]`) cannot fairly represent why factories rotate operators. Real shift-level job rotation mitigates localized cumulative muscular fatigue, monotonous tendon loading, and end-of-shift posture drift by alternating workers across tasks stressing different anatomical joints/muscle groups. Because the simulation contains no time-on-task fatigue or recovery and aggregates posture via scalar RULA scores, rotating between two `RULA 4.5` tasks loading distinct body segments appears ergonomically neutral by construction. Moreover, `Naive cyclic rotation` (`−31.2%` throughput) and the capped schedules permute workers on a task partition *locked* to a static `M3(0.10)` pairing rather than solving for rotation-compatible, multi-skilled stations (explaining why `+10%` capping leaves `27.7%` of crews stuck in the static identity permutation, `[P083]`). Although `[P083]` properly caveats this scope, the Abstract (`[P007]`) and Conclusion (`[P096]`) report `\"without a detectable exposure benefit\"` without qualification, inviting plant-level misinterpretation."
+    },
+    {
+      "claim_id": "c043",
+      "seat": "methodology",
+      "finding_id": "W9",
+      "text": "Headline Claims Omit Post-Hoc M4 Status, 22% Harmed-Crew Rate, and M4(0.05) Equivalence Uncertainty\n**Severity**: Major\n**Evidence Anchor**: text: §6 [P096] \"while M4(ε = 0.05) delivered substantial posture protection with no statistically detectable throughput loss.\"\n**Confidence**: 5 / 5 — Directly verified Abstract, Conclusion, Table 2, and §5.1 text discrepancies.\nWhile Table 2 footnote [P058], §5.1 [P061], and Limitation 4 [P092] candidly disclose that M4 and the 10-split cross-fit were post-hoc, that 22% of crews experienced higher held-out Emax under M4(0.10), and that M4(0.05)'s throughput CI [-9.4%, +1.1%] still permits a ~9% loss, the Abstract [P007] and Conclusion [P096] promote M4 as the primary framework without noting its post-hoc status or the 22% harmed rate. Furthermore, Table 2 shows M4(0.10) attains the exact same mean Emax (4.888, ΔEmax = -0.189) as pre-specified M3(0.10) while incurring a larger point-estimate throughput loss (-7.1% vs. -4.6%), and §6 [P096] summarizes M4(0.05) as having \"no statistically detectable throughput loss\"—an absence-of-evidence claim given a conservative CI spanning -9.4%."
+    },
+    {
+      "claim_id": "c044",
+      "seat": "eic",
+      "finding_id": "W10",
+      "text": "Unfinished human validation phrasing in Limitation 1\n\n- **Severity**: Minor\n- **Evidence Anchor**: text: Section 5.4 Limitation 1 [P089], \"A 100-frame double-blind validation sample has been curated but awaits human panel scoring.\"\n- **Confidence**: 5 — direct reading of Section 5.4 Limitation 1 [P089]\n\nReporting in a full conference paper submission that a validation sample `\"awaits human panel scoring\"` reads like an interim project-status note rather than a finalized proceedings disclosure. In camera-ready revision, the authors should rephrase this cleanly as planned future validation work (or report completed panel results if scored prior to publication)."
+    }
+  ]
+}

@@ -1,0 +1,415 @@
+{
+  "schema_version": "author-adjudication/1.0",
+  "revision_round": 1,
+  "roadmap_sha256": "96a6271bd7d2a86f85a327fdb71a36c53b1c82d5a0f9bb6ff53055635b49d8ef",
+  "base_draft_sha256": "84616c650afb92a2aab21d78976b403c9c2ee46ef9dce59c7392fa1f1bbac640",
+  "claim_surface_manifest_sha256": "2091b27c6d37bbbdb6390792f7e49cc4845e9fea69030f3834e7675b89095e1a",
+  "adjudication_status": "complete",
+  "author_events": [
+    {
+      "event_id": "AUTHOR-EVENT-STAGE3-OPTION-A",
+      "source": "explicit_session_user_message",
+      "actor_role": "author",
+      "input_sha256": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b"
+    }
+  ],
+  "display_order": {
+    "mode": "source_traceability",
+    "item_ids": [
+      "REV-R1",
+      "REV-R2",
+      "REV-R3",
+      "REV-R4",
+      "REV-R5",
+      "REV-R6",
+      "REV-R7",
+      "REV-R8",
+      "REV-R9",
+      "REV-R10",
+      "REV-R11",
+      "REV-R12",
+      "REV-R13",
+      "REV-R14",
+      "REV-S1",
+      "REV-S2",
+      "REV-S3",
+      "REV-S4",
+      "REV-S5"
+    ],
+    "author_event_id": "AUTHOR-EVENT-STAGE3-OPTION-A"
+  },
+  "author_adjudications": [
+    {
+      "item_id": "REV-R1",
+      "author_event_id": "AUTHOR-EVENT-STAGE3-OPTION-A",
+      "author_triage": "will_address",
+      "authorized_targets": [
+        {
+          "block_id": "B0008",
+          "allowed_operations": [
+            "replace_block"
+          ]
+        },
+        {
+          "block_id": "B0092",
+          "allowed_operations": [
+            "replace_block"
+          ]
+        }
+      ],
+      "claim_strength_authorizations": []
+    },
+    {
+      "item_id": "REV-R2",
+      "author_event_id": "AUTHOR-EVENT-STAGE3-OPTION-A",
+      "author_triage": "will_address",
+      "authorized_targets": [
+        {
+          "block_id": "B0081",
+          "allowed_operations": [
+            "replace_block",
+            "insert_after"
+          ]
+        },
+        {
+          "block_id": "B0086",
+          "allowed_operations": [
+            "replace_block"
+          ]
+        }
+      ],
+      "claim_strength_authorizations": []
+    },
+    {
+      "item_id": "REV-R3",
+      "author_event_id": "AUTHOR-EVENT-STAGE3-OPTION-A",
+      "author_triage": "will_address",
+      "authorized_targets": [
+        {
+          "block_id": "B0046",
+          "allowed_operations": [
+            "replace_block",
+            "insert_after"
+          ]
+        },
+        {
+          "block_id": "B0076",
+          "allowed_operations": [
+            "replace_block"
+          ]
+        }
+      ],
+      "claim_strength_authorizations": []
+    },
+    {
+      "item_id": "REV-R4",
+      "author_event_id": "AUTHOR-EVENT-STAGE3-OPTION-A",
+      "author_triage": "will_address",
+      "authorized_targets": [
+        {
+          "block_id": "B0049",
+          "allowed_operations": [
+            "replace_block"
+          ]
+        },
+        {
+          "block_id": "B0058",
+          "allowed_operations": [
+            "replace_block"
+          ]
+        }
+      ],
+      "claim_strength_authorizations": []
+    },
+    {
+      "item_id": "REV-R5",
+      "author_event_id": "AUTHOR-EVENT-STAGE3-OPTION-A",
+      "author_triage": "will_address",
+      "authorized_targets": [
+        {
+          "block_id": "B0057",
+          "allowed_operations": [
+            "replace_block"
+          ]
+        },
+        {
+          "block_id": "B0079",
+          "allowed_operations": [
+            "replace_block"
+          ]
+        }
+      ],
+      "claim_strength_authorizations": []
+    },
+    {
+      "item_id": "REV-R6",
+      "author_event_id": "AUTHOR-EVENT-STAGE3-OPTION-A",
+      "author_triage": "will_address",
+      "authorized_targets": [
+        {
+          "block_id": "B0044",
+          "allowed_operations": [
+            "replace_block"
+          ]
+        }
+      ],
+      "claim_strength_authorizations": []
+    },
+    {
+      "item_id": "REV-R7",
+      "author_event_id": "AUTHOR-EVENT-STAGE3-OPTION-A",
+      "author_triage": "will_address",
+      "authorized_targets": [
+        {
+          "block_id": "B0044",
+          "allowed_operations": [
+            "replace_block"
+          ]
+        },
+        {
+          "block_id": "B0073",
+          "allowed_operations": [
+            "replace_block"
+          ]
+        }
+      ],
+      "claim_strength_authorizations": []
+    },
+    {
+      "item_id": "REV-R8",
+      "author_event_id": "AUTHOR-EVENT-STAGE3-OPTION-A",
+      "author_triage": "will_address",
+      "authorized_targets": [
+        {
+          "block_id": "B0014",
+          "allowed_operations": [
+            "replace_block"
+          ]
+        }
+      ],
+      "claim_strength_authorizations": []
+    },
+    {
+      "item_id": "REV-R9",
+      "author_event_id": "AUTHOR-EVENT-STAGE3-OPTION-A",
+      "author_triage": "will_address",
+      "authorized_targets": [
+        {
+          "block_id": "B0054",
+          "allowed_operations": [
+            "replace_block"
+          ]
+        },
+        {
+          "block_id": "B0090",
+          "allowed_operations": [
+            "replace_block"
+          ]
+        }
+      ],
+      "claim_strength_authorizations": []
+    },
+    {
+      "item_id": "REV-R10",
+      "author_event_id": "AUTHOR-EVENT-STAGE3-OPTION-A",
+      "author_triage": "will_address",
+      "authorized_targets": [
+        {
+          "block_id": "B0054",
+          "allowed_operations": [
+            "replace_block",
+            "insert_after"
+          ]
+        },
+        {
+          "block_id": "B0064",
+          "allowed_operations": [
+            "replace_block"
+          ]
+        }
+      ],
+      "claim_strength_authorizations": []
+    },
+    {
+      "item_id": "REV-R11",
+      "author_event_id": "AUTHOR-EVENT-STAGE3-OPTION-A",
+      "author_triage": "will_address",
+      "authorized_targets": [
+        {
+          "block_id": "B0026",
+          "allowed_operations": [
+            "replace_block"
+          ]
+        },
+        {
+          "block_id": "B0085",
+          "allowed_operations": [
+            "replace_block"
+          ]
+        }
+      ],
+      "claim_strength_authorizations": []
+    },
+    {
+      "item_id": "REV-R12",
+      "author_event_id": "AUTHOR-EVENT-STAGE3-OPTION-A",
+      "author_triage": "will_address",
+      "authorized_targets": [
+        {
+          "block_id": "B0061",
+          "allowed_operations": [
+            "replace_block"
+          ]
+        },
+        {
+          "block_id": "B0081",
+          "allowed_operations": [
+            "replace_block"
+          ]
+        }
+      ],
+      "claim_strength_authorizations": []
+    },
+    {
+      "item_id": "REV-R13",
+      "author_event_id": "AUTHOR-EVENT-STAGE3-OPTION-A",
+      "author_triage": "will_address",
+      "authorized_targets": [
+        {
+          "block_id": "B0061",
+          "allowed_operations": [
+            "replace_block"
+          ]
+        },
+        {
+          "block_id": "B0087",
+          "allowed_operations": [
+            "insert_after"
+          ]
+        }
+      ],
+      "claim_strength_authorizations": []
+    },
+    {
+      "item_id": "REV-R14",
+      "author_event_id": "AUTHOR-EVENT-STAGE3-OPTION-A",
+      "author_triage": "will_address",
+      "authorized_targets": [
+        {
+          "block_id": "B0008",
+          "allowed_operations": [
+            "replace_block"
+          ]
+        },
+        {
+          "block_id": "B0079",
+          "allowed_operations": [
+            "replace_block"
+          ]
+        },
+        {
+          "block_id": "B0092",
+          "allowed_operations": [
+            "replace_block"
+          ]
+        }
+      ],
+      "claim_strength_authorizations": []
+    },
+    {
+      "item_id": "REV-S1",
+      "author_event_id": "AUTHOR-EVENT-STAGE3-OPTION-A",
+      "author_triage": "will_address",
+      "authorized_targets": [
+        {
+          "block_id": "B0030",
+          "allowed_operations": [
+            "replace_block"
+          ]
+        },
+        {
+          "block_id": "B0068",
+          "allowed_operations": [
+            "replace_block"
+          ]
+        },
+        {
+          "block_id": "B0070",
+          "allowed_operations": [
+            "replace_block"
+          ]
+        }
+      ],
+      "claim_strength_authorizations": []
+    },
+    {
+      "item_id": "REV-S2",
+      "author_event_id": "AUTHOR-EVENT-STAGE3-OPTION-A",
+      "author_triage": "will_address",
+      "authorized_targets": [
+        {
+          "block_id": "B0033",
+          "allowed_operations": [
+            "replace_block"
+          ]
+        },
+        {
+          "block_id": "B0042",
+          "allowed_operations": [
+            "replace_block"
+          ]
+        }
+      ],
+      "claim_strength_authorizations": []
+    },
+    {
+      "item_id": "REV-S3",
+      "author_event_id": "AUTHOR-EVENT-STAGE3-OPTION-A",
+      "author_triage": "will_address",
+      "authorized_targets": [
+        {
+          "block_id": "B0052",
+          "allowed_operations": [
+            "replace_block"
+          ]
+        },
+        {
+          "block_id": "B0077",
+          "allowed_operations": [
+            "replace_block"
+          ]
+        }
+      ],
+      "claim_strength_authorizations": []
+    },
+    {
+      "item_id": "REV-S4",
+      "author_event_id": "AUTHOR-EVENT-STAGE3-OPTION-A",
+      "author_triage": "will_address",
+      "authorized_targets": [
+        {
+          "block_id": "B0025",
+          "allowed_operations": [
+            "replace_block"
+          ]
+        }
+      ],
+      "claim_strength_authorizations": []
+    },
+    {
+      "item_id": "REV-S5",
+      "author_event_id": "AUTHOR-EVENT-STAGE3-OPTION-A",
+      "author_triage": "will_address",
+      "authorized_targets": [
+        {
+          "block_id": "B0091",
+          "allowed_operations": [
+            "insert_after"
+          ]
+        }
+      ],
+      "claim_strength_authorizations": []
+    }
+  ],
+  "collateral_authorizations": []
+}

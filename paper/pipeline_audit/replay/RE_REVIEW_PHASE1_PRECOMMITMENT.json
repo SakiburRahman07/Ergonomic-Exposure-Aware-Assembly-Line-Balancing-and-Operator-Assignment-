@@ -1,0 +1,352 @@
+{
+  "contract_version": "1.1",
+  "round_id": "ieom2026-pipe-001-rr1",
+  "input_manifest_hash": "9e13a2042b8a396c84a13bec5e198d25cbfd4f95d475e83fe43639cc7c67f1ed",
+  "items": [
+    {
+      "item_id": "REV-R1",
+      "obligation_class": "must_fix",
+      "inherited_criterion": {
+        "roadmap_text": "Abstract, §3.1, §5.1, Figure 1, and Conclusion state post-hoc M4/cross-fit, known-operator scope, and M4(0.05) [-9.4%, +1.1%] uncertainty.",
+        "letter_text": "Abstract, §3.1, §5.1, Figure 1, and Conclusion consistently label `M3(0.10)` single-split as pre-specified primary, `M4`/cross-fit as post-hoc, evaluation as known-operator, and avoid equating non-significance in `M4(0.05)` with zero throughput loss.",
+        "letter_item_ref": "R1"
+      },
+      "operationalization": {
+        "fully_addressed": "Abstract, §3.1, §5.1, Figure 1 (caption and/or panel labels), and Conclusion consistently label M3(0.10) single-split as the pre-specified primary analysis and M4 plus the 10-split cross-fit as post-hoc analyses; Abstract and Conclusion explicitly state the known-operator evaluation scope; M4(0.10) is reported with its identical E_max = 4.888 relative to M3(0.10) and its 22% harmed-crew rate; and every M4(0.05) throughput claim pairs the -4.0% point estimate with its 95% CI [-9.4%, +1.1%] without equating statistical non-significance with zero throughput loss.",
+        "partially_addressed": "The revision adds post-hoc or known-operator qualifiers or softens M4(0.05) equivalence phrasing in one or two locations (e.g., Conclusion or §5.1) while omitting required qualifiers or metrics in Abstract, §3.1, Figure 1, or Conclusion (such as omitting the [-9.4%, +1.1%] CI, M4(0.10)'s equal E_max vs. M3(0.10), or the 22% harmed rate, or retaining 'no statistically detectable throughput loss' equivalence framing).",
+        "made_worse_discriminator": "The revision removes existing post-hoc/known-operator caveats from Table 2 or Limitations, or expands headline M4(0.05)/M4(0.10) claims to assert pre-specified confirmation, unseen-operator generalization, or guaranteed zero throughput loss."
+      },
+      "expected_change_surface": "Abstract ([P007]), §1.1 Objectives ([P018]), §3 Methods / Figure 1 ([P030]), §3.1 ([P039]), §5.1 Table 2 & prose ([P058], [P061]), and §6 Conclusion ([P096])",
+      "equivalence_policy": "allowed",
+      "source_reviewer": "EIC",
+      "source_reviewer_labels": [
+        "EIC"
+      ]
+    },
+    {
+      "item_id": "REV-S1",
+      "obligation_class": "should_fix",
+      "inherited_criterion": {
+        "roadmap_text": "All 5 active figures match tables verbatim with zero stale legacy PNGs in active paper/figures/."
+      },
+      "operationalization": {
+        "fully_addressed": "Figure 1 Panel 4 separates Δdose (-4.22 s/job) from Δtime at RULA >= 5 (-6.43 pp) without conflating them as equivalent unit conversions; Figure 4(b) restricts the >= 30 dashed threshold visually to the positively weighted crews bar (45.0) rather than spanning the Kish ESS bar (23.5); Figure 5 removes ambiguous 'Stage 8'/'primary' labels so row definitions match text and Table 5 verbatim; all 5 active figures match table numbers verbatim; and stale legacy PNGs (fig2_pareto_cmax_emax.png, fig4_sensitivity_forest.png) are removed or archived outside active paper/figures/."
+      },
+      "expected_change_surface": "§3 Figure 1 ([P030]), §5.2 Figure 4 ([P071]) & Figure 5 ([P074]), and active figure files in paper/figures/",
+      "equivalence_policy": "allowed",
+      "source_reviewer": "EIC",
+      "source_reviewer_labels": [
+        "EIC"
+      ]
+    },
+    {
+      "item_id": "REV-S2",
+      "obligation_class": "should_fix",
+      "inherited_criterion": {
+        "roadmap_text": "Zero index collisions between tasks/operators and buffers/bootstrap replicates."
+      },
+      "operationalization": {
+        "fully_addressed": "Distinct symbols are used consistently across Eqs. (1)-(7) and surrounding prose so tasks and operators no longer collide on w, and B is reserved strictly for buffer capacity (B = 2) while R denotes bootstrap replicates uniformly across §1.1, §3.3, Figure 1, Figure 4, and Figure 5 captions with zero remaining symbol collisions."
+      },
+      "expected_change_surface": "§1.1 ([P020]), §3 Figure 1 ([P030]), §3.1 ([P033]-[P034]), §3.2 ([P042]-[P044]), §3.3 ([P046]-[P048]), and §5.2 Figures 4-5 captions ([P071], [P074])",
+      "equivalence_policy": "allowed",
+      "source_reviewer": "EIC",
+      "source_reviewer_labels": [
+        "EIC"
+      ]
+    },
+    {
+      "item_id": "REV-R2",
+      "obligation_class": "must_fix",
+      "inherited_criterion": {
+        "roadmap_text": "§5.4 explicitly cites both within-camera CIs and reports 17 deg, theta0+-5 deg, and per-trial pitch sensitivity values.",
+        "letter_text": "§5.4 explicitly reports both within-camera CIs (`[-0.601, +0.001]` and `[+0.089, CI ...]`) and tabulates numerical RULA / `ΔE_max` bounds across `17°`, `θ0 ± 5°`, and per-trial pitch baselines verified against `results/`.",
+        "letter_item_ref": "R2"
+      },
+      "operationalization": {
+        "fully_addressed": "§5.4 (in prose and/or a sensitivity table or updated Figure 5) reports verified numerical RULA / ΔE_max values and 95% CIs across all three pitch-calibration sensitivities (global alpha = 17°, common offset theta0 +- 5°, and per-trial standing baseline) matching results/ artifacts, AND Limitation 2 explicitly cites both within-camera cohort CIs—showing that the 16-operator cohort ([-0.601, +0.001]) as well as the 9-operator cohort (+0.089 with its full CI) spans zero.",
+        "partially_addressed": "The revision adds either both within-camera zero-spanning CIs in Limitation 2 or a subset of the pitch-calibration sensitivity results, while omitting one or more of the three required pitch perturbations (17°, theta0 +- 5°, per-trial baseline) or failing to state both within-camera zero-crossing CIs in §5.4.",
+        "made_worse_discriminator": "The revision claims camera-pitch robustness or within-camera statistical significance without supporting sensitivity numbers, or conceals that both within-camera cohort CIs span zero."
+      },
+      "expected_change_surface": "§4 ([P054]), §5.2 Figure 5 ([P072], [P074]), and §5.4 Validation / Table 5 / Limitation 2 ([P085]-[P090])",
+      "equivalence_policy": "allowed",
+      "source_reviewer": "R1",
+      "source_reviewer_labels": [
+        "R1"
+      ]
+    },
+    {
+      "item_id": "REV-R3",
+      "obligation_class": "must_fix",
+      "inherited_criterion": {
+        "roadmap_text": "§3.3 and §5.3 fully match src/ergo/des_simpy.py and tests/verify_simpy_recursion.py.",
+        "letter_text": "§3.3 and §5.3 contain complete mathematical and operational simulation specifications directly matching `src/ergo/des_simpy.py` and `tests/verify_simpy_recursion.py`.",
+        "letter_item_ref": "R3"
+      },
+      "operationalization": {
+        "fully_addressed": "§3.3 and §5.3 explicitly specify all digital twin simulation rules matching src/ergo/des_simpy.py and tests/verify_simpy_recursion.py: (i) Station 1 job-arrival/supply protocol, (ii) B = 2 blocking-after-service discipline, (iii) algebraic tandem-line recursion equations, (iv) the CRN random-stream indexing key across policies with different partitions, (v) the SimPy equivalence verification run count/scope, (vi) the 500-job rotation period-boundary WIP rule in §5.3, and (vii) the empirical variance caveat for resampling 1-2 held-out trials per cell.",
+        "partially_addressed": "The revision specifies several omitted simulation rules (such as blocking-after-service and Station 1 arrivals) while omitting one or more required details among the algebraic recursion equations, CRN indexing key, SimPy verification count, rotation-boundary WIP handling, or 1-2-trial cell resampling variance caveat.",
+        "made_worse_discriminator": "The revision documents blocking, arrival, WIP, or CRN mechanics that contradict src/ergo/des_simpy.py or tests/verify_simpy_recursion.py, or claims exact physical variance representation from 1-2-trial pools."
+      },
+      "expected_change_surface": "§3.3 Digital Twin Simulation ([P046]), §5.3 Operator rotation ([P080]), and §5.4 Limitation 6 ([P094])",
+      "equivalence_policy": "allowed",
+      "source_reviewer": "R1",
+      "source_reviewer_labels": [
+        "R1"
+      ]
+    },
+    {
+      "item_id": "REV-R4",
+      "obligation_class": "must_fix",
+      "inherited_criterion": {
+        "roadmap_text": "Verified ESS, pos_crews, and degeneracy metrics for Table 2, Table 4, and camera cohorts reported cleanly.",
+        "letter_text": "§3.3, §5.1, §5.3 report verified ESS and degeneracy diagnostics for Table 2, Table 4, and camera subsets alongside an explicit explanation of 6-factor weight concentration (`ESS = 23.5`) vs Fig 4b's `>= 30` threshold (`45.0` crews).",
+        "letter_item_ref": "R4"
+      },
+      "operationalization": {
+        "fully_addressed": "§3.3, §5.1, and §5.3 report verified empirical positive-crew diagnostics, Kish ESS, and degenerate-replicate rates for Table 2 (3,000 cross-fit crews), Table 4 (300 rotation crews), and within-camera subsets (including 000099302712 with 84 crews); explicitly explain why 6-way product weights W_c* concentrate mass and reduce empirical Kish ESS to 23.5 (< 30, contrasting with 45.0 median positively weighted crews in Figure 4b); explicitly disclose non-independence from reusing the same 73 held-out trials across 10 cross-fit splits; and bound Monte Carlo coverage claims to the tested linear/additive and pairwise-interaction settings rather than general non-linear DP estimators.",
+        "partially_addressed": "The revision explains the 6-way ESS = 23.5 collapse or qualifies cross-split reuse / MC coverage scope, but omits verified ESS, positive-crew, or degeneracy diagnostics for one or more of Table 2, Table 4, or the within-camera cohorts.",
+        "made_worse_discriminator": "The revision retains an unexplained >= 30 threshold line spanning ESS = 23.5, asserts independent cross-fit replications across the reused 73 held-out trials, or overclaims universal DP coverage from additive/pairwise Monte Carlo simulations."
+      },
+      "expected_change_surface": "§3.3 ([P047]-[P049]), §5.1 Table 2 & prose ([P058], [P061]), §5.2 Figure 4(b) ([P071]), §5.3 Table 4 ([P081]), and §5.4 Limitation 2 ([P090])",
+      "equivalence_policy": "allowed",
+      "source_reviewer": "R1",
+      "source_reviewer_labels": [
+        "R1"
+      ]
+    },
+    {
+      "item_id": "REV-R5",
+      "obligation_class": "must_fix",
+      "inherited_criterion": {
+        "roadmap_text": "Confirmatory vs exploratory families defined and Holm-adjusted p-values reported alongside CIs.",
+        "letter_text": "Confirmatory vs. exploratory inferential families are explicitly bounded and Holm-adjusted p-values from `v4_inference.json` (and newly computed Table 2/4 multiplicity adjustments) are reported accurately.",
+        "letter_item_ref": "R5"
+      },
+      "operationalization": {
+        "fully_addressed": "§5.1, Table 2, Table 4, and Figure 5 explicitly distinguish confirmatory vs. post-hoc/exploratory contrast families and report verified Holm-Bonferroni (or simultaneous FWER) adjusted p-values from v4_inference.json together with computed multiplicity adjustments for Table 2 and Table 4 alongside marginal 95% CIs, explicitly qualifying post-hoc multiplicity and p = 2..4 null CIs.",
+        "partially_addressed": "The revision states confirmatory vs. exploratory family boundaries or reports Holm-adjusted p-values for one subset (e.g., v4_inference.json primary contrasts) while leaving Table 2, Table 4, or Figure 5 simultaneous contrasts without multiplicity adjustments or unadjusted labels.",
+        "made_worse_discriminator": "The revision treats unadjusted marginal 95% CIs across post-hoc contrasts in Table 2, Table 4, or Figure 5 as family-wise confirmatory proof, or misreports Holm-adjusted p-values."
+      },
+      "expected_change_surface": "§5.1 Table 2 & prose ([P058]-[P061]), §5.2 Figure 5 ([P072], [P074]), §5.3 Table 4 ([P081], [P083]), and §5.4 ([P085])",
+      "equivalence_policy": "allowed",
+      "source_reviewer": "R1",
+      "source_reviewer_labels": [
+        "R1"
+      ]
+    },
+    {
+      "item_id": "REV-R6",
+      "obligation_class": "must_fix",
+      "inherited_criterion": {
+        "roadmap_text": "§3.2 accurately describes M3 nested binary search and M2v tau endpoints matching src/ code.",
+        "letter_text": "§3.2 accurately describes `M3`'s nested `E_cap -> C_max` binary searches followed by `sum T^2` pass and states exact `M2v` `tau`-grid formulas matching `src/ergo/`.",
+        "letter_item_ref": "R6"
+      },
+      "operationalization": {
+        "fully_addressed": "§3.2 resolves the mismatch between Eq. (6)'s single-pass scalar recurrence and M3's lexicographic tie-breaking by accurately specifying the nested binary-search procedure (outer search over E_cap, inner search over C_max, followed by the additive sum T^2 pass matching src/ergo/dp_solver.py), and explicitly states the M2v tau-grid [tau_min, tau_max] endpoint formulas (0.5 * sum_w min_a t[w,a] / 6 to 2 * C_max*(M1) with 0.05 s step plus mean(T) polishing) matching src/ergo/.",
+        "partially_addressed": "The revision accurately specifies either M3's nested E_cap -> C_max -> sum T^2 procedure or M2v's exact tau-grid endpoint formulas, while leaving the other incomplete or inconsistent with Eq. (6) or src/ergo/.",
+        "made_worse_discriminator": "The revision continues to imply that a single scalar max-plus DP pass enforces lexicographic (E_max, C_max, sum T^2) optimality, or states M2v grid bounds contradicting src/ergo/."
+      },
+      "expected_change_surface": "§3.1 ([P037]-[P038]) and §3.2 Exact Distributive Dynamic Programming ([P042]-[P044], Eq. (6))",
+      "equivalence_policy": "allowed",
+      "source_reviewer": "R1",
+      "source_reviewer_labels": [
+        "R1"
+      ]
+    },
+    {
+      "item_id": "REV-R7",
+      "obligation_class": "must_fix",
+      "inherited_criterion": {
+        "roadmap_text": "All runtime claims match JSON artifacts with hardware/JIT context and GA compilation parity clearly disclosed.",
+        "letter_text": "Every runtime occurrence (`62.1 ms`, `315.7 ms`, `457.0 ms`) matches logged JSON artifacts with explicit machine/compiler scope and clear `2^|C|` scalability caveats.",
+        "letter_item_ref": "R7"
+      },
+      "operationalization": {
+        "fully_addressed": "Every runtime number (62 ms / 62.1 ms, 315.7 ms, 457.0 ms, 5.99 s) across Abstract, §3.2, Figure 1, Table 3, and Conclusion reconciles cleanly with logged JSON artifacts and explicitly states its scope (30-crew GA-vs-DP benchmark vs. 35-crew workstation timing log) and hardware/compiler environment; Table 3 and §5.3 explicitly disclose GA-vs-DP compilation/JIT parity (pure-Python GA vs. Numba-JIT DP); and §3.2/§5.3/Conclusion explicitly state the exponential 2^|C| scaling limitation beyond m = 6 stations.",
+        "partially_addressed": "The revision reconciles runtime scope labels (62.1 ms vs. 315.7/457.0 ms) or adds 2^|C| scaling caveats, while leaving GA vs. DP JIT/hardware parity undisclosed in Table 3 or leaving inconsistent runtime labels across Abstract, Figure 1, §3.2, Table 3, and Conclusion.",
+        "made_worse_discriminator": "The revision presents unverified equal-hardware speedup claims without disclosing pure-Python vs. Numba parity, conflates M3(0.10) single-model and M1-M3(infty) bundle runtimes, or removes the 2^|C| scalability caveat."
+      },
+      "expected_change_surface": "Abstract ([P007]), §3 Figure 1 ([P030]), §3.2 ([P044]), §5.3 Table 3 ([P076]-[P079]), §5.4/§6 scalability, and §6 Conclusion ([P096])",
+      "equivalence_policy": "allowed",
+      "source_reviewer": "R1",
+      "source_reviewer_labels": [
+        "R1"
+      ]
+    },
+    {
+      "item_id": "REV-R8",
+      "obligation_class": "must_fix",
+      "inherited_criterion": {
+        "roadmap_text": "§1 reports partition scope, variance components, two-tailed p, trial-cluster sensitivity, and accurate within-operation meaning.",
+        "letter_text": "§1 reports the exact dataset scope of `N = 2,243`, variance components, explicit two-tailed test declaration, trial-cluster sensitivity check, and accurate within-operation interpretation.",
+        "letter_item_ref": "R8"
+      },
+      "operationalization": {
+        "fully_addressed": "§1 [P013] explicitly specifies the dataset partition behind N = 2,243, reports the variance components (operator intercept variance tau_0^2 and residual variance sigma^2 alongside ICC = 0.437), explicitly states that p is two-tailed, reports a trial-clustered (e.g., (1 | Trial)) and/or small-sample (N_op = 25 Kenward-Roger/Satterthwaite) robustness check, and corrects the prose (in §1 and §6) so the within-operation slope is interpreted strictly within operation without extrapolating to between-operation task grouping.",
+        "partially_addressed": "The revision states the partition scope, variance components, or two-tailed p convention, or refines the within-operation prose, while omitting the trial-clustered/small-sample sensitivity check or leaving residual between-operation grouping extrapolation.",
+        "made_worse_discriminator": "The revision leaves the N = 2,243 partition ambiguous, infers causal fatigue or between-operation grouping mechanisms from the within-operation coefficient, or reports regression statistics inconsistent with source artifacts."
+      },
+      "expected_change_surface": "§1 Introduction ([P013]) and §6 Conclusion ([P096])",
+      "equivalence_policy": "allowed",
+      "source_reviewer": "R1",
+      "source_reviewer_labels": [
+        "R1"
+      ]
+    },
+    {
+      "item_id": "REV-R9",
+      "obligation_class": "must_fix",
+      "inherited_criterion": {
+        "roadmap_text": "§4 and §5.4 tabulate/summarize excluded vs retained operators and document cross-fit eligibility/DAG protocol.",
+        "letter_text": "§4 and §5.4 report exact comparison metrics for the 16 excluded vs 25 eligible operators and state cleanly how cross-fit splits handled operator eligibility and precedence DAG learning.",
+        "letter_item_ref": "R9"
+      },
+      "operationalization": {
+        "fully_addressed": "§4 and §5.4 report verified quantitative comparison metrics (camera cohort breakdown, missingness/unscorable rate, task duration, and scorable RULA posture) contrasting the 16 excluded operators (39%) against the 25 eligible operators, and explicitly state how cross-fit splits in Table 2 handled operator eligibility (fixed 25-operator pool vs. per-split) and precedence DAG learning (fixed vs. re-learned per split).",
+        "partially_addressed": "The revision clarifies the cross-fit operator-pool and DAG-learning protocol or reports only partial attrition counts (e.g., camera split alone) without quantitative missingness, duration, and posture comparisons between the 16 excluded and 25 eligible operators.",
+        "made_worse_discriminator": "The revision claims without evidence that the 16 excluded operators are missing completely at random, or leaves cross-fit eligibility/DAG freeze protocol ambiguous."
+      },
+      "expected_change_surface": "Abstract ([P007]), §3.1 ([P032]), §4 Data Collection ([P054]), §5.1 Table 2 ([P058]-[P059]), and §5.4 Limitation 6 ([P094])",
+      "equivalence_policy": "allowed",
+      "source_reviewer": "R1",
+      "source_reviewer_labels": [
+        "R1"
+      ]
+    },
+    {
+      "item_id": "REV-S3",
+      "obligation_class": "should_fix",
+      "inherited_criterion": {
+        "roadmap_text": "Table 1, §4, and Table 4 define all metrics and preprocessing thresholds cleanly."
+      },
+      "operationalization": {
+        "fully_addressed": "Table 4 (and §5.3 prose) defines 'Δ peak worker E' mathematically across the 4 periods and 6 workers; §4 states the <= 5-frame linear-interpolation gap threshold for c < 0.67 joints and explains the per-operator integer rounding producing 144/217 (66.4%) training trials; and Table 1 reports per-operation instance sample sizes N and identifies the exact partition underlying the rightmost 'Time at RULA >= 5 [%]' column."
+      },
+      "expected_change_surface": "§4 Data Collection ([P052], [P054], Table 1) and §5.3 Operator rotation ([P080]-[P083], Table 4)",
+      "equivalence_policy": "allowed",
+      "source_reviewer": "R1",
+      "source_reviewer_labels": [
+        "R1"
+      ]
+    },
+    {
+      "item_id": "REV-R10",
+      "obligation_class": "must_fix",
+      "inherited_criterion": {
+        "roadmap_text": "Exact RULA rules tabulated, mu0 pp delta reported alongside -6.43 pp, and Fig 2b/Table 1 carry explicit AL/baseline caveats.",
+        "letter_text": "Methods explicitly specify every RULA angle rule and fixed parameter, report `mu0` pp change alongside `-6.43 pp`, and update Table 1/Figure 2 captions & labels cleanly.",
+        "letter_item_ref": "R10"
+      },
+      "operationalization": {
+        "fully_addressed": "Methods (§3.1/§4 or an explicit specification table/appendix) state the complete 3D-joint-to-RULA vector formulas, angle thresholds, and all fixed unobservable defaults (wrist posture, wrist twist, force/load, leg support, and muscle-use +1) matching src/ergo/; §4/§5.2 explain why muscle-use +1 structurally eliminates AL1 (0% in Figure 2b); §5.1/§5.4 report the verified M4(0.10) percentage-point HAE reduction under muscle-use = 0 (mu0, 7.6% baseline) alongside the -6.43 pp original-scoring figure; Figure 2b uses canonical RULA Action Levels (AL2/AL3/AL4) in place of informal low/medium/high labels; and Table 1 and Figure 2 captions carry explicit fixed-baseline / relative-comparison caveats.",
+        "partially_addressed": "The revision adds part of the specification (e.g., fixed defaults, Figure 2b AL2/AL3/AL4 labels, or mu0 percentage-point delta) while omitting exact 3D-joint-vector angle formulas/thresholds, omitting the structural AL1 = 0% explanation, or omitting Table 1/Figure 2 baseline caveats.",
+        "made_worse_discriminator": "The revision presents +1 muscle-use inflated absolute RULA >= 5 rates as uncalibrated ergonomic risk levels without caveats, or specifies RULA formulas inconsistent with src/ergo/rula.py."
+      },
+      "expected_change_surface": "§3.1 ([P033]-[P040]), §4 Data Collection ([P051]-[P054], Table 1), §5.2 Figure 2 ([P065]), and §5.4 Validation / Table 5 / Limitation 1 ([P085]-[P089])",
+      "equivalence_policy": "allowed",
+      "source_reviewer": "R2",
+      "source_reviewer_labels": [
+        "R2"
+      ]
+    },
+    {
+      "item_id": "REV-R11",
+      "obligation_class": "must_fix",
+      "inherited_criterion": {
+        "roadmap_text": "No unfinished work-in-progress phrasing remains; Kinect occlusion, posture mode, and REBA scope are explicitly addressed.",
+        "letter_text": "§2, §4, and §5.4 Limitation 1 read as complete proceedings-ready scientific disclosures without interim status phrasing and clearly explain Kinect occlusion bounds and REBA scope.",
+        "letter_item_ref": "R11"
+      },
+      "operationalization": {
+        "fully_addressed": "All unfinished work-in-progress phrasing ('awaits human panel scoring') is eliminated from Limitation 1—either by integrating verified completed expert-panel agreement metrics or by framing the work cleanly as a kinematics-proxy proof-of-concept with prospective human-panel validation deferred to future study; §2, §4, and §5.4 explicitly address single-Kinect distal joint occlusion limits (citing Plantard et al. 2015 and Scataglini et al. 2025), clarify seated vs. standing posture mode in HA4M, and explain the rationale for using RULA rather than REBA.",
+        "partially_addressed": "The revision removes the unfinished 'awaits human panel scoring' sentence, but omits one or more of: single-Kinect distal joint occlusion limits, HA4M seated/standing posture mode, or the explicit rationale for excluding REBA.",
+        "made_worse_discriminator": "The revision keeps interim 'awaits human panel scoring' phrasing, asserts unverified human-panel agreement, or minimizes Kinect distal occlusion error."
+      },
+      "expected_change_surface": "§2 Literature Review ([P025]), §4 Data Collection ([P051]-[P054]), and §5.4 Limitation 1 ([P089])",
+      "equivalence_policy": "allowed",
+      "source_reviewer": "R2",
+      "source_reviewer_labels": [
+        "R2"
+      ]
+    },
+    {
+      "item_id": "REV-R12",
+      "obligation_class": "must_fix",
+      "inherited_criterion": {
+        "roadmap_text": "§5.1/§5.4 justify unilateral max-side RULA and contextualize -0.189 shift & p=2..4 sensitivity honestly.",
+        "letter_text": "§5.1 and §5.4 frame `-0.189` as an ordinal proxy reduction concentrated in high-posture durations (`RULA >= 5`) rather than clinical MSD protection, with explicit biomechanical rationale for `max(left, right)` and `p=8` sensitivity.",
+        "letter_item_ref": "R12"
+      },
+      "operationalization": {
+        "fully_addressed": "§5.1 and §5.4 explicitly frame ΔE_max = -0.189 as a modest ordinal-scale (1-7) kinematic proxy shift concentrated in reducing high-posture durations (RULA >= 5) rather than demonstrated clinical MSD protection; explicitly address why barrier exponents p = 2 and p = 4 yield CIs including zero (-0.165 and -0.181) relative to p = 8..32; and provide an explicit biomechanical justification for unilateral max(left, right) RULA scoring while transparently reporting that bilateral averaging attenuates the contrast to [-0.365, +0.048] (Table 5).",
+        "partially_addressed": "The revision adds ordinal-scale non-clinical framing or unilateral max(left, right) rationale, but leaves the p = 2..4 sensitivity loss or bilateral-averaging attenuation unexplained.",
+        "made_worse_discriminator": "The revision interprets ΔE_max = -0.189 as clinically established WMSD reduction, obscures the p = 2..4 null sensitivity results, or misrepresents bilateral averaging results."
+      },
+      "expected_change_surface": "§3.1 ([P040]), §5.1 ([P061]), and §5.4 Validation & Limitations ([P085]-[P089])",
+      "equivalence_policy": "allowed",
+      "source_reviewer": "R2",
+      "source_reviewer_labels": [
+        "R2"
+      ]
+    },
+    {
+      "item_id": "REV-R13",
+      "obligation_class": "must_fix",
+      "inherited_criterion": {
+        "roadmap_text": "§5.1/§5.4 report verified harm-tail and within-crew exposure spread alongside OSH engineering-control priority and worker privacy caveats.",
+        "letter_text": "§5.1 and §5.4 report verified harm-tail and intra-crew spread distributions alongside explicit OSH hierarchy-of-controls, cumulative fatigue, and workplace privacy governance disclosures.",
+        "letter_item_ref": "R13"
+      },
+      "operationalization": {
+        "fully_addressed": "§5.1 and §5.4 report verified quantitative distributions from saved results for (i) the upper tail of the 22% harmed crews (e.g., 50th and 95th percentiles of ΔE_max degradation) and (ii) within-crew per-worker exposure spread (E_max - E_min) and station utilization/exposure redistribution; and §5.4 includes explicit socio-technical disclosures covering repetitive static monotony under fixed assignments, the OSH/NIOSH hierarchy of controls (engineering controls prioritized over administrative sorting), unmeasured force/torque demands, and worker privacy, consent, and equity governance (e.g., GDPR/optical-monitoring safeguards).",
+        "partially_addressed": "The revision adds either the quantitative harmed-tail / within-crew spread distributions or the OSH hierarchy-of-controls / privacy / monotony caveats, while omitting the other component or leaving out exact verified tail percentiles or intra-crew spread metrics.",
+        "made_worse_discriminator": "The revision drops or minimizes the 22% harmed-crew rate, hides within-crew exposure shifts, or advocates continuous optical worker profiling without hierarchy-of-controls or privacy/consent safeguards."
+      },
+      "expected_change_surface": "§5.1 ([P061]) and §5.4 Limitations ([P088]-[P094])",
+      "equivalence_policy": "allowed",
+      "source_reviewer": "R2",
+      "source_reviewer_labels": [
+        "R2"
+      ]
+    },
+    {
+      "item_id": "REV-S4",
+      "obligation_class": "should_fix",
+      "inherited_criterion": {
+        "roadmap_text": "Otto & Scholl (2011) accurately described alongside Battini et al. (2016)."
+      },
+      "operationalization": {
+        "fully_addressed": "§2 [P024] accurately describes Otto and Scholl (2011) as enforcing limits on ergonomic risk scores (OCRA/EAWS/NIOSH) while attributing predetermined energy-expenditure and rest-allowance limits to Battini et al. (2016), and qualifies the worker-invariant penalty critique of prior ergonomic ALB/ALWABP literature specifically as lacking empirical markerless 3D-kinematic per-operator parameterization."
+      },
+      "expected_change_surface": "§2 Literature Review ([P024])",
+      "equivalence_policy": "allowed",
+      "source_reviewer": "R2",
+      "source_reviewer_labels": [
+        "R2"
+      ]
+    },
+    {
+      "item_id": "REV-R14",
+      "obligation_class": "must_fix",
+      "inherited_criterion": {
+        "roadmap_text": "Abstract/Conclusion rotation phrasing specifies static M3 partitions without fatigue recovery, and §5.3/§5.4 address fixture transfer and M4 diagnostic coverage.",
+        "letter_text": "Abstract, §5.3, §5.4, and Conclusion explicitly bound rotation conclusions to tested static-partition stationary simulations without fatigue kinetics, discuss fixture/transfer prerequisites, and clarify `M4` scope across diagnostic exhibits.",
+        "letter_item_ref": "R14"
+      },
+      "operationalization": {
+        "fully_addressed": "Abstract and Conclusion explicitly qualify job-rotation conclusions as bounded to the tested stationary simulations under fixed M3 partitions without fatigue-and-recovery dynamics; §5.3 and §5.4 discuss shop-floor deployment prerequisites including fixture/tooling duplication, station-transfer delays, Operation 9 divisibility vs. workstation redesign, and the distinction between observed-order precedence (including 99%/97% subsets) and true technological precedence; and §5.2/§5.3/§5.4 explicitly clarify M4's status/coverage across Table 3, Table 4, and Figure 5.",
+        "partially_addressed": "The revision qualifies Abstract/Conclusion rotation wording or adds shop-floor fixture/Op-9 discussion, but omits one or more of: stationary/no-fatigue rotation boundaries, observed-order vs. technological precedence discussion, or M4's coverage across Table 3, Table 4, and Figure 5.",
+        "made_worse_discriminator": "The revision generalizes rotation failure to all real-world rotation systems with fatigue recovery, asserts zero-cost station repartitioning of HA4M tasks, or leaves M4 absent from diagnostic tables/figures without explanation."
+      },
+      "expected_change_surface": "Abstract ([P007]), §3.1 ([P032]), §5.1-§5.2 Table 2 & Figure 5 ([P058], [P074]), §5.3 Table 3 & Table 4 ([P076]-[P083]), §5.4 Limitation 3 ([P091]), and §6 Conclusion ([P096])",
+      "equivalence_policy": "allowed",
+      "source_reviewer": "R3",
+      "source_reviewer_labels": [
+        "R3"
+      ]
+    }
+  ],
+  "new_standards": []
+}

@@ -1,0 +1,96 @@
+{
+  "manifest_format_version": "1.0",
+  "base_draft_hash": "f348e75c24ad",
+  "blocks": [
+    {
+      "block_id": "B0001",
+      "old_hash": "172f6962ef9d",
+      "first_line_excerpt": "# Manuscript Snapshot (paper_draft_v2)"
+    },
+    {
+      "block_id": "B0002",
+      "old_hash": "76a89267f255",
+      "first_line_excerpt": "Source: IEOM_BANGLADESH_2026_FULL_PAPER_FIXED_final.docx"
+    },
+    {
+      "block_id": "B0003",
+      "old_hash": "cee00c61501b",
+      "first_line_excerpt": "[P000] Ergonomic-Exposure-Aware Assembly Line Balancing and Operator Assignment…"
+    },
+    {
+      "block_id": "B0004",
+      "old_hash": "609fa6a92ce7",
+      "first_line_excerpt": "[TABLE 1]"
+    },
+    {
+      "block_id": "B0005",
+      "old_hash": "7fc3d06c6e19",
+      "first_line_excerpt": "| Op. | Train duration [s] | Held-out duration [s] | Train RULA | Held-out RULA…"
+    },
+    {
+      "block_id": "B0006",
+      "old_hash": "02095ab3d4d0",
+      "first_line_excerpt": "[P054] Joint trajectories were filtered for missing frames and tracking occlusi…"
+    },
+    {
+      "block_id": "B0007",
+      "old_hash": "fdd335931053",
+      "first_line_excerpt": "[TABLE 2]"
+    },
+    {
+      "block_id": "B0008",
+      "old_hash": "03a6cc6a301c",
+      "first_line_excerpt": "| Model | Emax | ΔEmax | Δ dose [s/job] | Δ time RULA ≥ 5 [pp] | Throughput [jo…"
+    },
+    {
+      "block_id": "B0009",
+      "old_hash": "f65db07c3f6a",
+      "first_line_excerpt": "[P060] The numerical results indicate that classical workload smoothing (M2 and…"
+    },
+    {
+      "block_id": "B0010",
+      "old_hash": "e469397b2340",
+      "first_line_excerpt": "[TABLE 3]"
+    },
+    {
+      "block_id": "B0011",
+      "old_hash": "04751b8f22a1",
+      "first_line_excerpt": "| Metric | Exact DP | GA 80 × 60 | GA 160 × 120 |"
+    },
+    {
+      "block_id": "B0012",
+      "old_hash": "a74dd90f7e75",
+      "first_line_excerpt": "[P079] As shown in Table 3, Genetic Algorithms fail to discover the global opti…"
+    },
+    {
+      "block_id": "B0013",
+      "old_hash": "af99b0a403c1",
+      "first_line_excerpt": "[TABLE 4]"
+    },
+    {
+      "block_id": "B0014",
+      "old_hash": "40486356945d",
+      "first_line_excerpt": "| Policy | Δ throughput [%] | Δ peak worker E | Δ time RULA ≥ 5 [pp] |"
+    },
+    {
+      "block_id": "B0015",
+      "old_hash": "8aa3a3034bbe",
+      "first_line_excerpt": "[P083] Table 4 indicates that the throughput loss under naive round-robin rotat…"
+    },
+    {
+      "block_id": "B0016",
+      "old_hash": "e5a7bb6f59af",
+      "first_line_excerpt": "[TABLE 5]"
+    },
+    {
+      "block_id": "B0017",
+      "old_hash": "30e0c4707f86",
+      "first_line_excerpt": "| Scoring variant | M1 time at RULA ≥ 5 | ΔEmax, M3(0.10) | 95% CI | M4(0.10) r…"
+    },
+    {
+      "block_id": "B0018",
+      "old_hash": "6ef33d1ed69a",
+      "first_line_excerpt": "[P088] Limitations: Several methodological limitations must be acknowledged:"
+    }
+  ]
+}

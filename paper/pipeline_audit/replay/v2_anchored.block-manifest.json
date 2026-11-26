@@ -1,0 +1,621 @@
+{
+  "manifest_format_version": "1.0",
+  "base_draft_hash": "e3e5cf37035c",
+  "blocks": [
+    {
+      "block_id": "B0001",
+      "old_hash": "e92f956f12d9",
+      "first_line_excerpt": "# Manuscript Draft (Anchored Replay Chain Base v2)"
+    },
+    {
+      "block_id": "B0002",
+      "old_hash": "871cfb0c514e",
+      "first_line_excerpt": "**Source**: `IEOM_BANGLADESH_2026_FULL_PAPER_FIXED_final.docx` (Stage 3 Baselin…"
+    },
+    {
+      "block_id": "B0003",
+      "old_hash": "c194d414a93f",
+      "first_line_excerpt": "[P000] Ergonomic-Exposure-Aware Assembly Line Balancing and Operator Assignment…"
+    },
+    {
+      "block_id": "B0004",
+      "old_hash": "70782f3aceb5",
+      "first_line_excerpt": "[P001] Md Sakibur Rahman, Ahsanul Haque Hasib, and M M A Hashem"
+    },
+    {
+      "block_id": "B0005",
+      "old_hash": "2b8971de0bfe",
+      "first_line_excerpt": "[P002] Department of Computer Science and Engineering"
+    },
+    {
+      "block_id": "B0006",
+      "old_hash": "01bc1c16c272",
+      "first_line_excerpt": "[P003] Khulna University of Engineering & Technology"
+    },
+    {
+      "block_id": "B0007",
+      "old_hash": "c82e0c492fe5",
+      "first_line_excerpt": "[P004] Khulna 9203, Bangladesh"
+    },
+    {
+      "block_id": "B0008",
+      "old_hash": "cb45b0e4d2c7",
+      "first_line_excerpt": "[P005] sakiburrahman11.msr@gmail.com, ahsanulhasib2@gmail.com, hashem@cse.kuet.…"
+    },
+    {
+      "block_id": "B0009",
+      "old_hash": "89948cb40bac",
+      "first_line_excerpt": "[P006] Abstract"
+    },
+    {
+      "block_id": "B0010",
+      "old_hash": "458f29e442ba",
+      "first_line_excerpt": "[P007] Manual assembly lines expose operators to sustained non-neutral postures…"
+    },
+    {
+      "block_id": "B0011",
+      "old_hash": "07ddce878b8a",
+      "first_line_excerpt": "[P008] Keywords"
+    },
+    {
+      "block_id": "B0012",
+      "old_hash": "12955c82784a",
+      "first_line_excerpt": "[P009] Assembly line balancing, operator assignment, 3D skeletal tracking, exac…"
+    },
+    {
+      "block_id": "B0013",
+      "old_hash": "c69cd5990a55",
+      "first_line_excerpt": "[P010] 1. Introduction"
+    },
+    {
+      "block_id": "B0014",
+      "old_hash": "86fb4a690834",
+      "first_line_excerpt": "[P011] Manual assembly remains central to discrete manufacturing across automot…"
+    },
+    {
+      "block_id": "B0015",
+      "old_hash": "9477df9f5ece",
+      "first_line_excerpt": "[P012] In classical Assembly Line Balancing (ALB), tasks are partitioned across…"
+    },
+    {
+      "block_id": "B0016",
+      "old_hash": "58147d3058a1",
+      "first_line_excerpt": "[P013] Empirical motion analysis suggests that this premise may fail. Postural …"
+    },
+    {
+      "block_id": "B0017",
+      "old_hash": "861cf5823bdb",
+      "first_line_excerpt": "[P014] 1.1 Objectives"
+    },
+    {
+      "block_id": "B0018",
+      "old_hash": "863789223fc6",
+      "first_line_excerpt": "[P015] This research establishes a data-grounded optimization and digital twin …"
+    },
+    {
+      "block_id": "B0019",
+      "old_hash": "a385c5c16471",
+      "first_line_excerpt": "[P016] 1. Construct per-operator, per-task duration and Rapid Upper Limb Assess…"
+    },
+    {
+      "block_id": "B0020",
+      "old_hash": "53690a738317",
+      "first_line_excerpt": "[P017] 2. Formulate an exact combinatorial optimization model over the distribu…"
+    },
+    {
+      "block_id": "B0021",
+      "old_hash": "8ccb5d436449",
+      "first_line_excerpt": "[P018] 3. Introduce a composite posture-dose objective (M4) that penalizes both…"
+    },
+    {
+      "block_id": "B0022",
+      "old_hash": "11906d6f92be",
+      "first_line_excerpt": "[P019] 4. Validate line throughput and buffer dynamics via trace-driven discret…"
+    },
+    {
+      "block_id": "B0023",
+      "old_hash": "0235c3e3294a",
+      "first_line_excerpt": "[P020] 5. Implement Owen's (2007) pigeonhole bootstrap, extended to six-member …"
+    },
+    {
+      "block_id": "B0024",
+      "old_hash": "db4e5c62648a",
+      "first_line_excerpt": "[P021] 6. Quantify the systemic impacts of dynamic operator rotation to test wh…"
+    },
+    {
+      "block_id": "B0025",
+      "old_hash": "41df17f0da1c",
+      "first_line_excerpt": "[P022] 2. Literature Review"
+    },
+    {
+      "block_id": "B0026",
+      "old_hash": "26b81ea5db87",
+      "first_line_excerpt": "[P023] Assembly line balancing research has expanded from deterministic single-…"
+    },
+    {
+      "block_id": "B0027",
+      "old_hash": "08eb66244b81",
+      "first_line_excerpt": "[P024] Ergonomic considerations were incorporated into line balancing by Otto a…"
+    },
+    {
+      "block_id": "B0028",
+      "old_hash": "496462c86b84",
+      "first_line_excerpt": "[P025] Concurrently, optical and depth sensors have enabled continuous, markerl…"
+    },
+    {
+      "block_id": "B0029",
+      "old_hash": "510a25dbaaad",
+      "first_line_excerpt": "[P026] Finally, discrete-event simulation remains essential for evaluating stoc…"
+    },
+    {
+      "block_id": "B0030",
+      "old_hash": "7ff4e38d4a77",
+      "first_line_excerpt": "[P027] 3. Methods"
+    },
+    {
+      "block_id": "B0031",
+      "old_hash": "0afb5de4aa17",
+      "first_line_excerpt": "[P028] Figure 1 illustrates the end-to-end architecture of the proposed methodo…"
+    },
+    {
+      "block_id": "B0032",
+      "old_hash": "53ad57fc9e59",
+      "first_line_excerpt": "[P030] Figure 1. System framework: (1) 3D skeletal tracking and posture-only RU…"
+    },
+    {
+      "block_id": "B0033",
+      "old_hash": "b9082c1ab5cc",
+      "first_line_excerpt": "[P031] 3.1 Mathematical Formulations on Distributive Lattices"
+    },
+    {
+      "block_id": "B0034",
+      "old_hash": "732239eab85d",
+      "first_line_excerpt": "[P032] Let P = (V, ≺) represent a finite partially ordered set (poset) of N = 1…"
+    },
+    {
+      "block_id": "B0035",
+      "old_hash": "c8908b2c0d41",
+      "first_line_excerpt": "[P033] A valid line balance across m = 6 sequential workstations corresponds to…"
+    },
+    {
+      "block_id": "B0036",
+      "old_hash": "04f89329c59b",
+      "first_line_excerpt": "[P034] Tk = Σw ∈ Sₖ t[w, π(k)],   Ek = (Σw ∈ Sₖ t[w, π(k)] E[w, π(k)]) / Tk,   …"
+    },
+    {
+      "block_id": "B0037",
+      "old_hash": "cbbd5f415e8d",
+      "first_line_excerpt": "[P035] We formulate five balancing models over (π, S):"
+    },
+    {
+      "block_id": "B0038",
+      "old_hash": "7b1122697197",
+      "first_line_excerpt": "[P036] M1 (Min Cycle Time):  minπ, S maxk Tk   (tie-break: min Σk=1m Tk2)\t(2)"
+    },
+    {
+      "block_id": "B0039",
+      "old_hash": "b57fe9cde55e",
+      "first_line_excerpt": "[P037] M2 (Workload Smoothing):  minπ, S Σk=1m Tk2   |   M2v (Variance):  minπ,…"
+    },
+    {
+      "block_id": "B0040",
+      "old_hash": "9a6a796e7182",
+      "first_line_excerpt": "[P038] M3(ε) (Peak Ergonomic Min):  minπ, S maxk Ek   s.t.  Tk ≤ (1 + ε) Cmax*(…"
+    },
+    {
+      "block_id": "B0041",
+      "old_hash": "245a1a820e89",
+      "first_line_excerpt": "[P039] M4(ε) (Composite Posture-Dose):  minπ, S Σk=1m [(Ek / 5)8 + dosek / 5]  …"
+    },
+    {
+      "block_id": "B0042",
+      "old_hash": "e435b53ded53",
+      "first_line_excerpt": "[P040] In Equation (5), the scaling constant 5 anchors the objective to the RUL…"
+    },
+    {
+      "block_id": "B0043",
+      "old_hash": "faf59b939d28",
+      "first_line_excerpt": "[P041] 3.2 Exact Distributive Dynamic Programming"
+    },
+    {
+      "block_id": "B0044",
+      "old_hash": "8a4ca1ae5467",
+      "first_line_excerpt": "[P042] M1–M4 are solved by dynamic programming over J(P). The state after k sta…"
+    },
+    {
+      "block_id": "B0045",
+      "old_hash": "eb621cd79bdb",
+      "first_line_excerpt": "[P043] V(k, I, U) = min over I′ ⊊ I, w ∈ U of max{ V(k−1, I′, U∖{w}), cost(I∖I′…"
+    },
+    {
+      "block_id": "B0046",
+      "old_hash": "43cb51cb6ddb",
+      "first_line_excerpt": "[P044] For additive objectives (M2: T²; M4: (E/5)⁸ + d/5) the max operator is r…"
+    },
+    {
+      "block_id": "B0047",
+      "old_hash": "48906f717f4d",
+      "first_line_excerpt": "[P045] 3.3 Digital Twin Simulation and Clustered Statistical Inference"
+    },
+    {
+      "block_id": "B0048",
+      "old_hash": "8f6e60cbc912",
+      "first_line_excerpt": "[P046] Line performance is evaluated using a 6-station tandem line model with f…"
+    },
+    {
+      "block_id": "B0049",
+      "old_hash": "7cbd43b94d7d",
+      "first_line_excerpt": "[P047] Because crews share operators drawn from a finite pool of 25 eligible wo…"
+    },
+    {
+      "block_id": "B0050",
+      "old_hash": "224c9677b72c",
+      "first_line_excerpt": "[P048] Wc* = Πk=16 Σi=125 I(Oi* = ock)\t(7)"
+    },
+    {
+      "block_id": "B0051",
+      "old_hash": "e67843ddd27c",
+      "first_line_excerpt": "[P049] Coverage was validated on synthetic data with known truth: 25 operators …"
+    },
+    {
+      "block_id": "B0052",
+      "old_hash": "539d97ba2cf3",
+      "first_line_excerpt": "[P050] 4. Data Collection"
+    },
+    {
+      "block_id": "B0053",
+      "old_hash": "b471e6443d62",
+      "first_line_excerpt": "[P051] Kinematic trajectories were obtained from the HA4M industrial benchmark …"
+    },
+    {
+      "block_id": "B0054",
+      "old_hash": "859d41b8b800",
+      "first_line_excerpt": "[P052] Table 1. The 17 assembly operations (original scoring). Duration and mea…"
+    },
+    {
+      "block_id": "B0055",
+      "old_hash": "c054a3acb115",
+      "first_line_excerpt": "[P054] Joint trajectories were filtered for missing frames and tracking occlusi…"
+    },
+    {
+      "block_id": "B0056",
+      "old_hash": "922694e3a8ad",
+      "first_line_excerpt": "[P055] 5. Results and Discussion"
+    },
+    {
+      "block_id": "B0057",
+      "old_hash": "d0a126f2860a",
+      "first_line_excerpt": "[P056] 5.1 Numerical Results"
+    },
+    {
+      "block_id": "B0058",
+      "old_hash": "332fb65f00e2",
+      "first_line_excerpt": "[P057] Table 2 presents out-of-sample performance across 10 repeated trial-leve…"
+    },
+    {
+      "block_id": "B0059",
+      "old_hash": "26cf07a8cb0c",
+      "first_line_excerpt": "[P058] Table 2. M1–M4 on held-out data (10 trial-level splits, 3,000 crews, com…"
+    },
+    {
+      "block_id": "B0060",
+      "old_hash": "40f5ef812394",
+      "first_line_excerpt": "[P060] The numerical results indicate that classical workload smoothing (M2 and…"
+    },
+    {
+      "block_id": "B0061",
+      "old_hash": "80d3b4920b48",
+      "first_line_excerpt": "[P061] In contrast, proposed model M4(ε = 0.10) lowers peak posture exposure by…"
+    },
+    {
+      "block_id": "B0062",
+      "old_hash": "fb7bd87b60f5",
+      "first_line_excerpt": "[P062] 5.2 Graphical Results"
+    },
+    {
+      "block_id": "B0063",
+      "old_hash": "2b0821e0bd6a",
+      "first_line_excerpt": "[P063] Figure 2 presents the empirical operation kinematics, showing mean proce…"
+    },
+    {
+      "block_id": "B0064",
+      "old_hash": "1396f894b625",
+      "first_line_excerpt": "[P065] Figure 2. Task duration and RULA exposure distribution across the 17 ass…"
+    },
+    {
+      "block_id": "B0065",
+      "old_hash": "5bc8f682b06e",
+      "first_line_excerpt": "[P066] Figure 3 illustrates the trade-off between simulated line throughput cha…"
+    },
+    {
+      "block_id": "B0066",
+      "old_hash": "c80a8050a012",
+      "first_line_excerpt": "[P068] Figure 3. Exposure–throughput trade-off relative to M1 (cross-fit across…"
+    },
+    {
+      "block_id": "B0067",
+      "old_hash": "e55c97d67d89",
+      "first_line_excerpt": "[P069] Figure 4 illustrates why clustered inference matters, comparing Owen's (…"
+    },
+    {
+      "block_id": "B0068",
+      "old_hash": "124b118c2a18",
+      "first_line_excerpt": "[P071] Figure 4. Owen pigeonhole bootstrap distribution versus naive crew boots…"
+    },
+    {
+      "block_id": "B0069",
+      "old_hash": "19b63b9be5c3",
+      "first_line_excerpt": "[P072] Figure 5 shows the sensitivity forest plot of peak posture change ΔEmax …"
+    },
+    {
+      "block_id": "B0070",
+      "old_hash": "2c49abffb2f3",
+      "first_line_excerpt": "[P074] Figure 5. Peak posture reduction ΔEmax across 24 experimental configurat…"
+    },
+    {
+      "block_id": "B0071",
+      "old_hash": "dd33812043fe",
+      "first_line_excerpt": "[P075] 5.3 Proposed Improvements"
+    },
+    {
+      "block_id": "B0072",
+      "old_hash": "d7a3b4eeebf3",
+      "first_line_excerpt": "[P076] Algorithmic Benchmark (Exact DP vs. Memetic Genetic Algorithms): To asse…"
+    },
+    {
+      "block_id": "B0073",
+      "old_hash": "0d11a644c7f5",
+      "first_line_excerpt": "[P077] Table 3. Exact DP versus a memetic GA on the same search space and the M…"
+    },
+    {
+      "block_id": "B0074",
+      "old_hash": "b53e914008df",
+      "first_line_excerpt": "[P079] As shown in Table 3, Genetic Algorithms fail to discover the global opti…"
+    },
+    {
+      "block_id": "B0075",
+      "old_hash": "647139aa9885",
+      "first_line_excerpt": "[P080] Operator rotation: In manufacturing practice, managers frequently introd…"
+    },
+    {
+      "block_id": "B0076",
+      "old_hash": "892ccbdb54e5",
+      "first_line_excerpt": "[P081] Table 4. Operator rotation versus static M3(0.10) (300 crews, 4 periods …"
+    },
+    {
+      "block_id": "B0077",
+      "old_hash": "2787bf1f77fb",
+      "first_line_excerpt": "[P083] Table 4 indicates that the throughput loss under naive round-robin rotat…"
+    },
+    {
+      "block_id": "B0078",
+      "old_hash": "3b1e14a61dc0",
+      "first_line_excerpt": "[P084] 5.4 Validation and Limitations"
+    },
+    {
+      "block_id": "B0079",
+      "old_hash": "99a313d8639b",
+      "first_line_excerpt": "[P085] Validation: Robustness was established across multiple verification chec…"
+    },
+    {
+      "block_id": "B0080",
+      "old_hash": "91b02c372ea3",
+      "first_line_excerpt": "[P086] Table 5. Robustness to scoring assumptions (all 217 trials re-scored fro…"
+    },
+    {
+      "block_id": "B0081",
+      "old_hash": "eb5ccf44243f",
+      "first_line_excerpt": "[P088] Limitations: Several methodological limitations must be acknowledged:"
+    },
+    {
+      "block_id": "B0082",
+      "old_hash": "da434a1137b4",
+      "first_line_excerpt": "[P089] 1. Sensor and Scoring Assumptions: Trajectories rely on markerless Azure…"
+    },
+    {
+      "block_id": "B0083",
+      "old_hash": "ea3840967188",
+      "first_line_excerpt": "[P090] 2. Laboratory Confounding: Each operator was recorded with one of two ca…"
+    },
+    {
+      "block_id": "B0084",
+      "old_hash": "d9ff90319c18",
+      "first_line_excerpt": "[P091] 3. Synthetic Assembly Line: Individual assembly trials were recombined c…"
+    },
+    {
+      "block_id": "B0085",
+      "old_hash": "7c78d652d868",
+      "first_line_excerpt": "[P092] 4. Exploratory Formulations: The composite M4 formulation and cross-fitt…"
+    },
+    {
+      "block_id": "B0086",
+      "old_hash": "36ec4e5215e4",
+      "first_line_excerpt": "[P093] 5. Known operators: Operators are shared across the training and held-ou…"
+    },
+    {
+      "block_id": "B0087",
+      "old_hash": "0107ce4bfbdc",
+      "first_line_excerpt": "[P094] 6. Small samples and eligibility: training cells have a median of three …"
+    },
+    {
+      "block_id": "B0088",
+      "old_hash": "7d00b656f23e",
+      "first_line_excerpt": "[P095] 6. Conclusion"
+    },
+    {
+      "block_id": "B0089",
+      "old_hash": "6ec4f7d1f92a",
+      "first_line_excerpt": "[P096] This paper presented an exact optimization and digital twin simulation f…"
+    },
+    {
+      "block_id": "B0090",
+      "old_hash": "daab6a8adbad",
+      "first_line_excerpt": "[P097] Acknowledgements"
+    },
+    {
+      "block_id": "B0091",
+      "old_hash": "7ed7175520c1",
+      "first_line_excerpt": "[P098] The authors express sincere gratitude to the creators of the HA4M indust…"
+    },
+    {
+      "block_id": "B0092",
+      "old_hash": "0f364d173802",
+      "first_line_excerpt": "[P099] AI-use statement"
+    },
+    {
+      "block_id": "B0093",
+      "old_hash": "ca277bad8e31",
+      "first_line_excerpt": "[P100] Anthropic’s Claude Code, a large-language-model coding assistant, was us…"
+    },
+    {
+      "block_id": "B0094",
+      "old_hash": "9a1b6eb17cca",
+      "first_line_excerpt": "[P101] Data and code availability"
+    },
+    {
+      "block_id": "B0095",
+      "old_hash": "f722fecaf2ea",
+      "first_line_excerpt": "[P102] The data are the public HA4M benchmark (Cicirelli et al. 2022). Code and…"
+    },
+    {
+      "block_id": "B0096",
+      "old_hash": "9d1721dca11f",
+      "first_line_excerpt": "[P103] References"
+    },
+    {
+      "block_id": "B0097",
+      "old_hash": "04b395feb9a1",
+      "first_line_excerpt": "[P104] Abdous, M.-A., Delorme, X., Battini, D. and Sgarbossa, F., Scenario-base…"
+    },
+    {
+      "block_id": "B0098",
+      "old_hash": "df08779a6c5f",
+      "first_line_excerpt": "[P105] Abdous, M.-A., Delorme, X., Battini, D., Sgarbossa, F. and Berger-Douce,…"
+    },
+    {
+      "block_id": "B0099",
+      "old_hash": "67dd14fb1c8b",
+      "first_line_excerpt": "[P106] Alfaro-Pozo, R. and Bautista-Valhondo, J., Impact of limiting the ergono…"
+    },
+    {
+      "block_id": "B0100",
+      "old_hash": "60cec046c6b4",
+      "first_line_excerpt": "[P107] Asensio-Cuesta, S., Diego-Mas, J. A., Cremades-Oliver, L. V. and Gonzále…"
+    },
+    {
+      "block_id": "B0101",
+      "old_hash": "83402113e995",
+      "first_line_excerpt": "[P108] Battaïa, O. and Dolgui, A., A taxonomy of line balancing problems and th…"
+    },
+    {
+      "block_id": "B0102",
+      "old_hash": "39b2d51ec36b",
+      "first_line_excerpt": "[P109] Battini, D., Delorme, X., Dolgui, A., Persona, A. and Sgarbossa, F., Erg…"
+    },
+    {
+      "block_id": "B0103",
+      "old_hash": "03a77e604564",
+      "first_line_excerpt": "[P110] Becker, C. and Scholl, A., A survey on problems and methods in generaliz…"
+    },
+    {
+      "block_id": "B0104",
+      "old_hash": "d907d2a4ab0a",
+      "first_line_excerpt": "[P111] Boysen, N., Fliedner, M. and Scholl, A., A classification of assembly li…"
+    },
+    {
+      "block_id": "B0105",
+      "old_hash": "82fb9e22a334",
+      "first_line_excerpt": "[P112] Cameron, A. C., Gelbach, J. B. and Miller, D. L., Robust inference with …"
+    },
+    {
+      "block_id": "B0106",
+      "old_hash": "e997ca211735",
+      "first_line_excerpt": "[P113] Cicirelli, G., Marani, R., Romeo, L., Domínguez, M. G., Heras, J., Perri…"
+    },
+    {
+      "block_id": "B0107",
+      "old_hash": "895facded015",
+      "first_line_excerpt": "[P114] Diego-Mas, J. A. and Alcaide-Marzal, J., Using Kinect sensor in observat…"
+    },
+    {
+      "block_id": "B0108",
+      "old_hash": "ce9ff64b551d",
+      "first_line_excerpt": "[P115] Efron, B., Bootstrap methods: Another look at the jackknife, The Annals …"
+    },
+    {
+      "block_id": "B0109",
+      "old_hash": "1b05da680b67",
+      "first_line_excerpt": "[P116] Hignett, S. and McAtamney, L., Rapid entire body assessment (REBA), Appl…"
+    },
+    {
+      "block_id": "B0110",
+      "old_hash": "f1c30808decd",
+      "first_line_excerpt": "[P117] Manghisi, V. M., Uva, A. E., Fiorentino, M., Bevilacqua, V., Trotta, G. …"
+    },
+    {
+      "block_id": "B0111",
+      "old_hash": "7bcb4069496a",
+      "first_line_excerpt": "[P118] McAtamney, L. and Corlett, E. N., RULA: A survey method for the investig…"
+    },
+    {
+      "block_id": "B0112",
+      "old_hash": "7f4b993dd49a",
+      "first_line_excerpt": "[P119] Miralles, C., García-Sabater, J. P., Andrés, C. and Cardós, M., Branch a…"
+    },
+    {
+      "block_id": "B0113",
+      "old_hash": "715b2b48d6a6",
+      "first_line_excerpt": "[P120] Mossa, G., Boenzi, F., Digiesi, S., Mummolo, G. and Romano, V. A., Produ…"
+    },
+    {
+      "block_id": "B0114",
+      "old_hash": "78b14ec2793c",
+      "first_line_excerpt": "[P121] Otto, A. and Battaïa, O., Reducing physical ergonomic risks at assembly …"
+    },
+    {
+      "block_id": "B0115",
+      "old_hash": "5b1737ba74b1",
+      "first_line_excerpt": "[P122] Otto, A. and Scholl, A., Incorporating ergonomic risks into assembly lin…"
+    },
+    {
+      "block_id": "B0116",
+      "old_hash": "d245b4f86b3d",
+      "first_line_excerpt": "[P123] Owen, A. B., The pigeonhole bootstrap, The Annals of Applied Statistics,…"
+    },
+    {
+      "block_id": "B0117",
+      "old_hash": "f9b138a2e135",
+      "first_line_excerpt": "[P124] Plantard, P., Auvinet, E., Le Pierres, A.-S. and Multon, F., Pose estima…"
+    },
+    {
+      "block_id": "B0118",
+      "old_hash": "c382d4d5888b",
+      "first_line_excerpt": "[P125] Scataglini, S., Fontinovo, E., Khafaga, N., Khan, M. U., Khan, M. F. and…"
+    },
+    {
+      "block_id": "B0119",
+      "old_hash": "849b2398a833",
+      "first_line_excerpt": "[P126] Scholl, A., Balancing and Sequencing of Assembly Lines, 2nd Edition, Phy…"
+    },
+    {
+      "block_id": "B0120",
+      "old_hash": "5a9c520e6dd3",
+      "first_line_excerpt": "[P127] Biographies"
+    },
+    {
+      "block_id": "B0121",
+      "old_hash": "1e8facd0e9ce",
+      "first_line_excerpt": "[P128] Md Sakibur Rahman is a researcher in the Department of Computer Science …"
+    },
+    {
+      "block_id": "B0122",
+      "old_hash": "058f223d9f52",
+      "first_line_excerpt": "[P129] Ahsanul Haque Hasib is a computer science researcher affiliated with the…"
+    },
+    {
+      "block_id": "B0123",
+      "old_hash": "a72a80854428",
+      "first_line_excerpt": "[P130] M M A Hashem is a Professor in the Department of Computer Science and En…"
+    }
+  ]
+}

@@ -1,0 +1,119 @@
+{
+  "schema_version": "claim-registry/1.0",
+  "run_id": "ieom2026-pipe-001",
+  "stage": "2.5-reverify-round1",
+  "draft_path": "IEOM_BANGLADESH_2026_FULL_PAPER_FIXED_final.docx",
+  "draft_sha256": "84616c650afb92a2aab21d78976b403c9c2ee46ef9dce59c7392fa1f1bbac640",
+  "blind_draft_path": "IEOM_BANGLADESH_2026_FULL_PAPER_FIXED_BLIND_final.docx",
+  "blind_draft_sha256": "e54775535572dcd174b0d4df6237c09ab33c4722d42762510099cbd2bfb85604",
+  "semantic_extraction_coverage": "not_machine_detectable",
+  "claims": [
+    {
+      "claim_id": "CLM-001",
+      "section": "Abstract / §4",
+      "kind": "numerical",
+      "tier": "HIGH-IMPACT",
+      "claim_text": "HA4M benchmark comprises 217 trials, 642,268 frames, 41 subjects, 25 eligible operators (>=50% scorable bilateral frames across 17 operations in 144 train / 73 held-out split).",
+      "source_artifact": "IMPLEMENTATION_LOG.md; results/stage2_scoring/eligibility_summary.json",
+      "verdict": "VERIFIED"
+    },
+    {
+      "claim_id": "CLM-002",
+      "section": "§1",
+      "kind": "numerical/associational",
+      "tier": "HIGH-IMPACT",
+      "claim_text": "Linear mixed-effects regression log-duration (duration_s, in seconds) ~ RULA_centered + Operation + (1|Operator), N=2,243, beta=-0.0577, SE=0.0126, z=-4.58, p=4.66e-6, CI [-0.0825, -0.0330], ICC=0.437, -5.61% change per 1-unit RULA.",
+      "source_artifact": "results/stage3_segments/mixed_model_summary.json",
+      "verdict": "VERIFIED"
+    },
+    {
+      "claim_id": "CLM-003",
+      "section": "§2",
+      "kind": "citation_context",
+      "tier": "HIGH-IMPACT",
+      "claim_text": "Depth-camera automation studies computerized observational methods such as OWAS (Diego-Mas and Alcaide-Marzal 2014) and real-time RULA (Manghisi et al. 2017).",
+      "source_artifact": "Applied Ergonomics 45(4):976-985 (OWAS); Applied Ergonomics 65:481-491 (RULA)",
+      "verdict": "VERIFIED"
+    },
+    {
+      "claim_id": "CLM-004",
+      "section": "§3.1 / §4",
+      "kind": "numerical",
+      "tier": "HIGH-IMPACT",
+      "claim_text": "Primary precedence poset has 22 Hasse edges, 75 order ideals (27 at 99%, 21 at 97%), 401,307 station maps, 288,941,040 states; 3 of 73 held-out trials violate precedence.",
+      "source_artifact": "results/stage4_dp/dp_summary.json; g6_verification.json; stage0/scripts/split_dag_v3.py",
+      "verdict": "VERIFIED"
+    },
+    {
+      "claim_id": "CLM-005",
+      "section": "§3.2",
+      "kind": "numerical/methods",
+      "tier": "HIGH-IMPACT",
+      "claim_text": "In the 30-crew DP-vs-GA benchmark, M1+M2+M3(0.10)+M3(inf) solves in 62.1 ms median per crew; in the 35-crew workstation log (Windows, Numba 0.61.2), M1-M3(inf)=315.7 ms, M4(0.10) full=457.0 ms (229.5 ms single call; 8.1 ms DP kernel), M2v=5.99 s.",
+      "source_artifact": "results/experiments/ga_benchmark_v2_results.json; results/experiments/dp_model_timings.json",
+      "verdict": "VERIFIED"
+    },
+    {
+      "claim_id": "CLM-006",
+      "section": "§3.3",
+      "kind": "numerical/methods",
+      "tier": "HIGH-IMPACT",
+      "claim_text": "Event-equivalent recursion reproduces SimPy exactly (max diff 0.0); 5 reps x 2,000 jobs in cross-fit (10 reps in single-split).",
+      "source_artifact": "tests/verify_simpy_recursion.py; src/19_v5_m4.py; src/07_run_simpy.py",
+      "verdict": "VERIFIED"
+    },
+    {
+      "claim_id": "CLM-007",
+      "section": "§3.3 / §5.2 Fig 4",
+      "kind": "numerical/methods",
+      "tier": "HIGH-IMPACT",
+      "claim_text": "Owen pigeonhole validation (sa=0.30, se=0.50, mu=-1, R=2,000) gives 94.4% coverage (0.024% degen) vs 10.7% naive; Fig 4b bars show empirical median 45.0 positively weighted crews and ESS 23.5; inset reports MC validation (94.4% vs 10.7%, MC ESS 23.9).",
+      "source_artifact": "results/stage6_bootstrap/g7_validation.json; g7_extended.json; primary_results_ci.json",
+      "verdict": "VERIFIED"
+    },
+    {
+      "claim_id": "CLM-008",
+      "section": "§5.1 / Table 2",
+      "kind": "headline/numerical",
+      "tier": "HIGH-IMPACT",
+      "claim_text": "10 cross-fit splits (3,000 crews): M4(0.10) lowers E_max by -0.189 [-0.322, -0.075], dose by -4.22 [-6.39, -2.19] s, HAE by -6.43 [-9.02, -4.05] pp, throughput -7.1%, 65% helped / 22% harmed; M4(0.00) E_max=5.022, thr=0.05582; M2 +0.026 [-0.067, +0.131]; M2v +0.001 (seed-0 single-split 1,000 crews).",
+      "source_artifact": "results/stage8_v4/final_method_table.csv; v5_eff_contrasts.json; v5_m4_eff.parquet; v4_inference.json",
+      "verdict": "VERIFIED"
+    },
+    {
+      "claim_id": "CLM-009",
+      "section": "§5.2 Fig 5",
+      "kind": "numerical",
+      "tier": "HIGH-IMPACT",
+      "claim_text": "Forest plot Row 1 shows Stage 8 split-comparison analytic seed-0 CI -0.207 [-0.435, -0.043] (B=1,000), explicitly reconciled in caption with B=2,000 Fig 4 [-0.434, -0.041] and Table 5 [-0.432, -0.039].",
+      "source_artifact": "results/stage8_v4/v4_inference.json (B_heldout_by_split_or_dag seed0_100); primary_results_ci.json; results/stage9_measurement/v6_summary.csv",
+      "verdict": "VERIFIED"
+    },
+    {
+      "claim_id": "CLM-010",
+      "section": "§5.3 / Table 3 & 4",
+      "kind": "headline/numerical",
+      "tier": "HIGH-IMPACT",
+      "claim_text": "GA fails optimum in 40%-60% of 30 crews (83%-97% feasible, 16x-59x slower). Naive rotation -31.2% thr (vs -34.4% mismatch), +0.17 peak E, +4.5 pp HAE; +10% cap median 2.0/720 perm, 27.7% identity-only; +50% cap median 40 perm, -0.08 E.",
+      "source_artifact": "results/experiments/ga_benchmark_v2_results.json; results/experiments/rotation_v2_summary.json",
+      "verdict": "VERIFIED"
+    },
+    {
+      "claim_id": "CLM-011",
+      "section": "§5.4",
+      "kind": "numerical",
+      "tier": "HIGH-IMPACT",
+      "claim_text": "Varying barrier exponent p from 2 to 32 changed relative HAE reduction only between -16.8% and -17.7%.",
+      "source_artifact": "results/stage9_measurement/m4_exponent_sensitivity.csv",
+      "verdict": "VERIFIED"
+    },
+    {
+      "claim_id": "CLM-012",
+      "section": "§5.4 / Table 5",
+      "kind": "numerical",
+      "claim_text": "Across 6 scoring variants M3(0.10) gives [-0.305, -0.139] (5/6 CIs exclude 0), M4(0.10) relative HAE -17.1% to -22.6%, scale-free M4s gives -17.3% vs -17.1%.",
+      "source_artifact": "results/stage9_measurement/v6_summary.csv; results/stage9_measurement/v6_m4s_summary.csv",
+      "verdict": "VERIFIED"
+    }
+  ]
+}
